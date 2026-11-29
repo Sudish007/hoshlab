@@ -1,0 +1,94 @@
+{
+  "id": "jr-2026-12-02-live-jobs-panel-tracking",
+  "page": "job_rez",
+  "ideaId": "jr-i0006",
+  "slotId": "job_rez-2026-12-02-1230",
+  "slotAt": "2026-12-02T12:30:00+05:30",
+  "format": "carousel",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-11-29T13:08:41+05:30",
+  "updatedAt": "2026-11-29T13:08:41+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261129-1308-20d430",
+  "caption": "No placeholder postings and no remote tracking databases.\n\nThe live jobs panel lists live roles from company careers pages on Lever, Greenhouse, and Ashby boards, Adzuna, and employer posts, with a direct link to the original posting. There are no sample or placeholder listings.\n\nFor tracking, application statuses including Saved, Applied, Interviewing, Offer, and Closed are stored locally in the browser rather than on remote servers.\n\nExplore live roles and local tracking at jobrez.com.",
+  "hashtags": [
+    "#JobRez",
+    "#Resume",
+    "#JobSearch",
+    "#SoftwareEngineering",
+    "#Career"
+  ],
+  "altText": "Slide 1 text slide: Live Jobs Panel and local tracking.",
+  "factsUsed": [
+    {
+      "factId": "jr-f12",
+      "quote": "The Jobs panel lists live roles from company careers pages (Lever, Greenhouse and Ashby boards), Adzuna and employer posts, with a link to the original posting; no sample or placeholder listings exist"
+    },
+    {
+      "factId": "jr-f13",
+      "quote": "Tracker statuses: Saved, Applied, Interviewing, Offer, Closed; stored locally in the browser"
+    }
+  ],
+  "slides": [
+    {
+      "heading": "Live Jobs Panel",
+      "body": "Listings come directly from company careers pages on Lever, Greenhouse, and Ashby boards, Adzuna, and employer posts.",
+      "altText": "Slide 1 text slide: Live Jobs Panel listing real roles from company careers pages."
+    },
+    {
+      "heading": "Direct Links",
+      "body": "Every listing in the panel links directly to the original posting. There are no sample or placeholder listings.",
+      "altText": "Slide 2 text slide: Direct links to original postings with no sample listings."
+    },
+    {
+      "heading": "Local Storage Tracker",
+      "body": "Application statuses including Saved, Applied, Interviewing, Offer, and Closed are stored locally in the browser.",
+      "altText": "Slide 3 text slide: Local storage tracker for application statuses in the browser."
+    }
+  ],
+  "altTexts": [
+    "Slide 1 text slide: Live Jobs Panel listing real roles from company careers pages.",
+    "Slide 2 text slide: Direct links to original postings with no sample listings.",
+    "Slide 3 text slide: Local storage tracker for application statuses in the browser."
+  ],
+  "writerNote": "Updated altText to explicitly match visible text on slide 1.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-02-live-jobs-panel-tracking/slide-1-8dfd540e.jpg",
+      "bytes": 79153,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "8dfd540e736022121e51a94c336ceb9a901acd09a25dd3257e5f3f6a93831480",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-02-live-jobs-panel-tracking/slide-1-8dfd540e.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-02-live-jobs-panel-tracking/slide-1-8dfd540e.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-02-live-jobs-panel-tracking/slide-2-e91acc71.jpg",
+      "bytes": 68279,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "e91acc713b3cf62542d0ef36c701a71d2d57d7a1251a59be95e1068bc23c8a84",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-02-live-jobs-panel-tracking/slide-2-e91acc71.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-02-live-jobs-panel-tracking/slide-2-e91acc71.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-02-live-jobs-panel-tracking/slide-3-0536baec.jpg",
+      "bytes": 89393,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "0536baec626836b817d0868719e219c4bc361033187bf29947ad04e6eaa2c7c4",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-02-live-jobs-panel-tracking/slide-3-0536baec.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-02-live-jobs-panel-tracking/slide-3-0536baec.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "3 slides · variant A · cream on ink",
+  "qaRef": "drafts/jr-2026-12-02-live-jobs-panel-tracking/qa.json"
+}

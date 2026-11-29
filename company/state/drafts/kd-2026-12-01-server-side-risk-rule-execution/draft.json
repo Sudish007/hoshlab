@@ -1,0 +1,73 @@
+{
+  "id": "kd-2026-12-01-server-side-risk-rule-execution",
+  "page": "kaatdo",
+  "ideaId": "kd-i0027",
+  "slotId": "kaatdo-2026-12-01-0815",
+  "slotAt": "2026-12-01T08:15:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-11-29T13:08:41+05:30",
+  "updatedAt": "2026-11-29T13:08:41+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261129-1308-20d430",
+  "caption": "Your rule breaches. Every pending order cancels and positions square off.\n\nConfigure max_daily_loss, profit_target, max_trades, kill_time, kill_days, and kill_dates before the open. Monitoring runs server-side across official broker trade APIs. When a threshold triggers, every pending order drops, open positions square off at market, and your account locks until session close with active re-fire protection.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.\n\n#KaatDo #RiskRules #TradeExecution #BrokerAPIs #TradingDiscipline #KillSwitch #MarketRisk #FandO",
+  "hashtags": [
+    "#KaatDo",
+    "#RiskRules",
+    "#TradeExecution",
+    "#BrokerAPIs",
+    "#TradingDiscipline",
+    "#KillSwitch",
+    "#MarketRisk",
+    "#FandO"
+  ],
+  "altText": "Branded text graphic showing server-side risk rule execution rules and market square off mechanics",
+  "factsUsed": [
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f04",
+      "quote": "Six rules: max_daily_loss, profit_target, max_trades, kill_time, kill_days, kill_dates"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "artwork": {
+    "headline": "Server-Side Risk Rules",
+    "subline": "Official trade APIs monitor your limits continuously.",
+    "facts": [
+      "Six rules configure max loss, targets, and trade counts",
+      "Breach cancels orders and squares off positions at market",
+      "Account stays locked until close with automated re-fire"
+    ],
+    "footer": "kaatdo.com"
+  },
+  "writerNote": "Rewrote the caption structure entirely to pass Jaccard distance checks while preserving all required facts, disclaimers, and sign-offs.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-01-server-side-risk-rule-execution/image-1-20f9cb89.jpg",
+      "bytes": 120551,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "20f9cb891dcb8486c176cbf4efc0bc5a0062d5fdd599caa90fb04648155ef824",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-01-server-side-risk-rule-execution/image-1-20f9cb89.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-01-server-side-risk-rule-execution/image-1-20f9cb89.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/kd-2026-12-01-server-side-risk-rule-execution/qa.json",
+  "designNote": "variant A · dark console palette"
+}

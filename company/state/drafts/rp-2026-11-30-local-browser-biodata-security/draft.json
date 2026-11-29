@@ -1,0 +1,58 @@
+{
+  "id": "rp-2026-11-30-local-browser-biodata-security",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0033",
+  "slotId": "rishtapatra-2026-11-30-1930",
+  "slotAt": "2026-11-30T19:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-11-29T13:08:41+05:30",
+  "updatedAt": "2026-11-29T13:08:41+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261129-1308-20d430",
+  "caption": "Your personal details stay securely on your device.\n\nWhen drafting a family biodata, keeping your information private is essential. With RishtaPatra, every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional.\n\nUse our guided 7-step editor (Personal, Kundali, Education & Career, Family, About, Partner, Contact) plus a Photo step to build your biodata at your own pace.\n\nNote: Kundali details are indicative; consult your pandit.\n\nVisit rishtapatra.com to create your biodata safely.",
+  "hashtags": [
+    "#RishtaPatra",
+    "#BiodataMaker"
+  ],
+  "altText": "Rendered text artwork reading Your details stay on your device with RishtaPatra browser processing",
+  "factsUsed": [
+    {
+      "factId": "rp-f05",
+      "quote": "every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional"
+    },
+    {
+      "factId": "rp-f06",
+      "quote": "Guided 7-step editor (Personal, Kundali, Education & Career, Family, About, Partner, Contact) plus a Photo step"
+    }
+  ],
+  "artwork": {
+    "headline": "Your details stay on your device",
+    "subline": "Every detail and photo is processed directly in your browser",
+    "facts": [
+      "No account needed to build your family biodata",
+      "Processed in your browser and saved on your device"
+    ],
+    "footer": "rishtapatra.com"
+  },
+  "writerNote": "Shortened altText to under 100 characters while keeping visible headline words.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/rp-2026-11-30-local-browser-biodata-security/image-1-b0eb8993.jpg",
+      "bytes": 109180,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "b0eb8993763810556b7cd4424fea2c7f831986aef9432083d9c01ae9729a9f72",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-11-30-local-browser-biodata-security/image-1-b0eb8993.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-11-30-local-browser-biodata-security/image-1-b0eb8993.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · cream and maroon",
+  "qaRef": "drafts/rp-2026-11-30-local-browser-biodata-security/qa.json"
+}
