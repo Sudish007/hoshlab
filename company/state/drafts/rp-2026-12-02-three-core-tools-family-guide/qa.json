@@ -1,0 +1,99 @@
+{
+  "draftId": "rp-2026-12-02-three-core-tools-family-guide",
+  "revision": 1,
+  "at": "2026-11-30T14:07:39+05:30",
+  "passed": true,
+  "deterministic": {
+    "passed": true,
+    "checks": [
+      {
+        "id": "caption_length",
+        "ok": true,
+        "detail": "505/2200"
+      },
+      {
+        "id": "hashtags",
+        "ok": true,
+        "detail": "4/8"
+      },
+      {
+        "id": "disclaimer",
+        "ok": true,
+        "detail": "kundali → 2/2 groups"
+      },
+      {
+        "id": "forbidden",
+        "ok": true,
+        "detail": "8 patterns, no match"
+      },
+      {
+        "id": "numbers_sourced",
+        "ok": true,
+        "detail": "no numbers"
+      },
+      {
+        "id": "alt_text",
+        "ok": true,
+        "detail": "3 alt texts, longest 54/100"
+      },
+      {
+        "id": "language",
+        "ok": true,
+        "detail": "ok (hi+en; Devanagari allowed)"
+      },
+      {
+        "id": "media_spec",
+        "ok": true,
+        "detail": "3 × 1080x1350 jpeg max 79 KB"
+      },
+      {
+        "id": "links",
+        "ok": true,
+        "detail": "1 link token, all on rishtapatra.com"
+      },
+      {
+        "id": "emoji",
+        "ok": true,
+        "detail": "0/2 (sparse)"
+      },
+      {
+        "id": "duplicate",
+        "ok": true,
+        "detail": "max jaccard 0.33 over 26 recent captions"
+      },
+      {
+        "id": "brand_lint",
+        "ok": true,
+        "detail": "OF-2 applies to @job_rez only; no ₹ amounts"
+      }
+    ]
+  },
+  "model": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "verdict": "pass",
+    "toneScore": 5,
+    "claims": [
+      {
+        "claim": "RishtaPatra offers three products: biodata maker, Rishta Connect, and Janam Kundali (free).",
+        "ok": true,
+        "factId": "rp-f04"
+      },
+      {
+        "claim": "Janam Kundali is computed client-side in the browser, so no request carries birth data.",
+        "ok": true,
+        "factId": "rp-f07"
+      },
+      {
+        "claim": "Kundali details are indicative; consult your pandit.",
+        "ok": true,
+        "factId": "rp-f09"
+      }
+    ],
+    "reasons": [],
+    "notes": "All claims are accurately sourced and disclaimers are correctly included verbatim."
+  },
+  "reasons": [],
+  "mock": false,
+  "runId": "engine-daily-20261130-1407-3fff4c"
+}

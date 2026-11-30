@@ -1,0 +1,97 @@
+{
+  "id": "rp-2026-12-02-three-core-tools-family-guide",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0037",
+  "slotId": "rishtapatra-2026-12-02-1930",
+  "slotAt": "2026-12-02T19:30:00+05:30",
+  "format": "carousel",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-11-30T14:07:39+05:30",
+  "updatedAt": "2026-11-30T14:07:39+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261130-1407-3fff4c",
+  "caption": "Three practical tools designed to help families explore the marriage journey with ease.\n\nRishtaPatra offers three products: biodata maker, Rishta Connect (matchmaking), and Janam Kundali (free).\n\nWhen you check astrological compatibility, Janam Kundali is computed client-side: the astrology engine runs in the browser, so no request carries birth data.\n\nNote: Kundali details are indicative; consult your pandit.\n\nVisit rishtapatra.com to explore.\n\n#RishtaPatra #BiodataMaker #JanamKundali #RishtaConnect",
+  "hashtags": [
+    "#RishtaPatra",
+    "#BiodataMaker",
+    "#JanamKundali",
+    "#RishtaConnect"
+  ],
+  "altText": "Slide 1: Three Core Tools",
+  "factsUsed": [
+    {
+      "factId": "rp-f04",
+      "quote": "Three products: biodata maker · Rishta Connect (matchmaking) · Janam Kundali (free)"
+    },
+    {
+      "factId": "rp-f07",
+      "quote": "Janam Kundali is computed client-side (the astrology engine runs in the browser); no request carries birth data"
+    },
+    {
+      "factId": "rp-f09",
+      "quote": "Kundali disclaimer: \"indicative, North Indian method; consult your pandit/astrologer\""
+    }
+  ],
+  "slides": [
+    {
+      "heading": "Three Core Tools",
+      "body": "Explore our three products: biodata maker, Rishta Connect, and the free Janam Kundali tool.",
+      "altText": "Slide 1: Three Core Tools. Explore our three products."
+    },
+    {
+      "heading": "Client-Side Kundali",
+      "body": "Janam Kundali is computed client-side in the browser, so no request carries birth data.",
+      "altText": "Slide 2: Client-Side Kundali. Computed in browser."
+    },
+    {
+      "heading": "Astrology Note",
+      "body": "Kundali calculations are indicative; consult your pandit for final guidance.",
+      "altText": "Slide 3: Astrology Note. Calculations are indicative."
+    }
+  ],
+  "altTexts": [
+    "Slide 1: Three Core Tools. Explore our three products.",
+    "Slide 2: Client-Side Kundali. Computed in browser.",
+    "Slide 3: Astrology Note. Calculations are indicative."
+  ],
+  "writerNote": "Corrected alt text lengths to stay under 100 characters per slide and overall altText cap.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-02-three-core-tools-family-guide/slide-1-2fcfad0f.jpg",
+      "bytes": 78970,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "2fcfad0fdee07c0d2d3f810ba3415e2f6d3cd7dd0775ee1757436a5b29a24034",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-02-three-core-tools-family-guide/slide-1-2fcfad0f.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-02-three-core-tools-family-guide/slide-1-2fcfad0f.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-02-three-core-tools-family-guide/slide-2-c6547cc1.jpg",
+      "bytes": 75268,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "c6547cc1c8960b74938314849219d80ec30383ae3cd02ca2753075817f4e09c1",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-02-three-core-tools-family-guide/slide-2-c6547cc1.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-02-three-core-tools-family-guide/slide-2-c6547cc1.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-02-three-core-tools-family-guide/slide-3-85bb3cf5.jpg",
+      "bytes": 75739,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "85bb3cf54dd2b12700e597e71929b892415596d67b91b4e39ce0c078cf8f25db",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-02-three-core-tools-family-guide/slide-3-85bb3cf5.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-02-three-core-tools-family-guide/slide-3-85bb3cf5.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "3 slides · variant A · maroon and cream",
+  "qaRef": "drafts/rp-2026-12-02-three-core-tools-family-guide/qa.json"
+}
