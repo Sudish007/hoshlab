@@ -1,12 +1,55 @@
 {
-  "updatedAt": "2026-11-30T14:12:46+05:30",
+  "updatedAt": "2026-11-30T17:01:55+05:30",
   "lastRun": {
-    "id": "engine-daily-20261130-1407-3fff4c",
-    "workflow": "engine-daily",
+    "id": "token-refresh-20261130-1701-078617",
+    "workflow": "token-refresh",
     "ok": true,
-    "at": "2026-11-30T14:12:46+05:30"
+    "at": "2026-11-30T17:01:55+05:30"
   },
   "lastRuns": [
+    {
+      "id": "token-refresh-20261130-1701-078617",
+      "workflow": "token-refresh",
+      "trigger": "schedule",
+      "startedAt": "2026-11-30T17:01:55+05:30",
+      "endedAt": "2026-11-30T17:01:55+05:30",
+      "ok": true,
+      "agents": [
+        {
+          "name": "publisher",
+          "ok": true,
+          "ms": 15,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "tokens: 0 refreshed, 0 expiring, 0 expiry not known yet, 3 not configured"
+        }
+      ],
+      "changed": [
+        "company/state/tokens.json",
+        "company/state/status.json",
+        "company/state/runs/2026-11.jsonl"
+      ],
+      "errors": [],
+      "budgetUsedUsd": 0,
+      "tokens": {
+        "rishtapatra": {
+          "outcome": "not_configured",
+          "daysLeft": null,
+          "expiresAt": null
+        },
+        "kaatdo": {
+          "outcome": "not_configured",
+          "daysLeft": null,
+          "expiresAt": null
+        },
+        "job_rez": {
+          "outcome": "not_configured",
+          "daysLeft": null,
+          "expiresAt": null
+        }
+      },
+      "budgetPaidEquivalentUsd": 0.774494
+    },
     {
       "id": "engine-daily-20261130-1407-3fff4c",
       "workflow": "engine-daily",
@@ -1693,87 +1736,6 @@
           }
         }
       },
-      "budgetPaidEquivalentUsd": 0.627637
-    },
-    {
-      "id": "engine-daily-20261125-1416-f4fdf0",
-      "workflow": "engine-daily",
-      "trigger": "schedule",
-      "startedAt": "2026-11-25T14:16:27+05:30",
-      "endedAt": "2026-11-25T14:20:04+05:30",
-      "ok": true,
-      "agents": [
-        {
-          "name": "ceo",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not Monday and state/memos/2026-W48.md exists",
-          "skipped": "not_due"
-        },
-        {
-          "name": "hr",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not_due — not the 1st of the month and hr/proposals/2026-10.json exists (the review runs on the 1st or with `node engine/index.js hr`)",
-          "skipped": "not_due"
-        },
-        {
-          "name": "strategist",
-          "ok": true,
-          "ms": 128123,
-          "calls": 2,
-          "costUsd": 0,
-          "paidEquivalentUsd": 0.001898,
-          "note": "rishtapatra: 0 ideas, 9 slots, model not called (backlog full) | kaatdo: 0 ideas, 10 slots, 1 dropped, model not called (backlog full) | job_rez: 0 ideas, 13 slots, 1 assigned, 1 dropped | completed models: Google Gemini · gemini-3.5-flash-lite (@job_rez)"
-        },
-        {
-          "name": "writer",
-          "ok": false,
-          "ms": 89237,
-          "calls": 2,
-          "costUsd": 0,
-          "paidEquivalentUsd": 0.005531,
-          "note": "rishtapatra-2026-11-27-1930: AllProvidersFailedError: writer: no provider answered — gemini: gemini: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | 0 written, 0 reworked"
-        },
-        {
-          "name": "designer",
-          "ok": true,
-          "ms": 1,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "0 rendered, 0 refused"
-        },
-        {
-          "name": "qa",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "0 queued, 0 rework, 0 blocked"
-        },
-        {
-          "name": "analyst",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not Sunday (the Analyst runs on Sundays or with --agents analyst)",
-          "skipped": "not_due"
-        }
-      ],
-      "changed": [
-        "company/state/calendar.json",
-        "company/state/ideas.jsonl",
-        "company/state/usage/2026-11.jsonl",
-        "company/state/status.json",
-        "company/state/runs/2026-11.jsonl"
-      ],
-      "errors": [],
-      "budgetUsedUsd": 0,
       "budgetPaidEquivalentUsd": 0.627637
     }
   ],
