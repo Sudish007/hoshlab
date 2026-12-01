@@ -134,6 +134,10 @@
   "jr-2026-12-03-master-resume-branching-workflow": [
     "image-1-fc0b742a.jpg"
   ],
+  "jr-2026-12-04-master-branch-workflow": [
+    "reel-ed7ae788.mp4",
+    "poster-423f2501.jpg"
+  ],
   "kd-2026-10-15-automated-breach-reaction": [
     "image-1-ed668018.jpg"
   ],
@@ -242,6 +246,9 @@
   "kd-2026-12-01-server-side-risk-rule-execution": [
     "image-1-20f9cb89.jpg"
   ],
+  "kd-2026-12-03-six-rule-suite": [
+    "image-1-a6289b68.jpg"
+  ],
   "rp-2026-10-14-guided-7-step-biodata-flow": [
     "slide-1-e07bec87.jpg",
     "slide-2-6237ab03.jpg",
@@ -347,6 +354,9 @@
     "slide-1-2fcfad0f.jpg",
     "slide-2-c6547cc1.jpg",
     "slide-3-85bb3cf5.jpg"
+  ],
+  "rp-2026-12-04-local-first-privacy": [
+    "image-1-6bb65007.jpg"
   ],
   "sample-job_rez": {
     "sample": true,
