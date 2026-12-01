@@ -1,0 +1,103 @@
+{
+  "month": "2026-11",
+  "at": "2026-12-01T21:49:04+05:30",
+  "runId": "engine-daily-20261201-2149-c33fdb",
+  "status": "proposed",
+  "reviewPath": "hr/2026-11-review.md",
+  "review": [
+    {
+      "agent": "ceo",
+      "verdict": "keep",
+      "evidence": {
+        "calls": 11,
+        "failedCalls": 5,
+        "providerFailures": [
+          {
+            "provider": "gemini",
+            "failed": 5
+          }
+        ],
+        "runs": 5
+      },
+      "proposal": "No changes proposed. Operating within normal parameters."
+    },
+    {
+      "agent": "hr",
+      "verdict": "keep",
+      "evidence": {
+        "calls": 1,
+        "failedCalls": 0,
+        "providerFailures": [],
+        "runs": 1
+      },
+      "proposal": "No changes proposed."
+    },
+    {
+      "agent": "strategist",
+      "verdict": "keep",
+      "evidence": {
+        "calls": 102,
+        "failedCalls": 50,
+        "providerFailures": [
+          {
+            "provider": "gemini",
+            "failed": 50
+          }
+        ],
+        "runs": 30
+      },
+      "proposal": "No changes proposed."
+    },
+    {
+      "agent": "writer",
+      "verdict": "keep",
+      "evidence": {
+        "calls": 231,
+        "failedCalls": 89,
+        "providerFailures": [
+          {
+            "provider": "gemini",
+            "failed": 89
+          }
+        ],
+        "runs": 30
+      },
+      "proposal": "No changes proposed."
+    },
+    {
+      "agent": "designer",
+      "verdict": "keep",
+      "evidence": {},
+      "proposal": "No runs this month."
+    },
+    {
+      "agent": "qa",
+      "verdict": "keep",
+      "evidence": {
+        "calls": 114,
+        "failedCalls": 55,
+        "providerFailures": [
+          {
+            "provider": "gemini",
+            "failed": 55
+          }
+        ],
+        "runs": 30
+      },
+      "proposal": "No changes proposed."
+    },
+    {
+      "agent": "publisher",
+      "verdict": "keep",
+      "evidence": {},
+      "proposal": "Deterministic agent, no calls needed."
+    },
+    {
+      "agent": "analyst",
+      "verdict": "keep",
+      "evidence": {},
+      "proposal": "No runs this month."
+    }
+  ],
+  "changes": []
+}

@@ -1,0 +1,99 @@
+{
+  "draftId": "jr-2026-12-04-master-branch-workflow",
+  "revision": 1,
+  "at": "2026-12-01T21:49:04+05:30",
+  "passed": true,
+  "deterministic": {
+    "passed": true,
+    "checks": [
+      {
+        "id": "caption_length",
+        "ok": true,
+        "detail": "454/2200"
+      },
+      {
+        "id": "hashtags",
+        "ok": true,
+        "detail": "4/8"
+      },
+      {
+        "id": "disclaimer",
+        "ok": true,
+        "detail": "none defined"
+      },
+      {
+        "id": "forbidden",
+        "ok": true,
+        "detail": "25 patterns, no match"
+      },
+      {
+        "id": "numbers_sourced",
+        "ok": true,
+        "detail": "no numbers"
+      },
+      {
+        "id": "alt_text",
+        "ok": true,
+        "detail": "95/100"
+      },
+      {
+        "id": "language",
+        "ok": true,
+        "detail": "ok (en; no Devanagari)"
+      },
+      {
+        "id": "media_spec",
+        "ok": true,
+        "detail": "h264 1080x1920 yuv420p 30/1 16 s 141 KB faststart; poster 1080x1920 jpeg 76 KB"
+      },
+      {
+        "id": "links",
+        "ok": true,
+        "detail": "1 link token, all on jobrez.com"
+      },
+      {
+        "id": "emoji",
+        "ok": true,
+        "detail": "0/0 (none)"
+      },
+      {
+        "id": "duplicate",
+        "ok": true,
+        "detail": "max jaccard 0.43 over 30 recent captions"
+      },
+      {
+        "id": "brand_lint",
+        "ok": true,
+        "detail": "no OF-2 tokens; no ₹ amounts"
+      }
+    ]
+  },
+  "model": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "verdict": "pass",
+    "toneScore": 5,
+    "claims": [
+      {
+        "claim": "JobRez maintains one master resume, where branches are copies tailored per role",
+        "ok": true,
+        "factId": "jr-f04"
+      },
+      {
+        "claim": "each branch is scored against the posting in Job DNA",
+        "ok": true,
+        "factId": "jr-f04"
+      },
+      {
+        "claim": "Build your master resume and manage your branches at https://jobrez.com",
+        "ok": true,
+        "factId": "jr-f01"
+      }
+    ],
+    "reasons": [],
+    "notes": "Clean draft, accurately reflects product facts without hype or policy violations."
+  },
+  "reasons": [],
+  "mock": false,
+  "runId": "engine-daily-20261201-2149-c33fdb"
+}

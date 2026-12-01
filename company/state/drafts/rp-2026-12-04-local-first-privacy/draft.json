@@ -1,0 +1,55 @@
+{
+  "id": "rp-2026-12-04-local-first-privacy",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0013",
+  "slotId": "rishtapatra-2026-12-04-1930",
+  "slotAt": "2026-12-04T19:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-01T21:49:04+05:30",
+  "updatedAt": "2026-12-01T21:49:04+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261201-2149-c33fdb",
+  "caption": "No account is needed to keep your biodata details safely on your device.\n\nWhen drafting a marriage resume for your family, privacy matters most. Your personal details, photo and imported resume are processed directly in the browser and saved only on your own device; an account is completely optional.\n\nVisit https://rishtapatra.com to create your biodata.\n\n#RishtaPatra #BiodataMaker #FamilyBiodata",
+  "hashtags": [
+    "#RishtaPatra",
+    "#BiodataMaker",
+    "#FamilyBiodata"
+  ],
+  "altText": "Local First Privacy text card stating keep your biodata private and saved only on your device",
+  "factsUsed": [
+    {
+      "factId": "rp-f05",
+      "quote": "Local-first: every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional"
+    }
+  ],
+  "artwork": {
+    "headline": "Keep your biodata private",
+    "subline": "No account needed",
+    "facts": [
+      "Processed directly in your browser",
+      "Saved only on your device"
+    ],
+    "footer": "rishtapatra.com"
+  },
+  "writerNote": "Refined the caption structure and wording to lower Jaccard similarity against recent captions while strictly adhering to the local-first biodata privacy rule (rp-f05).",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-04-local-first-privacy/image-1-6bb65007.jpg",
+      "bytes": 79854,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "6bb6500733b189101b33918cacf57d9d9b8243d99994d9a810f7064383b06951",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-04-local-first-privacy/image-1-6bb65007.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-04-local-first-privacy/image-1-6bb65007.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/rp-2026-12-04-local-first-privacy/qa.json",
+  "designNote": "variant A · cream and maroon"
+}

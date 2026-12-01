@@ -1,0 +1,67 @@
+{
+  "id": "kd-2026-12-03-six-rule-suite",
+  "page": "kaatdo",
+  "ideaId": "kd-i0023",
+  "slotId": "kaatdo-2026-12-03-0815",
+  "slotAt": "2026-12-03T08:15:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-01T21:49:04+05:30",
+  "updatedAt": "2026-12-01T21:49:04+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261201-2149-c33fdb",
+  "caption": "Configure your parameters before the bell rings. Six rules govern your session: max_daily_loss, profit_target, max_trades, kill_time, kill_days, and kill_dates. Operating via official broker APIs, the server monitors every tick. When a threshold breaches, pending orders cancel and open positions square off at market. The account remains locked until close, re-firing automatically if new trades appear.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.",
+  "hashtags": [
+    "#KaatDo",
+    "#RiskManagement",
+    "#TradingDiscipline",
+    "#KillSwitch",
+    "#BrokerAPI",
+    "#TradingRules"
+  ],
+  "altText": "Artwork graphic reading Six rules govern your session",
+  "factsUsed": [
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f04",
+      "quote": "Six rules: max_daily_loss, profit_target, max_trades, kill_time, kill_days, kill_dates"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    }
+  ],
+  "artwork": {
+    "headline": "Six rules govern your session",
+    "subline": "Configure limits before the session opens",
+    "facts": [
+      "Rules: max_daily_loss, profit_target, max_trades, kill_time, dates",
+      "Official trade APIs monitor your account state continuously",
+      "Breach triggers order cancellation and market square off"
+    ],
+    "footer": "kaatdo.com"
+  },
+  "writerNote": "Refructured opening to avoid duplicate Jaccard score against recent captions while retaining all required facts and disclaimers.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-03-six-rule-suite/image-1-a6289b68.jpg",
+      "bytes": 128493,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "a6289b684089fdd3b09076a665d5dd9eef7820db84f7053ed9f6108a64eaea2c",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-03-six-rule-suite/image-1-a6289b68.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-03-six-rule-suite/image-1-a6289b68.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/kd-2026-12-03-six-rule-suite/qa.json",
+  "designNote": "variant A · dark console palette"
+}
