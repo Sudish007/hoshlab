@@ -1,52 +1,30 @@
 {
-  "generatedAt": "2026-12-01T21:49:04+05:30",
+  "generatedAt": "2026-12-03T03:11:36+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "kaatdo-2026-11-28-1100",
-      "page": "kaatdo",
-      "at": "2026-11-28T11:00:00+05:30",
-      "format": "carousel",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-11-28-six-supported-trade-apis expired -3.5 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "rishtapatra-2026-11-28-1930",
-      "page": "rishtapatra",
-      "at": "2026-11-28T19:30:00+05:30",
-      "format": "reel",
-      "status": "dropped",
-      "reason": "dropped: draft rp-2026-11-28-browser-kundali-engine-reel expired -3.1 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "kaatdo-2026-11-29-1100",
       "page": "kaatdo",
       "at": "2026-11-29T11:00:00+05:30",
       "format": "reel",
       "status": "dropped",
-      "reason": "dropped: draft kd-2026-11-29-honest-risk-realities expired -2.5 days before the slot (lead 3 days)",
-      "draftId": "kd-2026-11-29-honest-risk-realities",
-      "ideaId": "kd-i0007"
+      "reason": "dropped: draft kd-2026-11-29-honest-risk-realities expired -3.7 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-11-30-1230",
       "page": "job_rez",
       "at": "2026-11-30T12:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "jr-i0013",
-      "reason": "Aligns with Priority 1: master resume concept and branching structure.",
-      "draftId": "jr-2026-11-30-master-resume-branching"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-11-30-master-resume-branching expired -2.6 days before the slot (lead 3 days)"
     },
     {
       "slotId": "rishtapatra-2026-11-30-1930",
       "page": "rishtapatra",
       "at": "2026-11-30T19:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "rp-i0033",
-      "reason": "Assigning an existing open idea covering local-first browser security and device storage without an account dependency.",
-      "draftId": "rp-2026-11-30-local-browser-biodata-security"
+      "status": "dropped",
+      "reason": "dropped: draft rp-2026-11-30-local-browser-biodata-security expired -2.3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "kaatdo-2026-12-01-0815",
@@ -133,9 +111,10 @@
       "page": "kaatdo",
       "at": "2026-12-05T11:00:00+05:30",
       "format": "carousel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0030",
-      "reason": "Uses open carousel idea covering the six core rules and execution mechanics."
+      "reason": "Uses open carousel idea covering the six core rules and execution mechanics.",
+      "draftId": "kd-2026-12-05-six-rule-enforcements"
     },
     {
       "slotId": "rishtapatra-2026-12-05-1930",
@@ -307,6 +286,24 @@
       "status": "planned",
       "ideaId": "jr-i0020",
       "reason": "Assigning backlog idea on branch score tracking to meet priority one on honest master resume branching."
+    },
+    {
+      "slotId": "job_rez-2026-12-16-1230",
+      "page": "job_rez",
+      "at": "2026-12-16T12:30:00+05:30",
+      "format": "carousel",
+      "status": "planned",
+      "ideaId": "jr-i0015",
+      "reason": "Assigning existing open carousel idea focusing on deterministic role matching to fulfill priority one."
+    },
+    {
+      "slotId": "rishtapatra-2026-12-16-1930",
+      "page": "rishtapatra",
+      "at": "2026-12-16T19:30:00+05:30",
+      "format": "carousel",
+      "status": "planned",
+      "ideaId": "rp-i0017",
+      "reason": "Assigning an existing open idea covering privacy and free Janam Kundali computed on the user's device."
     }
   ]
 }

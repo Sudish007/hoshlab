@@ -1,0 +1,153 @@
+{
+  "id": "kd-2026-12-05-six-rule-enforcements",
+  "page": "kaatdo",
+  "ideaId": "kd-i0030",
+  "slotId": "kaatdo-2026-12-05-1100",
+  "slotAt": "2026-12-05T11:00:00+05:30",
+  "format": "carousel",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-03T03:11:36+05:30",
+  "updatedAt": "2026-12-03T03:11:36+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261203-0311-57d859",
+  "caption": "Six rules define when your broker session shuts down. Configure max_daily_loss, profit_target, max_trades, kill_time, kill_days, and kill_dates. When any limit breaches, KaatDo cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears across supported brokers. kaatdo.com काट दो. KaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed. #KaatDo #KillSwitch #TradingRules #RiskManagement #FandO #TradingDiscipline #BrokerAPI #TerminalLock",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#TradingRules",
+    "#RiskManagement",
+    "#FandO",
+    "#TradingDiscipline",
+    "#BrokerAPI",
+    "#TerminalLock"
+  ],
+  "altText": "Carousel slide 1 of 6 showing Six Rules Define When Your Broker Session Shuts Down text artwork.",
+  "factsUsed": [
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f04",
+      "quote": "Six rules: max_daily_loss, profit_target, max_trades, kill_time, kill_days, kill_dates"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "slides": [
+    {
+      "heading": "Six Rules Define Session Shutdown",
+      "body": "Configure parameters before market open to protect your trading capital.",
+      "altText": "Slide 1: Six Rules Define Session Shutdown and configure parameters text."
+    },
+    {
+      "heading": "Max Daily Loss Rule",
+      "body": "Set your absolute threshold for daily capital drawdown.",
+      "altText": "Slide 2: Max Daily Loss Rule and set absolute threshold text."
+    },
+    {
+      "heading": "Profit Target Rule",
+      "body": "Lock in gains when your session target is reached.",
+      "altText": "Slide 3: Profit Target Rule and lock in gains text."
+    },
+    {
+      "heading": "Max Trades Rule",
+      "body": "Limit total order executions to prevent overtrading.",
+      "altText": "Slide 4: Max Trades Rule and limit total order executions text."
+    },
+    {
+      "heading": "Time and Calendar Rules",
+      "body": "Enforce strict cutoff times, specific trading days, and date limits.",
+      "altText": "Slide 5: Time and Calendar Rules with cutoff times and date limits text."
+    },
+    {
+      "heading": "Breach Action",
+      "body": "Pending orders cancel, positions square off, and the account locks.",
+      "altText": "Slide 6: Breach Action with pending orders cancel and account locks text."
+    }
+  ],
+  "altTexts": [
+    "Slide 1: Six Rules Define Session Shutdown and configure parameters text.",
+    "Slide 2: Max Daily Loss Rule and set absolute threshold text.",
+    "Slide 3: Profit Target Rule and lock in gains text.",
+    "Slide 4: Max Trades Rule and limit total order executions text.",
+    "Slide 5: Time and Calendar Rules with cutoff times and date limits text.",
+    "Slide 6: Breach Action with pending orders cancel and account locks text."
+  ],
+  "writerNote": "Carousel strictly uses offered facts for the six rules and breach actions. Disclaimers applied verbatim. No emojis or forbidden words used.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-05-six-rule-enforcements/slide-1-46236931.jpg",
+      "bytes": 82643,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "46236931e06ed768bc558faa917dcf81efab0956216108be1b7b904798832b54",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-05-six-rule-enforcements/slide-1-46236931.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-05-six-rule-enforcements/slide-1-46236931.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-05-six-rule-enforcements/slide-2-7741c88c.jpg",
+      "bytes": 58200,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "7741c88c4643854bd32ebc6066bc0ae35b9266dd32548c552960b6055f467fb8",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-05-six-rule-enforcements/slide-2-7741c88c.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-05-six-rule-enforcements/slide-2-7741c88c.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-05-six-rule-enforcements/slide-3-b5973f48.jpg",
+      "bytes": 53393,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "b5973f48fc0f3515ff503727fccb3993cea7daaeb68150295e03570785c2fc44",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-05-six-rule-enforcements/slide-3-b5973f48.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-05-six-rule-enforcements/slide-3-b5973f48.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-05-six-rule-enforcements/slide-4-26efa775.jpg",
+      "bytes": 54177,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "26efa77529b9e97ce7290899fda2762575ad8eb17a10eebf418dd034e2eb9adf",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-05-six-rule-enforcements/slide-4-26efa775.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-05-six-rule-enforcements/slide-4-26efa775.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-05-six-rule-enforcements/slide-5-54a08e06.jpg",
+      "bytes": 65710,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "54a08e069c3bd503cfd078751dde916d98709cf8a418b92de25fc5c46519b3e5",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-05-six-rule-enforcements/slide-5-54a08e06.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-05-six-rule-enforcements/slide-5-54a08e06.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-05-six-rule-enforcements/slide-6-6d96398e.jpg",
+      "bytes": 61191,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "6d96398ecc7999b888ab3c00d8948182a8b59bca4a0e39e16be56b30db4bd5f8",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-05-six-rule-enforcements/slide-6-6d96398e.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-05-six-rule-enforcements/slide-6-6d96398e.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "6 slides · variant A · dark console palette",
+  "qaRef": "drafts/kd-2026-12-05-six-rule-enforcements/qa.json"
+}
