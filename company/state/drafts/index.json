@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:11:36+05:30",
+  "updatedAt": "2026-12-03T23:44:54+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -367,12 +367,12 @@
     {
       "id": "jr-2026-12-01-watermark-free-pdf-export",
       "page": "job_rez",
-      "status": "queued",
+      "status": "expired",
       "format": "image",
       "slotId": "job_rez-2026-12-01-1230",
       "slotAt": "2026-12-01T12:30:00+05:30",
       "revision": 2,
-      "updatedAt": "2026-11-28T13:28:49+05:30",
+      "updatedAt": "2026-12-03T23:44:54+05:30",
       "qa": true
     },
     {
@@ -708,12 +708,12 @@
     {
       "id": "kd-2026-12-01-server-side-risk-rule-execution",
       "page": "kaatdo",
-      "status": "queued",
+      "status": "expired",
       "format": "image",
       "slotId": "kaatdo-2026-12-01-0815",
       "slotAt": "2026-12-01T08:15:00+05:30",
       "revision": 2,
-      "updatedAt": "2026-11-29T13:08:41+05:30",
+      "updatedAt": "2026-12-03T23:44:54+05:30",
       "qa": true
     },
     {
