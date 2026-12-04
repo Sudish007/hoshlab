@@ -1,50 +1,22 @@
 {
-  "generatedAt": "2026-12-03T03:11:36+05:30",
+  "generatedAt": "2026-12-04T06:42:12+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "kaatdo-2026-11-29-1100",
-      "page": "kaatdo",
-      "at": "2026-11-29T11:00:00+05:30",
-      "format": "reel",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-11-29-honest-risk-realities expired -3.7 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "job_rez-2026-11-30-1230",
-      "page": "job_rez",
-      "at": "2026-11-30T12:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-11-30-master-resume-branching expired -2.6 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "rishtapatra-2026-11-30-1930",
-      "page": "rishtapatra",
-      "at": "2026-11-30T19:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft rp-2026-11-30-local-browser-biodata-security expired -2.3 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "kaatdo-2026-12-01-0815",
       "page": "kaatdo",
       "at": "2026-12-01T08:15:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "kd-i0027",
-      "reason": "Directly targets CEO Priority 1 by covering the six rules and immediate order cancellation actions in an image format.",
-      "draftId": "kd-2026-12-01-server-side-risk-rule-execution"
+      "status": "dropped",
+      "reason": "dropped: draft kd-2026-12-01-server-side-risk-rule-execution expired -2.9 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-01-1230",
       "page": "job_rez",
       "at": "2026-12-01T12:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "jr-i0024",
-      "reason": "Aligns with Priority 2: detailing watermark-free export options and flexibility.",
-      "draftId": "jr-2026-12-01-watermark-free-pdf-export"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-01-watermark-free-pdf-export expired -2.8 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-02-1230",
@@ -121,18 +93,20 @@
       "page": "rishtapatra",
       "at": "2026-12-05T19:30:00+05:30",
       "format": "reel",
-      "status": "planned",
+      "status": "rework",
       "ideaId": "rp-i0007",
-      "reason": "backlog idea rp-i0007 (Safe Matchmaking On Rishta Connect)"
+      "reason": "backlog idea rp-i0007 (Safe Matchmaking On Rishta Connect)",
+      "draftId": "rp-2026-12-05-safe-matchmaking-on-rishta-connect"
     },
     {
       "slotId": "kaatdo-2026-12-06-1100",
       "page": "kaatdo",
       "at": "2026-12-06T11:00:00+05:30",
       "format": "reel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0014",
-      "reason": "This idea directly addresses the re-fire loop mechanism and limitations of the kill switch, matching the priority on kill switch execution."
+      "reason": "This idea directly addresses the re-fire loop mechanism and limitations of the kill switch, matching the priority on kill switch execution.",
+      "draftId": "kd-2026-12-06-second-level-square-off"
     },
     {
       "slotId": "job_rez-2026-12-07-1230",
@@ -304,6 +278,24 @@
       "status": "planned",
       "ideaId": "rp-i0017",
       "reason": "Assigning an existing open idea covering privacy and free Janam Kundali computed on the user's device."
+    },
+    {
+      "slotId": "kaatdo-2026-12-17-0815",
+      "page": "kaatdo",
+      "at": "2026-12-17T08:15:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "kd-i0038",
+      "reason": "Assigning an open idea aligned with priority 1 covering server-side kill switch mechanics."
+    },
+    {
+      "slotId": "job_rez-2026-12-17-1230",
+      "page": "job_rez",
+      "at": "2026-12-17T12:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "jr-i0040",
+      "reason": "Assigning an open idea focusing on master resume branching and role scoring to cover priority one."
     }
   ]
 }

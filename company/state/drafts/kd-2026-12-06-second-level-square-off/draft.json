@@ -1,0 +1,93 @@
+{
+  "id": "kd-2026-12-06-second-level-square-off",
+  "page": "kaatdo",
+  "ideaId": "kd-i0014",
+  "slotId": "kaatdo-2026-12-06-1100",
+  "slotAt": "2026-12-06T11:00:00+05:30",
+  "format": "reel",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-04T06:42:12+05:30",
+  "updatedAt": "2026-12-04T06:42:12+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261204-0642-d27f7b",
+  "caption": "Enforcement runs through a re-fire loop when limits breach.\n\nExcept at Dhan, no broker-level block trading API exists. When your account enters a LOCKED state, trades are squared off within seconds rather than prevented outright.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI. Broker API execution is never guaranteed.",
+  "hashtags": [
+    "#KaatDo",
+    "#RiskManagement",
+    "#TradingDiscipline",
+    "#ServerSide",
+    "#FandO",
+    "#TradingTools"
+  ],
+  "altText": "Text overlay: Enforcement runs through a re-fire loop. KaatDo.",
+  "factsUsed": [
+    {
+      "factId": "kd-f08",
+      "quote": "no broker-level \"block trading\" API exists except at Dhan; the LOCKED state is enforced by a re-fire loop, so trades are squared off within seconds, not prevented outright"
+    }
+  ],
+  "reel": {
+    "style": "kinetic",
+    "durationSec": 16,
+    "scenes": [
+      {
+        "text": "Trades are squared off within seconds.",
+        "seconds": 4
+      },
+      {
+        "text": "No block trading API exists except at Dhan.",
+        "seconds": 4
+      },
+      {
+        "text": "The LOCKED state relies on a re-fire loop.",
+        "seconds": 4
+      },
+      {
+        "text": "Execution cuts losses fast. काट दो.",
+        "seconds": 4
+      }
+    ]
+  },
+  "writerNote": "Adjusted caption wording to reduce Jaccard similarity against recent captions while strictly maintaining the fact and disclaimer requirements.",
+  "media": [
+    {
+      "kind": "video",
+      "path": "media/kd-2026-12-06-second-level-square-off/reel-4cf547f1.mp4",
+      "bytes": 135700,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "4cf547f1b05bfdcc5bad357af883ec5a2b4180b976323d54d01b8c57cfe89627",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-06-second-level-square-off/reel-4cf547f1.mp4",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-06-second-level-square-off/reel-4cf547f1.mp4",
+      "durationSec": 16,
+      "probe": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixFmt": "yuv420p",
+        "frameRate": "30/1",
+        "durationSec": 16,
+        "bytes": 135700,
+        "faststart": true
+      }
+    },
+    {
+      "kind": "poster",
+      "path": "media/kd-2026-12-06-second-level-square-off/poster-5a86d74a.jpg",
+      "bytes": 64986,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "5a86d74af0452d4b8bb7cbb989547f2f25fdc95c2758c44e95b74d568900a98b",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-06-second-level-square-off/poster-5a86d74a.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-06-second-level-square-off/poster-5a86d74a.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/kd-2026-12-06-second-level-square-off/qa.json",
+  "designNote": "reel kinetic · 4 scenes · 16 s · 480 frames · dark console palette"
+}
