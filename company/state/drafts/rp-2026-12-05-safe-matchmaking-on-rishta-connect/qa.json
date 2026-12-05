@@ -1,15 +1,15 @@
 {
   "draftId": "rp-2026-12-05-safe-matchmaking-on-rishta-connect",
-  "revision": 1,
-  "at": "2026-12-04T06:42:12+05:30",
-  "passed": false,
+  "revision": 2,
+  "at": "2026-12-05T13:28:52+05:30",
+  "passed": true,
   "deterministic": {
-    "passed": false,
+    "passed": true,
     "checks": [
       {
         "id": "caption_length",
         "ok": true,
-        "detail": "686/2200"
+        "detail": "588/2200"
       },
       {
         "id": "hashtags",
@@ -34,7 +34,7 @@
       {
         "id": "alt_text",
         "ok": true,
-        "detail": "80/100"
+        "detail": "96/100"
       },
       {
         "id": "language",
@@ -44,7 +44,7 @@
       {
         "id": "media_spec",
         "ok": true,
-        "detail": "h264 1080x1920 yuv420p 30/1 20 s 199 KB faststart; poster 1080x1920 jpeg 71 KB"
+        "detail": "h264 1080x1920 yuv420p 30/1 20 s 211 KB faststart; poster 1080x1920 jpeg 71 KB"
       },
       {
         "id": "links",
@@ -58,8 +58,8 @@
       },
       {
         "id": "duplicate",
-        "ok": false,
-        "detail": "max jaccard 0.66 over 28 recent captions"
+        "ok": true,
+        "detail": "max jaccard 0.10 over 28 recent captions"
       },
       {
         "id": "brand_lint",
@@ -68,10 +68,42 @@
       }
     ]
   },
-  "model": null,
-  "reasons": [
-    "duplicate: max jaccard 0.66 over 28 recent captions"
-  ],
+  "model": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash",
+    "verdict": "pass",
+    "toneScore": 5,
+    "claims": [
+      {
+        "claim": "Rishta Connect introduces human moderation to review profiles thoughtfully",
+        "ok": true,
+        "factId": "rp-f11"
+      },
+      {
+        "claim": "Displaying a 36-point Guna Milan score, such as 'Guna Milan 22.5/36' on match cards",
+        "ok": true,
+        "factId": "rp-f08"
+      },
+      {
+        "claim": "Three tools include biodata maker, Rishta Connect, and Janam Kundali",
+        "ok": true,
+        "factId": "rp-f04"
+      },
+      {
+        "claim": "Scores are indicative; consult your pandit",
+        "ok": true,
+        "factId": "rp-f09"
+      },
+      {
+        "claim": "Site rishtapatra.com",
+        "ok": true,
+        "factId": "rp-f01"
+      }
+    ],
+    "reasons": [],
+    "notes": "Accurate claims fully aligned with brand facts, tone is respectful and calm, and disclaimer fragments ('indicative', 'consult your pandit') are included verbatim."
+  },
+  "reasons": [],
   "mock": false,
-  "runId": "engine-daily-20261204-0642-d27f7b"
+  "runId": "engine-daily-20261205-1328-d25260"
 }

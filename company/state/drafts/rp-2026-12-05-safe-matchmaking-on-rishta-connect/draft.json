@@ -6,36 +6,36 @@
   "slotAt": "2026-12-05T19:30:00+05:30",
   "format": "reel",
   "language": "en",
-  "status": "rework",
-  "revision": 1,
+  "status": "queued",
+  "revision": 2,
   "reworkCount": 1,
   "mock": false,
   "createdAt": "2026-12-04T06:42:12+05:30",
-  "updatedAt": "2026-12-04T06:42:12+05:30",
+  "updatedAt": "2026-12-05T13:28:52+05:30",
   "by": "writer",
-  "runId": "engine-daily-20261204-0642-d27f7b",
-  "caption": "Looking for a rishta without intrusive calls or unverified spam? Rishta Connect brings a calm approach to family matchmaking.\n\nEvery profile submitted to Rishta Connect goes through human moderation to help maintain relevant and genuine connections. Along with human review, match cards show a 36-point Guna Milan score, such as \"Guna Milan 22.5/36\", to help families evaluate compatibility at a glance.\n\nRishtaPatra offers three products: biodata maker, Rishta Connect (matchmaking), and Janam Kundali (free).\n\nNote: Guna Milan scores are indicative; consult your pandit.\n\nExplore Rishta Connect at rishtapatra.com",
+  "runId": "engine-daily-20261205-1328-d25260",
+  "caption": "Finding a genuine partner should feel respectful and calm.\n\nRishta Connect introduces human moderation to review profiles thoughtfully, giving families a peaceful space for matchmaking. You can browse transparent cards displaying a 36-point Guna Milan score, such as \"Guna Milan 22.5/36\", to understand compatibility smoothly.\n\nAlongside our biodata maker and Janam Kundali tools, Rishta Connect is designed for mindful connections.\n\nReminder: Scores are indicative; consult your pandit.\n\nLearn more at rishtapatra.com",
   "hashtags": [
     "#RishtaPatra",
     "#RishtaConnect",
     "#Matchmaking",
+    "#Rishta",
     "#Biodata",
-    "#Kundali",
     "#GunaMilan"
   ],
-  "altText": "Reel text overlay about safe matchmaking and human moderation on Rishta Connect.",
+  "altText": "Kinetic text reel graphic highlighting human moderation and Guna Milan scores on Rishta Connect.",
   "factsUsed": [
     {
-      "factId": "rp-f04",
-      "quote": "Three products: biodata maker · Rishta Connect (matchmaking) · Janam Kundali (free)"
+      "factId": "rp-f11",
+      "quote": "Rishta Connect has human moderation"
     },
     {
       "factId": "rp-f08",
       "quote": "36-point Guna Milan score shown on Rishta Connect match cards (\"Guna Milan 22.5/36\")"
     },
     {
-      "factId": "rp-f11",
-      "quote": "Rishta Connect has human moderation"
+      "factId": "rp-f04",
+      "quote": "Three products: biodata maker · Rishta Connect (matchmaking) · Janam Kundali (free)"
     },
     {
       "factId": "rp-f09",
@@ -51,34 +51,34 @@
         "seconds": 4
       },
       {
-        "text": "Rishta Connect offers calm matchmaking.",
+        "text": "Rishta Connect provides calm matchmaking.",
         "seconds": 4
       },
       {
-        "text": "Every profile has human moderation.",
+        "text": "Every profile undergoes human moderation.",
         "seconds": 4
       },
       {
-        "text": "Review compatibility with Guna Milan scores.",
+        "text": "Match cards feature a 36-point Guna Milan score.",
         "seconds": 4
       },
       {
-        "text": "Find your rishta at rishtapatra.com",
+        "text": "Start your journey at rishtapatra.com",
         "seconds": 4
       }
     ]
   },
-  "writerNote": "Used kinetic reel format with 5 scenes summing to 20 seconds. Included required disclaimer fragments for guna milan and consulted pandit.",
+  "writerNote": "Rewrote the caption completely to fix high Jaccard similarity against recent post #4. Kept valid kinetic reel structure totaling 20s (5 scenes x 4s). Preserved mandatory disclaimer fragments verbatim ('indicative' and 'consult your pandit').",
   "media": [
     {
       "kind": "video",
-      "path": "media/rp-2026-12-05-safe-matchmaking-on-rishta-connect/reel-ce187b32.mp4",
-      "bytes": 198994,
+      "path": "media/rp-2026-12-05-safe-matchmaking-on-rishta-connect/reel-3b99d7ff.mp4",
+      "bytes": 211129,
       "width": 1080,
       "height": 1920,
-      "sha256": "ce187b32072d23de6126a785d82ff89e44c9d97286d439122319036aa6d7f9b7",
-      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-05-safe-matchmaking-on-rishta-connect/reel-ce187b32.mp4",
-      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-05-safe-matchmaking-on-rishta-connect/reel-ce187b32.mp4",
+      "sha256": "3b99d7ffb8c8eee812a184355e32f22d9fc8f455b43664157fb04c26129cfa95",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-05-safe-matchmaking-on-rishta-connect/reel-3b99d7ff.mp4",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-05-safe-matchmaking-on-rishta-connect/reel-3b99d7ff.mp4",
       "durationSec": 20,
       "probe": {
         "ok": true,
@@ -88,7 +88,7 @@
         "pixFmt": "yuv420p",
         "frameRate": "30/1",
         "durationSec": 20,
-        "bytes": 198994,
+        "bytes": 211129,
         "faststart": true
       }
     },
@@ -104,10 +104,6 @@
     }
   ],
   "publishAttempts": [],
-  "designNote": "reel kinetic · 5 scenes · 20 s · 600 frames · cream and maroon",
   "qaRef": "drafts/rp-2026-12-05-safe-matchmaking-on-rishta-connect/qa.json",
-  "qaReasons": [
-    "duplicate: max jaccard 0.66 over 28 recent captions",
-    "invalid_output: $.reel: required for format reel"
-  ]
+  "designNote": "reel kinetic · 5 scenes · 20 s · 600 frames · cream and maroon"
 }
