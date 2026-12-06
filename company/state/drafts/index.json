@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:15:28+05:30",
+  "updatedAt": "2026-12-06T15:57:21+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -400,12 +400,12 @@
     {
       "id": "jr-2026-12-04-master-branch-workflow",
       "page": "job_rez",
-      "status": "queued",
+      "status": "expired",
       "format": "reel",
       "slotId": "job_rez-2026-12-04-1230",
       "slotAt": "2026-12-04T12:30:00+05:30",
       "revision": 1,
-      "updatedAt": "2026-12-01T21:49:04+05:30",
+      "updatedAt": "2026-12-06T15:57:21+05:30",
       "qa": true
     },
     {
