@@ -1,32 +1,14 @@
 {
-  "generatedAt": "2026-12-05T13:28:52+05:30",
+  "generatedAt": "2026-12-06T13:15:28+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "job_rez-2026-12-02-1230",
-      "page": "job_rez",
-      "at": "2026-12-02T12:30:00+05:30",
-      "format": "carousel",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-02-live-jobs-panel-tracking expired -3 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "rishtapatra-2026-12-02-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-02T19:30:00+05:30",
-      "format": "carousel",
-      "status": "dropped",
-      "reason": "dropped: draft rp-2026-12-02-three-core-tools-family-guide expired -2.7 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "kaatdo-2026-12-03-0815",
       "page": "kaatdo",
       "at": "2026-12-03T08:15:00+05:30",
       "format": "image",
       "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-03-six-rule-suite expired -2.2 days before the slot (lead 3 days)",
-      "draftId": "kd-2026-12-03-six-rule-suite",
-      "ideaId": "kd-i0023"
+      "reason": "dropped: draft kd-2026-12-03-six-rule-suite expired -3.2 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-03-1230",
@@ -34,19 +16,17 @@
       "at": "2026-12-03T12:30:00+05:30",
       "format": "image",
       "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-03-master-resume-branching-workflow expired -2 days before the slot (lead 3 days)",
-      "draftId": "jr-2026-12-03-master-resume-branching-workflow",
-      "ideaId": "jr-i0028"
+      "reason": "dropped: draft jr-2026-12-03-master-resume-branching-workflow expired -3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-04-1230",
       "page": "job_rez",
       "at": "2026-12-04T12:30:00+05:30",
       "format": "reel",
-      "status": "queued",
-      "ideaId": "jr-i0023",
-      "reason": "Assigning open reel idea covering master resume and branching structure priority.",
-      "draftId": "jr-2026-12-04-master-branch-workflow"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-04-master-branch-workflow expired -2 days before the slot (lead 3 days)",
+      "draftId": "jr-2026-12-04-master-branch-workflow",
+      "ideaId": "jr-i0023"
     },
     {
       "slotId": "rishtapatra-2026-12-04-1930",
@@ -93,18 +73,20 @@
       "page": "job_rez",
       "at": "2026-12-07T12:30:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "rework",
       "ideaId": "jr-i0035",
-      "reason": "Assigning open idea jr-i0035 to fulfill the Sunday image slot focusing on layout rule validation and export."
+      "reason": "Assigning open idea jr-i0035 to fulfill the Sunday image slot focusing on layout rule validation and export.",
+      "draftId": "jr-2026-12-07-layout-rule-validation-steps"
     },
     {
       "slotId": "rishtapatra-2026-12-07-1930",
       "page": "rishtapatra",
       "at": "2026-12-07T19:30:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "rp-i0020",
-      "reason": "Assigning existing open idea rp-i0020 which addresses the priority of local-first processing and free browser-side kundali privacy."
+      "reason": "Assigning existing open idea rp-i0020 which addresses the priority of local-first processing and free browser-side kundali privacy.",
+      "draftId": "rp-2026-12-07-browser-side-kundali-privacy"
     },
     {
       "slotId": "kaatdo-2026-12-08-0815",
@@ -120,18 +102,20 @@
       "page": "job_rez",
       "at": "2026-12-08T12:30:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "jr-i0038",
-      "reason": "Assigning existing open idea focusing on deterministic role matching and taxonomy scoring in accordance with priority one."
+      "reason": "Assigning existing open idea focusing on deterministic role matching and taxonomy scoring in accordance with priority one.",
+      "draftId": "jr-2026-12-08-deterministic-scoring-mechanism"
     },
     {
       "slotId": "job_rez-2026-12-09-1230",
       "page": "job_rez",
       "at": "2026-12-09T12:30:00+05:30",
       "format": "carousel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "jr-i0031",
-      "reason": "Matches priority 2 on layout rules and unwatermarked exports."
+      "reason": "Matches priority 2 on layout rules and unwatermarked exports.",
+      "draftId": "jr-2026-12-09-structural-layout-checks-and-free-export"
     },
     {
       "slotId": "rishtapatra-2026-12-09-1930",
@@ -303,6 +287,24 @@
       "status": "planned",
       "ideaId": "kd-i0040",
       "reason": "Directly matches Priority 1 with a multi-step carousel detailing server-side mechanics across the six supported brokers."
+    },
+    {
+      "slotId": "rishtapatra-2026-12-19-1930",
+      "page": "rishtapatra",
+      "at": "2026-12-19T19:30:00+05:30",
+      "format": "reel",
+      "status": "planned",
+      "ideaId": "rp-i0034",
+      "reason": "Directly matches Priority 2 by highlighting client-side Janam Kundali computation in reel format."
+    },
+    {
+      "slotId": "kaatdo-2026-12-20-1100",
+      "page": "kaatdo",
+      "at": "2026-12-20T11:00:00+05:30",
+      "format": "reel",
+      "status": "planned",
+      "ideaId": "kd-i0044",
+      "reason": "Fills the open reel slot with priority 1 focus on server-side kill switch mechanics across supported brokers."
     }
   ]
 }

@@ -1,0 +1,106 @@
+{
+  "id": "jr-2026-12-09-structural-layout-checks-and-free-export",
+  "page": "job_rez",
+  "ideaId": "jr-i0031",
+  "slotId": "job_rez-2026-12-09-1230",
+  "slotAt": "2026-12-09T12:30:00+05:30",
+  "format": "carousel",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-06T13:15:28+05:30",
+  "updatedAt": "2026-12-06T13:15:28+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261206-1315-ed1a60",
+  "caption": "Live feedback on document architecture avoids formatting surprises downstream.\n\nJobRez monitors six specific layout metrics directly on the rendered output following each keystroke. The monitored standards cover single-column order, standard headings, real bullet lists, selectable text, an absence of tables or floats, and a body text size of at least 9.5pt. Keep in mind this is not a certification against any ATS vendor, but rather a direct mechanical check on structure.\n\nWhen drafting finishes, export options include PDF, plain text, and Word formats. On the free tier, PDF and plain-text downloads are unlimited and watermark-free. Word (.docx) output is accessible via Pro.\n\nReview layout rules and build an uncorrupted master resume at jobrez.com.",
+  "hashtags": [
+    "#JobRezFormatCheckers7729104"
+  ],
+  "altText": "Branded graphic with heading Live Output Checks and bulleted points on formatting rules.",
+  "factsUsed": [
+    {
+      "factId": "jr-f07",
+      "quote": "Six layout rules measured on the rendered page after every edit (single-column order, standard headings, real bullet lists, selectable text, no tables or floats, body text of at least 9.5pt); \"not a certification against any ATS vendor\""
+    },
+    {
+      "factId": "jr-f09",
+      "quote": "Exports to PDF, Word and plain text; PDF and plain-text export are unlimited and watermark-free on the free plan; Word (.docx) export is Pro"
+    }
+  ],
+  "slides": [
+    {
+      "heading": "Live Output Checks",
+      "body": "Six layout rules are measured on the rendered page after every edit to flag issues as you type.",
+      "altText": "Slide 1 graphic displaying headline Live Output Checks and text on live measurement."
+    },
+    {
+      "heading": "Measured Criteria",
+      "body": "Measurements evaluate single-column order, standard headings, real bullet lists, selectable text, no tables or floats, and body text of at least 9.5pt.",
+      "altText": "Slide 2 graphic detailing layout criteria such as selectable text and standard headings."
+    },
+    {
+      "heading": "Structural Scope",
+      "body": "This automated audit serves as a layout sanity check. It is not a certification against any ATS vendor.",
+      "altText": "Slide 3 card noting checks are not a certification against any ATS vendor."
+    },
+    {
+      "heading": "Export Options",
+      "body": "Exports to PDF, Word and plain text. PDF and plain-text export are unlimited and watermark-free on the free plan; Word (.docx) export is Pro.",
+      "altText": "Slide 4 card highlighting unlimited watermark-free PDF and plain text downloads."
+    }
+  ],
+  "altTexts": [
+    "Slide 1 graphic displaying headline Live Output Checks and text on live measurement.",
+    "Slide 2 graphic detailing layout criteria such as selectable text and standard headings.",
+    "Slide 3 card noting checks are not a certification against any ATS vendor.",
+    "Slide 4 card highlighting unlimited watermark-free PDF and plain text downloads."
+  ],
+  "writerNote": "Rework addressed Jaccard similarity failure against recent captions by rewording the caption lead, framing the layout rules around downstream integrity, and keeping phrasing fresh while preserving exact fact constraints and required quotes.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-09-structural-layout-checks-and-free-export/slide-1-5c38ea53.jpg",
+      "bytes": 74380,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "5c38ea53ac37c83719a3c1b2f042e713c8451b7e8540ec1d28bd07909875f958",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-09-structural-layout-checks-and-free-export/slide-1-5c38ea53.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-09-structural-layout-checks-and-free-export/slide-1-5c38ea53.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-09-structural-layout-checks-and-free-export/slide-2-a26115c9.jpg",
+      "bytes": 91589,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "a26115c923e3a51e11ebb7e6c6e7399aa214b66d2ad0c300fc4089312e9c8442",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-09-structural-layout-checks-and-free-export/slide-2-a26115c9.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-09-structural-layout-checks-and-free-export/slide-2-a26115c9.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-09-structural-layout-checks-and-free-export/slide-3-cf57749f.jpg",
+      "bytes": 73725,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "cf57749f7a7461c50df66c8d94f650f36e3f273ef2721c57b6896c0b780dfea8",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-09-structural-layout-checks-and-free-export/slide-3-cf57749f.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-09-structural-layout-checks-and-free-export/slide-3-cf57749f.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-09-structural-layout-checks-and-free-export/slide-4-9554414b.jpg",
+      "bytes": 89896,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "9554414bf8b99e70a1bece7119e46c2ac6a0bc9f18a3d2bf849f75b557064b50",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-09-structural-layout-checks-and-free-export/slide-4-9554414b.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-09-structural-layout-checks-and-free-export/slide-4-9554414b.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/jr-2026-12-09-structural-layout-checks-and-free-export/qa.json",
+  "designNote": "4 slides · variant A · cream on ink"
+}

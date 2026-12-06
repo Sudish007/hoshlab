@@ -1,0 +1,66 @@
+{
+  "id": "rp-2026-12-07-browser-side-kundali-privacy",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0020",
+  "slotId": "rishtapatra-2026-12-07-1930",
+  "slotAt": "2026-12-07T19:30:00+05:30",
+  "format": "image",
+  "language": "hi",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-06T13:15:28+05:30",
+  "updatedAt": "2026-12-06T13:15:28+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261206-1315-ed1a60",
+  "caption": "जन्म कुंडली बनाते समय आपकी जानकारी आपके फोन से बाहर नहीं जाती।\n\nRishtaPatra पर आप बिना किसी चिंता के अपनी निजता बनाए रख सकते हैं। RishtaPatra offers three products: biodata maker · Rishta Connect (matchmaking) · Janam Kundali (free).\n\nजब आप Janam Kundali विकल्प चुनते हैं, तो Janam Kundali is computed client-side (the astrology engine runs in the browser); no request carries birth data. साथ ही, बायोडाटा एडिटर में every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional.\n\nकुंडली विवरण केवल indicative हैं; कृपया अपने पंडित से सलाह लें।\n\nविज़िट करें: rishtapatra.com",
+  "hashtags": [
+    "#RishtaPatra",
+    "#JanamKundali",
+    "#BiodataMaker",
+    "#PrivacyFirst",
+    "#Rishta"
+  ],
+  "altText": "Graphic titled Janam Kundali on your device with facts stating birth data stays in your browser.",
+  "factsUsed": [
+    {
+      "factId": "rp-f04",
+      "quote": "Three products: biodata maker · Rishta Connect (matchmaking) · Janam Kundali (free)"
+    },
+    {
+      "factId": "rp-f07",
+      "quote": "Janam Kundali is computed client-side (the astrology engine runs in the browser); no request carries birth data"
+    },
+    {
+      "factId": "rp-f05",
+      "quote": "every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional"
+    }
+  ],
+  "artwork": {
+    "headline": "Janam Kundali on your device",
+    "subline": "जन्म कुंडली विवरण आपके ब्राउज़र में ही तैयार होते हैं।",
+    "facts": [
+      "Janam Kundali engine runs client-side in the browser",
+      "No network request carries your birth data",
+      "Saved on your device without mandatory account"
+    ],
+    "footer": "rishtapatra.com"
+  },
+  "writerNote": "Used rp-f07 and rp-f05 strictly adhering to local-first browser qualification. Added mandatory disclaimer verbatim: 'indicative' and 'अपने पंडित से सलाह लें' for the trigger 'कुंडली'.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-07-browser-side-kundali-privacy/image-1-041ad759.jpg",
+      "bytes": 113935,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "041ad759f1cd133cb685f5b31c69f1b3c375187b6c5d3b0e672943d7326a8940",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-07-browser-side-kundali-privacy/image-1-041ad759.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-07-browser-side-kundali-privacy/image-1-041ad759.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · cream and maroon",
+  "qaRef": "drafts/rp-2026-12-07-browser-side-kundali-privacy/qa.json"
+}

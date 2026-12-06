@@ -1,0 +1,62 @@
+{
+  "id": "jr-2026-12-07-layout-rule-validation-steps",
+  "page": "job_rez",
+  "ideaId": "jr-i0035",
+  "slotId": "job_rez-2026-12-07-1230",
+  "slotAt": "2026-12-07T12:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "rework",
+  "revision": 2,
+  "reworkCount": 2,
+  "mock": false,
+  "createdAt": "2026-12-06T13:15:28+05:30",
+  "updatedAt": "2026-12-06T13:15:28+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261206-1315-ed1a60",
+  "caption": "Ensure document structure safety before exporting to PDF and plain text. JobRez inspects six layout rules directly on the rendered output whenever you make an edit: single-column order, standard headings, real bullet lists, selectable text, no tables or floats, and body text of at least 9.5pt. This evaluation is not a certification against any ATS vendor. The system exports to PDF, Word and plain text. Downloads for PDF and plain text remain unlimited and watermark-free under the free plan, while Word (.docx) export is Pro. Visit jobrez.com to inspect your master resume.",
+  "hashtags": [
+    "#JobRez"
+  ],
+  "altText": "Branded card showing six layout rules measured on rendered documents and free PDF export options",
+  "factsUsed": [
+    {
+      "factId": "jr-f07",
+      "quote": "Six layout rules measured on the rendered page after every edit (single-column order, standard headings, real bullet lists, selectable text, no tables or floats, body text of at least 9.5pt); \"not a certification against any ATS vendor\""
+    },
+    {
+      "factId": "jr-f09",
+      "quote": "Exports to PDF, Word and plain text; PDF and plain-text export are unlimited and watermark-free on the free plan; Word (.docx) export is Pro"
+    }
+  ],
+  "artwork": {
+    "headline": "Layout Rule Validation",
+    "subline": "Measured on the rendered page after every edit.",
+    "facts": [
+      "Single-column order, selectable text, body text >= 9.5pt",
+      "Standard headings, real bullet lists, no tables or floats",
+      "Unlimited watermark-free PDF and plain text exports"
+    ],
+    "footer": "jobrez.com"
+  },
+  "writerNote": "Restructured the caption significantly to drop Jaccard similarity against recent captions while maintaining required quotes from jr-f07 and jr-f09.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-07-layout-rule-validation-steps/image-1-b60cec95.jpg",
+      "bytes": 111651,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "b60cec959a8571954f30365d174ff8ce7c2b242497a8dc11c03fb6cccbce8b85",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-07-layout-rule-validation-steps/image-1-b60cec95.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-07-layout-rule-validation-steps/image-1-b60cec95.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/jr-2026-12-07-layout-rule-validation-steps/qa.json",
+  "designNote": "variant A · violet on cream",
+  "qaReasons": [
+    "Remove 'Ensure document structure safety': the phrase triggers an unsourced claim and violates the forbidden pattern rule around ATS/structure safety promises ('Ensure document structure safety').",
+    "claim without a fact id: \"Ensure document structure safety before exporting to PDF and plain text\""
+  ]
+}

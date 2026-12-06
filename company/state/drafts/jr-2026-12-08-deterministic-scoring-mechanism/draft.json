@@ -1,0 +1,62 @@
+{
+  "id": "jr-2026-12-08-deterministic-scoring-mechanism",
+  "page": "job_rez",
+  "ideaId": "jr-i0038",
+  "slotId": "job_rez-2026-12-08-1230",
+  "slotAt": "2026-12-08T12:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-06T13:15:28+05:30",
+  "updatedAt": "2026-12-06T13:15:28+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261206-1315-ed1a60",
+  "caption": "Job DNA scores each resume branch deterministically without external models.\n\nJobRez uses one master resume where branches are copies tailored per role, with each branch scored against the posting in Job DNA.\n\nThe scoring mechanism is fully deterministic. It relies on a curated technology taxonomy with aliases and whole-word matching. Required terms are weighted double, while preferred terms are weighted once. There is no cloud AI and no external verification.\n\nExplore role matching at jobrez.com.",
+  "hashtags": [
+    "#JobRez",
+    "#Resume",
+    "#TechCareers",
+    "#SoftwareEngineering",
+    "#EngineeringJobs",
+    "#CareerTools"
+  ],
+  "altText": "Graphic card explaining deterministic role matching and term weighting in Job DNA.",
+  "factsUsed": [
+    {
+      "factId": "jr-f04",
+      "quote": "One master resume; branches are copies tailored per role; each branch is scored against the posting in Job DNA"
+    },
+    {
+      "factId": "jr-f05",
+      "quote": "Role match is deterministic: a curated technology taxonomy with aliases, whole-word matching, required terms weighted double and preferred terms once; no cloud AI, no external verification"
+    }
+  ],
+  "artwork": {
+    "headline": "Deterministic Role Scoring",
+    "subline": "How Job DNA matches tailored resume branches against target postings",
+    "facts": [
+      "Curated technology taxonomy with aliases and whole-word matching",
+      "Required terms weighted double, preferred terms weighted once",
+      "No cloud AI and no external verification"
+    ],
+    "footer": "jobrez.com"
+  },
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-08-deterministic-scoring-mechanism/image-1-64fb10a2.jpg",
+      "bytes": 130394,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "64fb10a280a913f53963d07df5be1aee079b862ab3e9a088653e267f92258309",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-08-deterministic-scoring-mechanism/image-1-64fb10a2.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-08-deterministic-scoring-mechanism/image-1-64fb10a2.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · violet on cream",
+  "qaRef": "drafts/jr-2026-12-08-deterministic-scoring-mechanism/qa.json"
+}

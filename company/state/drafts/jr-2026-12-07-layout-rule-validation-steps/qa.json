@@ -1,0 +1,119 @@
+{
+  "draftId": "jr-2026-12-07-layout-rule-validation-steps",
+  "revision": 2,
+  "at": "2026-12-06T13:15:28+05:30",
+  "passed": false,
+  "deterministic": {
+    "passed": true,
+    "checks": [
+      {
+        "id": "caption_length",
+        "ok": true,
+        "detail": "586/2200"
+      },
+      {
+        "id": "hashtags",
+        "ok": true,
+        "detail": "1/8"
+      },
+      {
+        "id": "disclaimer",
+        "ok": true,
+        "detail": "none defined"
+      },
+      {
+        "id": "forbidden",
+        "ok": true,
+        "detail": "25 patterns, no match"
+      },
+      {
+        "id": "numbers_sourced",
+        "ok": true,
+        "detail": "9.5 → jr-f07"
+      },
+      {
+        "id": "alt_text",
+        "ok": true,
+        "detail": "96/100"
+      },
+      {
+        "id": "language",
+        "ok": true,
+        "detail": "ok (en; no Devanagari)"
+      },
+      {
+        "id": "media_spec",
+        "ok": true,
+        "detail": "1080x1350 jpeg 112 KB"
+      },
+      {
+        "id": "links",
+        "ok": true,
+        "detail": "2 link tokens, all on jobrez.com"
+      },
+      {
+        "id": "emoji",
+        "ok": true,
+        "detail": "0/0 (none)"
+      },
+      {
+        "id": "duplicate",
+        "ok": true,
+        "detail": "max jaccard 0.36 over 30 recent captions"
+      },
+      {
+        "id": "brand_lint",
+        "ok": true,
+        "detail": "no OF-2 tokens; no ₹ amounts"
+      }
+    ]
+  },
+  "model": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash",
+    "verdict": "fail",
+    "toneScore": 4,
+    "claims": [
+      {
+        "claim": "Ensure document structure safety before exporting to PDF and plain text",
+        "ok": false
+      },
+      {
+        "claim": "JobRez inspects six layout rules directly on the rendered output whenever you make an edit: single-column order, standard headings, real bullet lists, selectable text, no tables or floats, and body text of at least 9.5pt",
+        "ok": true,
+        "factId": "jr-f07"
+      },
+      {
+        "claim": "This evaluation is not a certification against any ATS vendor",
+        "ok": true,
+        "factId": "jr-f07"
+      },
+      {
+        "claim": "The system exports to PDF, Word and plain text",
+        "ok": true,
+        "factId": "jr-f09"
+      },
+      {
+        "claim": "Downloads for PDF and plain text remain unlimited and watermark-free under the free plan, while Word (.docx) export is Pro",
+        "ok": true,
+        "factId": "jr-f09"
+      },
+      {
+        "claim": "Visit jobrez.com to inspect your master resume",
+        "ok": true,
+        "factId": "jr-f01"
+      }
+    ],
+    "reasons": [
+      "Remove 'Ensure document structure safety': the phrase triggers an unsourced claim and violates the forbidden pattern rule around ATS/structure safety promises ('Ensure document structure safety').",
+      "claim without a fact id: \"Ensure document structure safety before exporting to PDF and plain text\""
+    ],
+    "notes": "The opening sentence uses 'Ensure ... safety', which introduces an unsupported claim and borders on forbidden ATS-guarantee patterns. Keep copy strictly grounded in the factual layout rules check."
+  },
+  "reasons": [
+    "Remove 'Ensure document structure safety': the phrase triggers an unsourced claim and violates the forbidden pattern rule around ATS/structure safety promises ('Ensure document structure safety').",
+    "claim without a fact id: \"Ensure document structure safety before exporting to PDF and plain text\""
+  ],
+  "mock": false,
+  "runId": "engine-daily-20261206-1315-ed1a60"
+}
