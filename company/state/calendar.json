@@ -1,52 +1,32 @@
 {
-  "generatedAt": "2026-12-06T13:15:28+05:30",
+  "generatedAt": "2026-12-07T13:58:47+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "kaatdo-2026-12-03-0815",
-      "page": "kaatdo",
-      "at": "2026-12-03T08:15:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-03-six-rule-suite expired -3.2 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "job_rez-2026-12-03-1230",
-      "page": "job_rez",
-      "at": "2026-12-03T12:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-03-master-resume-branching-workflow expired -3 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-04-1230",
       "page": "job_rez",
       "at": "2026-12-04T12:30:00+05:30",
       "format": "reel",
       "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-04-master-branch-workflow expired -2 days before the slot (lead 3 days)",
-      "draftId": "jr-2026-12-04-master-branch-workflow",
-      "ideaId": "jr-i0023"
+      "reason": "dropped: draft jr-2026-12-04-master-branch-workflow expired -3.1 days before the slot (lead 3 days)"
     },
     {
       "slotId": "rishtapatra-2026-12-04-1930",
       "page": "rishtapatra",
       "at": "2026-12-04T19:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "rp-i0013",
-      "reason": "Assigning open idea emphasizing local-first privacy and account-free usage matching CEO priority 1.",
-      "draftId": "rp-2026-12-04-local-first-privacy"
+      "status": "dropped",
+      "reason": "dropped: draft rp-2026-12-04-local-first-privacy expired -2.8 days before the slot (lead 3 days)"
     },
     {
       "slotId": "kaatdo-2026-12-05-1100",
       "page": "kaatdo",
       "at": "2026-12-05T11:00:00+05:30",
       "format": "carousel",
-      "status": "queued",
-      "ideaId": "kd-i0030",
-      "reason": "Uses open carousel idea covering the six core rules and execution mechanics.",
-      "draftId": "kd-2026-12-05-six-rule-enforcements"
+      "status": "dropped",
+      "reason": "dropped: draft kd-2026-12-05-six-rule-enforcements expired -2.1 days before the slot (lead 3 days)",
+      "draftId": "kd-2026-12-05-six-rule-enforcements",
+      "ideaId": "kd-i0030"
     },
     {
       "slotId": "rishtapatra-2026-12-05-1930",
@@ -73,7 +53,7 @@
       "page": "job_rez",
       "at": "2026-12-07T12:30:00+05:30",
       "format": "image",
-      "status": "rework",
+      "status": "blocked",
       "ideaId": "jr-i0035",
       "reason": "Assigning open idea jr-i0035 to fulfill the Sunday image slot focusing on layout rule validation and export.",
       "draftId": "jr-2026-12-07-layout-rule-validation-steps"
@@ -93,9 +73,10 @@
       "page": "kaatdo",
       "at": "2026-12-08T08:15:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0032",
-      "reason": "Assigning open idea on breach mechanics to fulfill priority one on automated breach response."
+      "reason": "Assigning open idea on breach mechanics to fulfill priority one on automated breach response.",
+      "draftId": "kd-2026-12-08-breach-mechanics-unlocked"
     },
     {
       "slotId": "job_rez-2026-12-08-1230",
@@ -122,27 +103,30 @@
       "page": "rishtapatra",
       "at": "2026-12-09T19:30:00+05:30",
       "format": "carousel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "rp-i0001",
-      "reason": "Assigned an existing carousel idea matching the priority for the guided 7-step editor and one-page live preview."
+      "reason": "Assigned an existing carousel idea matching the priority for the guided 7-step editor and one-page live preview.",
+      "draftId": "rp-2026-12-09-guided-7-step-biodata-flow"
     },
     {
       "slotId": "kaatdo-2026-12-10-0815",
       "page": "kaatdo",
       "at": "2026-12-10T08:15:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0035",
-      "reason": "Filling slot with priority 1 server-side breach response mechanics."
+      "reason": "Filling slot with priority 1 server-side breach response mechanics.",
+      "draftId": "kd-2026-12-10-server-side-breach-mechanics"
     },
     {
       "slotId": "job_rez-2026-12-10-1230",
       "page": "job_rez",
       "at": "2026-12-10T12:30:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "jr-i0016",
-      "reason": "Assigning an open idea covering structural layout rules, aligning with CEO priority 2."
+      "reason": "Assigning an open idea covering structural layout rules, aligning with CEO priority 2.",
+      "draftId": "jr-2026-12-10-measurable-layout-rules"
     },
     {
       "slotId": "job_rez-2026-12-11-1230",
@@ -305,6 +289,15 @@
       "status": "planned",
       "ideaId": "kd-i0044",
       "reason": "Fills the open reel slot with priority 1 focus on server-side kill switch mechanics across supported brokers."
+    },
+    {
+      "slotId": "job_rez-2026-12-21-1230",
+      "page": "job_rez",
+      "at": "2026-12-21T12:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "jr-i0029",
+      "reason": "Uses open idea jr-i0029 focusing on unlimited watermark-free PDF exports, directly addressing priority two."
     }
   ]
 }

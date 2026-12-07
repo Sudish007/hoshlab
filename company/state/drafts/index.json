@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:48:43+05:30",
+  "updatedAt": "2026-12-07T13:58:47+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -411,12 +411,12 @@
     {
       "id": "jr-2026-12-07-layout-rule-validation-steps",
       "page": "job_rez",
-      "status": "rework",
+      "status": "blocked",
       "format": "image",
       "slotId": "job_rez-2026-12-07-1230",
       "slotAt": "2026-12-07T12:30:00+05:30",
-      "revision": 2,
-      "updatedAt": "2026-12-06T13:15:28+05:30",
+      "revision": 3,
+      "updatedAt": "2026-12-07T13:58:47+05:30",
       "qa": true
     },
     {
@@ -439,6 +439,17 @@
       "slotAt": "2026-12-09T12:30:00+05:30",
       "revision": 2,
       "updatedAt": "2026-12-06T13:15:28+05:30",
+      "qa": true
+    },
+    {
+      "id": "jr-2026-12-10-measurable-layout-rules",
+      "page": "job_rez",
+      "status": "queued",
+      "format": "image",
+      "slotId": "job_rez-2026-12-10-1230",
+      "slotAt": "2026-12-10T12:30:00+05:30",
+      "revision": 2,
+      "updatedAt": "2026-12-07T13:58:47+05:30",
       "qa": true
     },
     {
@@ -783,6 +794,28 @@
       "qa": true
     },
     {
+      "id": "kd-2026-12-08-breach-mechanics-unlocked",
+      "page": "kaatdo",
+      "status": "queued",
+      "format": "image",
+      "slotId": "kaatdo-2026-12-08-0815",
+      "slotAt": "2026-12-08T08:15:00+05:30",
+      "revision": 1,
+      "updatedAt": "2026-12-07T13:58:47+05:30",
+      "qa": true
+    },
+    {
+      "id": "kd-2026-12-10-server-side-breach-mechanics",
+      "page": "kaatdo",
+      "status": "queued",
+      "format": "image",
+      "slotId": "kaatdo-2026-12-10-0815",
+      "slotAt": "2026-12-10T08:15:00+05:30",
+      "revision": 1,
+      "updatedAt": "2026-12-07T13:58:47+05:30",
+      "qa": true
+    },
+    {
       "id": "rp-2026-10-14-guided-7-step-biodata-flow",
       "page": "rishtapatra",
       "status": "expired",
@@ -1110,6 +1143,17 @@
       "slotAt": "2026-12-07T19:30:00+05:30",
       "revision": 1,
       "updatedAt": "2026-12-06T13:15:28+05:30",
+      "qa": true
+    },
+    {
+      "id": "rp-2026-12-09-guided-7-step-biodata-flow",
+      "page": "rishtapatra",
+      "status": "queued",
+      "format": "carousel",
+      "slotId": "rishtapatra-2026-12-09-1930",
+      "slotAt": "2026-12-09T19:30:00+05:30",
+      "revision": 1,
+      "updatedAt": "2026-12-07T13:58:47+05:30",
       "qa": true
     }
   ]

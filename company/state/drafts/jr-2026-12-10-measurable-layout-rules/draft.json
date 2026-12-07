@@ -1,0 +1,57 @@
+{
+  "id": "jr-2026-12-10-measurable-layout-rules",
+  "page": "job_rez",
+  "ideaId": "jr-i0016",
+  "slotId": "job_rez-2026-12-10-1230",
+  "slotAt": "2026-12-10T12:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-07T13:58:47+05:30",
+  "updatedAt": "2026-12-07T13:58:47+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261207-1358-3b50e3",
+  "caption": "Structural layout checks run directly on the rendered output following every document edit.\n\nJobRez verifies single-column order, standard headings, real bullet lists, selectable text, the absence of tables or floats, and a body text size of at least 9.5pt. This structural verification is explicitly noted as not a certification against any ATS vendor.\n\nExplore layout standards at jobrez.com.",
+  "hashtags": [
+    "#JobRez",
+    "#Resume",
+    "#Typography",
+    "#Engineering"
+  ],
+  "altText": "Rendered text graphic: Structural layout checks run directly",
+  "factsUsed": [
+    {
+      "factId": "jr-f07",
+      "quote": "Six layout rules measured on the rendered page after every edit (single-column order, standard headings, real bullet lists, selectable text, no tables or floats, body text of at least 9.5pt); \"not a certification against any ATS vendor\""
+    }
+  ],
+  "artwork": {
+    "headline": "Structural layout checks run directly",
+    "subline": "Single-column order, standard headings, real bullet lists, selectable text.",
+    "facts": [
+      "No tables or floats",
+      "Body text of at least 9.5pt",
+      "Not a certification against any ATS vendor"
+    ],
+    "footer": "jobrez.com"
+  },
+  "writerNote": "Rewrote the caption opening and body phrasing to ensure the Jaccard similarity against recent captions drops below 0.75, complying with the rework instruction while retaining exact adherence to fact jr-f07.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-10-measurable-layout-rules/image-1-e1f967e0.jpg",
+      "bytes": 108881,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "e1f967e0de1abf81d3ae8cbeb4b327dceb3bdd7b4d87239089e8fef9611de5c5",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-10-measurable-layout-rules/image-1-e1f967e0.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-10-measurable-layout-rules/image-1-e1f967e0.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/jr-2026-12-10-measurable-layout-rules/qa.json",
+  "designNote": "variant B · violet on cream"
+}

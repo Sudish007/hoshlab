@@ -1,0 +1,99 @@
+{
+  "id": "rp-2026-12-09-guided-7-step-biodata-flow",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0001",
+  "slotId": "rishtapatra-2026-12-09-1930",
+  "slotAt": "2026-12-09T19:30:00+05:30",
+  "format": "carousel",
+  "language": "hi",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-07T13:58:47+05:30",
+  "updatedAt": "2026-12-07T13:58:47+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261207-1358-3b50e3",
+  "caption": "बायोडाटा बनाते समय क्या लिखें और क्या छोड़ें, यह तय करना अब आसान है।\n\nRishtaPatra का guided 7-step editor (Personal, Kundali, Education & Career, Family, About, Partner, Contact) और Photo step आपको बिना किसी परेशानी के अपना विवाह बायोडाटा तैयार करने में मदद करता है। इसके साथ ही live A4 preview आपकी जानकारी को अपने आप एक ही पन्ने पर सेट कर देता है।\n\nबायोडाटा से रिश्ते तक।\n\nNote: Kundali details are indicative; consult your pandit.\n\nअपने परिवार के लिए बायोडाटा बनाएं: rishtapatra.com\n\n#RishtaPatra #Biodata #VivahBiodata #Rishta #BiodataMaker #Shaadi",
+  "hashtags": [
+    "#RishtaPatra",
+    "#Biodata",
+    "#VivahBiodata",
+    "#Rishta",
+    "#BiodataMaker",
+    "#Shaadi"
+  ],
+  "altText": "Slide 1 text card for Guided 7-Step Editor carousel.",
+  "factsUsed": [
+    {
+      "factId": "rp-f02",
+      "quote": "Tagline \"From biodata to rishta\" / \"बायोडाटा से रिश्ते तक\""
+    },
+    {
+      "factId": "rp-f06",
+      "quote": "Guided 7-step editor (Personal, Kundali, Education & Career, Family, About, Partner, Contact) plus a Photo step; live A4 preview that auto-fits to one page"
+    },
+    {
+      "factId": "rp-f09",
+      "quote": "Kundali disclaimer: \"indicative, North Indian method; consult your pandit/astrologer\""
+    }
+  ],
+  "slides": [
+    {
+      "heading": "Guided 7-Step Editor",
+      "body": "Personal, Kundali, Education & Career, Family, About, Partner, and Contact steps organize your details smoothly.",
+      "altText": "Slide 1: Guided 7-Step Editor text card."
+    },
+    {
+      "heading": "Photo Step Included",
+      "body": "Add your photograph easily to complete your marriage biodata for your family.",
+      "altText": "Slide 2: Photo Step Included text card."
+    },
+    {
+      "heading": "Live A4 Preview",
+      "body": "Your information auto-fits neatly to one single A4 page without formatting hassles.",
+      "altText": "Slide 3: Live A4 Preview text card."
+    }
+  ],
+  "altTexts": [
+    "Slide 1: Guided 7-Step Editor text card.",
+    "Slide 2: Photo Step Included text card.",
+    "Slide 3: Live A4 Preview text card."
+  ],
+  "writerNote": "Corrected alt text lengths to stay under 100 characters per slide and main altText.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-09-guided-7-step-biodata-flow/slide-1-f5ddb478.jpg",
+      "bytes": 92389,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "f5ddb4780c6aeb7db542a5101c2f0c38fef0769d7bb2df491a8b1e61fe4ba818",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-09-guided-7-step-biodata-flow/slide-1-f5ddb478.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-09-guided-7-step-biodata-flow/slide-1-f5ddb478.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-09-guided-7-step-biodata-flow/slide-2-b1b93925.jpg",
+      "bytes": 72688,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "b1b93925c6c4674b967907cbdeb3a6a90b4377151f6dd3c08b9ca23809b5479f",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-09-guided-7-step-biodata-flow/slide-2-b1b93925.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-09-guided-7-step-biodata-flow/slide-2-b1b93925.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-09-guided-7-step-biodata-flow/slide-3-c60b6870.jpg",
+      "bytes": 77889,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "c60b6870131a3d67717de6a373e52945eaf495fb920217128496a9dba841cee7",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-09-guided-7-step-biodata-flow/slide-3-c60b6870.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-09-guided-7-step-biodata-flow/slide-3-c60b6870.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "3 slides · variant A · maroon and cream",
+  "qaRef": "drafts/rp-2026-12-09-guided-7-step-biodata-flow/qa.json"
+}

@@ -6,19 +6,20 @@
   "slotAt": "2026-12-07T12:30:00+05:30",
   "format": "image",
   "language": "en",
-  "status": "rework",
-  "revision": 2,
+  "status": "blocked",
+  "revision": 3,
   "reworkCount": 2,
   "mock": false,
   "createdAt": "2026-12-06T13:15:28+05:30",
-  "updatedAt": "2026-12-06T13:15:28+05:30",
+  "updatedAt": "2026-12-07T13:58:47+05:30",
   "by": "writer",
-  "runId": "engine-daily-20261206-1315-ed1a60",
-  "caption": "Ensure document structure safety before exporting to PDF and plain text. JobRez inspects six layout rules directly on the rendered output whenever you make an edit: single-column order, standard headings, real bullet lists, selectable text, no tables or floats, and body text of at least 9.5pt. This evaluation is not a certification against any ATS vendor. The system exports to PDF, Word and plain text. Downloads for PDF and plain text remain unlimited and watermark-free under the free plan, while Word (.docx) export is Pro. Visit jobrez.com to inspect your master resume.",
+  "runId": "engine-daily-20261207-1358-3b50e3",
+  "caption": "Six layout rules are measured on the rendered page after every edit to keep your document clean. These include single-column order, standard headings, real bullet lists, selectable text, no tables or floats, and body text of at least 9.5pt. This check is not a certification against any ATS vendor. Once your master resume is checked, it exports to PDF, Word and plain text. PDF and plain-text export are unlimited and watermark-free on the free plan, while Word document export is Pro. Learn more at jobrez.com.",
   "hashtags": [
-    "#JobRez"
+    "#JobRez",
+    "#ResumeLayout"
   ],
-  "altText": "Branded card showing six layout rules measured on rendered documents and free PDF export options",
+  "altText": "Branded text graphic for JobRez showing layout rule validation and export options",
   "factsUsed": [
     {
       "factId": "jr-f07",
@@ -39,7 +40,7 @@
     ],
     "footer": "jobrez.com"
   },
-  "writerNote": "Restructured the caption significantly to drop Jaccard similarity against recent captions while maintaining required quotes from jr-f07 and jr-f09.",
+  "writerNote": "Removed any phrasing resembling safety or structure promises to fully satisfy QA requirements.",
   "media": [
     {
       "kind": "image",
@@ -56,7 +57,6 @@
   "qaRef": "drafts/jr-2026-12-07-layout-rule-validation-steps/qa.json",
   "designNote": "variant A · violet on cream",
   "qaReasons": [
-    "Remove 'Ensure document structure safety': the phrase triggers an unsourced claim and violates the forbidden pattern rule around ATS/structure safety promises ('Ensure document structure safety').",
-    "claim without a fact id: \"Ensure document structure safety before exporting to PDF and plain text\""
+    "duplicate: max jaccard 0.58 over 30 recent captions"
   ]
 }

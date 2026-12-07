@@ -1,0 +1,109 @@
+{
+  "draftId": "kd-2026-12-10-server-side-breach-mechanics",
+  "revision": 1,
+  "at": "2026-12-07T13:58:47+05:30",
+  "passed": true,
+  "deterministic": {
+    "passed": true,
+    "checks": [
+      {
+        "id": "caption_length",
+        "ok": true,
+        "detail": "505/2200"
+      },
+      {
+        "id": "hashtags",
+        "ok": true,
+        "detail": "8/8"
+      },
+      {
+        "id": "disclaimer",
+        "ok": true,
+        "detail": "always → 3/3 groups"
+      },
+      {
+        "id": "forbidden",
+        "ok": true,
+        "detail": "10 patterns, no match"
+      },
+      {
+        "id": "numbers_sourced",
+        "ok": true,
+        "detail": "no numbers"
+      },
+      {
+        "id": "alt_text",
+        "ok": true,
+        "detail": "53/100"
+      },
+      {
+        "id": "language",
+        "ok": true,
+        "detail": "ok (en; Devanagari only \"काट दो\")"
+      },
+      {
+        "id": "media_spec",
+        "ok": true,
+        "detail": "1080x1350 jpeg 136 KB"
+      },
+      {
+        "id": "links",
+        "ok": true,
+        "detail": "2 link tokens, all on kaatdo.com"
+      },
+      {
+        "id": "emoji",
+        "ok": true,
+        "detail": "0/0 (none)"
+      },
+      {
+        "id": "duplicate",
+        "ok": true,
+        "detail": "max jaccard 0.45 over 30 recent captions"
+      },
+      {
+        "id": "brand_lint",
+        "ok": true,
+        "detail": "OF-2 applies to @job_rez only; no ₹ amounts"
+      }
+    ]
+  },
+  "model": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "verdict": "pass",
+    "toneScore": 5,
+    "claims": [
+      {
+        "claim": "Server-side rules trigger immediate order cancellation and market square-off",
+        "ok": true,
+        "factId": "kd-f05"
+      },
+      {
+        "claim": "When a limit breaches, KaatDo cancels every pending order and squares off every position at market, keeping your account locked until close",
+        "ok": true,
+        "factId": "kd-f05"
+      },
+      {
+        "claim": "If trading activity reappears, the switch re-fires",
+        "ok": true,
+        "factId": "kd-f05"
+      },
+      {
+        "claim": "KaatDo is not investment advice and is not registered with SEBI",
+        "ok": true,
+        "factId": "kd-f10"
+      },
+      {
+        "claim": "Broker API execution is never guaranteed",
+        "ok": true,
+        "factId": "kd-f10"
+      }
+    ],
+    "reasons": [],
+    "notes": "Draft matches brand voice precisely and adheres to all mechanical and factual criteria."
+  },
+  "reasons": [],
+  "mock": false,
+  "runId": "engine-daily-20261207-1358-3b50e3"
+}

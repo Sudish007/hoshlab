@@ -1,0 +1,69 @@
+{
+  "id": "kd-2026-12-08-breach-mechanics-unlocked",
+  "page": "kaatdo",
+  "ideaId": "kd-i0032",
+  "slotId": "kaatdo-2026-12-08-0815",
+  "slotAt": "2026-12-08T08:15:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-07T13:58:47+05:30",
+  "updatedAt": "2026-12-07T13:58:47+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261207-1358-3b50e3",
+  "caption": "Your rule fires. Every pending order is cancelled immediately.\n\nWhen any configured rule breaches, KaatDo triggers automatic order cancellations and market square-offs directly through broker APIs. Six rules govern your risk: max_daily_loss, profit_target, max_trades, kill_time, kill_days, and kill_dates.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#TradingDiscipline",
+    "#RiskManagement",
+    "#BrokerAPI",
+    "#TradingTools",
+    "#FandO",
+    "#OrderCancellation"
+  ],
+  "altText": "Branded artwork displaying Breach Mechanics Unlocked and market square-offs.",
+  "factsUsed": [
+    {
+      "factId": "kd-f04",
+      "quote": "Six rules: max_daily_loss, profit_target, max_trades, kill_time, kill_days, kill_dates"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "artwork": {
+    "headline": "Breach Mechanics Unlocked",
+    "subline": "Automatic order cancellations and market square-offs on rule breach.",
+    "facts": [
+      "Fires across six configured rules",
+      "Cancels pending orders and squares off positions",
+      "Keeps accounts locked until close"
+    ],
+    "footer": "kaatdo.com"
+  },
+  "writerNote": "Shortened altText to 75 characters to meet the 100 character cap.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-08-breach-mechanics-unlocked/image-1-15af7a7e.jpg",
+      "bytes": 116414,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "15af7a7e00a0d261c5737b415c3eaf0e7aa467f368cbaa3d40b31f8742046bda",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-08-breach-mechanics-unlocked/image-1-15af7a7e.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-08-breach-mechanics-unlocked/image-1-15af7a7e.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · dark console palette",
+  "qaRef": "drafts/kd-2026-12-08-breach-mechanics-unlocked/qa.json"
+}

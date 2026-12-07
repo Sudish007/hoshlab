@@ -1,0 +1,68 @@
+{
+  "id": "kd-2026-12-10-server-side-breach-mechanics",
+  "page": "kaatdo",
+  "ideaId": "kd-i0035",
+  "slotId": "kaatdo-2026-12-10-0815",
+  "slotAt": "2026-12-10T08:15:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-07T13:58:47+05:30",
+  "updatedAt": "2026-12-07T13:58:47+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261207-1358-3b50e3",
+  "caption": "Server-side rules trigger immediate order cancellation and market square-off. When a limit breaches, KaatDo cancels every pending order and squares off every position at market, keeping your account locked until close. If trading activity reappears, the switch re-fires.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.\n\n#KaatDo #KillSwitch #RiskManagement #TradingDiscipline #MarketSquareOff #ServerSide #TradingTools #FandO",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#RiskManagement",
+    "#TradingDiscipline",
+    "#MarketSquareOff",
+    "#ServerSide",
+    "#TradingTools",
+    "#FandO"
+  ],
+  "altText": "Server Side Breach Mechanics text artwork for KaatDo.",
+  "factsUsed": [
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "artwork": {
+    "headline": "Server-side rules trigger immediate order cancellation",
+    "subline": "When a limit breaches, every pending order is cancelled and positions are squared off at market.",
+    "facts": [
+      "Server-side kill switch across six supported brokers",
+      "Account stays locked until close with automated re-fire loop"
+    ],
+    "footer": "kaatdo.com"
+  },
+  "writerNote": "Fixed altText length to be under 100 characters while preserving visible headline and body words.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-10-server-side-breach-mechanics/image-1-b4cf15c5.jpg",
+      "bytes": 135738,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "b4cf15c53e5a10b0b920e5471be94194cfa804ef5e5df92e54a53110d4c7f4ba",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-10-server-side-breach-mechanics/image-1-b4cf15c5.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-10-server-side-breach-mechanics/image-1-b4cf15c5.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant B · dark console palette",
+  "qaRef": "drafts/kd-2026-12-10-server-side-breach-mechanics/qa.json"
+}
