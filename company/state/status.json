@@ -1,12 +1,55 @@
 {
-  "updatedAt": "2026-12-07T14:11:49+05:30",
+  "updatedAt": "2026-12-07T17:00:12+05:30",
   "lastRun": {
-    "id": "engine-daily-20261207-1358-3b50e3",
-    "workflow": "engine-daily",
+    "id": "token-refresh-20261207-1700-ca736a",
+    "workflow": "token-refresh",
     "ok": true,
-    "at": "2026-12-07T14:11:49+05:30"
+    "at": "2026-12-07T17:00:12+05:30"
   },
   "lastRuns": [
+    {
+      "id": "token-refresh-20261207-1700-ca736a",
+      "workflow": "token-refresh",
+      "trigger": "schedule",
+      "startedAt": "2026-12-07T17:00:12+05:30",
+      "endedAt": "2026-12-07T17:00:12+05:30",
+      "ok": true,
+      "agents": [
+        {
+          "name": "publisher",
+          "ok": true,
+          "ms": 11,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "tokens: 0 refreshed, 0 expiring, 0 expiry not known yet, 3 not configured"
+        }
+      ],
+      "changed": [
+        "company/state/tokens.json",
+        "company/state/status.json",
+        "company/state/runs/2026-12.jsonl"
+      ],
+      "errors": [],
+      "budgetUsedUsd": 0,
+      "tokens": {
+        "rishtapatra": {
+          "outcome": "not_configured",
+          "daysLeft": null,
+          "expiresAt": null
+        },
+        "kaatdo": {
+          "outcome": "not_configured",
+          "daysLeft": null,
+          "expiresAt": null
+        },
+        "job_rez": {
+          "outcome": "not_configured",
+          "daysLeft": null,
+          "expiresAt": null
+        }
+      },
+      "budgetPaidEquivalentUsd": 0.234647
+    },
     {
       "id": "engine-daily-20261207-1358-3b50e3",
       "workflow": "engine-daily",
@@ -1655,107 +1698,6 @@
           }
         }
       }
-    },
-    {
-      "id": "publisher-hourly-20261130-1711-2edf86",
-      "workflow": "publisher-hourly",
-      "trigger": "schedule",
-      "startedAt": "2026-11-30T17:11:48+05:30",
-      "endedAt": "2026-11-30T17:11:48+05:30",
-      "ok": true,
-      "agents": [
-        {
-          "name": "publisher",
-          "ok": true,
-          "ms": 21,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "0 published, 6 waiting, 0 failed, 1 expired"
-        }
-      ],
-      "changed": [
-        "company/state/drafts/kd-2026-11-28-six-supported-trade-apis/draft.json",
-        "company/state/drafts/index.json",
-        "company/state/status.json",
-        "company/state/runs/2026-11.jsonl"
-      ],
-      "errors": [],
-      "budgetUsedUsd": 0,
-      "publisher": {
-        "decisions": [
-          {
-            "draftId": "rp-2026-11-28-browser-kundali-engine-reel",
-            "page": "rishtapatra",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "rp-2026-11-30-local-browser-biodata-security",
-            "page": "rishtapatra",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "rp-2026-12-02-three-core-tools-family-guide",
-            "page": "rishtapatra",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "kd-2026-11-29-honest-risk-realities",
-            "page": "kaatdo",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "kd-2026-12-01-server-side-risk-rule-execution",
-            "page": "kaatdo",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "jr-2026-11-30-master-resume-branching",
-            "page": "job_rez",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "jr-2026-12-01-watermark-free-pdf-export",
-            "page": "job_rez",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "jr-2026-12-02-live-jobs-panel-tracking",
-            "page": "job_rez",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "jr-2026-12-03-master-resume-branching-workflow",
-            "page": "job_rez",
-            "publish": false,
-            "reason": "not_due"
-          }
-        ],
-        "staleEdits": [],
-        "expired": [
-          "kd-2026-11-28-six-supported-trade-apis"
-        ],
-        "rejected": [],
-        "pages": {
-          "rishtapatra": {
-            "outcome": "page_not_configured"
-          },
-          "kaatdo": {
-            "outcome": "page_not_configured"
-          },
-          "job_rez": {
-            "outcome": "page_not_configured"
-          }
-        }
-      },
-      "budgetPaidEquivalentUsd": 0.774494
     }
   ],
   "queue": {
