@@ -1,40 +1,14 @@
 {
-  "generatedAt": "2026-12-08T16:29:55+05:30",
+  "generatedAt": "2026-12-09T17:08:28+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "kaatdo-2026-12-05-1100",
-      "page": "kaatdo",
-      "at": "2026-12-05T11:00:00+05:30",
-      "format": "carousel",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-05-six-rule-enforcements expired -3.2 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "rishtapatra-2026-12-05-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-05T19:30:00+05:30",
-      "format": "reel",
-      "status": "dropped",
-      "reason": "dropped: draft rp-2026-12-05-safe-matchmaking-on-rishta-connect expired -2.9 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "kaatdo-2026-12-06-1100",
       "page": "kaatdo",
       "at": "2026-12-06T11:00:00+05:30",
       "format": "reel",
       "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-06-second-level-square-off expired -2.2 days before the slot (lead 3 days)",
-      "draftId": "kd-2026-12-06-second-level-square-off",
-      "ideaId": "kd-i0014"
-    },
-    {
-      "slotId": "job_rez-2026-12-07-1230",
-      "page": "job_rez",
-      "at": "2026-12-07T12:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-07-layout-rule-validation-steps blocked -1.2 days before the slot (lead 3 days)"
+      "reason": "dropped: draft kd-2026-12-06-second-level-square-off expired -3.3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "rishtapatra-2026-12-07-1930",
@@ -303,6 +277,15 @@
       "status": "planned",
       "ideaId": "jr-i0044",
       "reason": "Addresses CEO priority one on honest master resume structure and deterministic role matching."
+    },
+    {
+      "slotId": "job_rez-2026-12-23-1230",
+      "page": "job_rez",
+      "at": "2026-12-23T12:30:00+05:30",
+      "format": "carousel",
+      "status": "planned",
+      "ideaId": "jr-i0042",
+      "reason": "Directly supports Priority 2 on layout rules with an existing open carousel idea."
     }
   ]
 }
