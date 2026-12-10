@@ -1,12 +1,91 @@
 {
-  "updatedAt": "2026-12-09T18:20:06+05:30",
+  "updatedAt": "2026-12-10T09:42:01+05:30",
   "lastRun": {
-    "id": "publisher-hourly-20261209-1820-1ac923",
+    "id": "publisher-hourly-20261210-0942-bbcd96",
     "workflow": "publisher-hourly",
     "ok": true,
-    "at": "2026-12-09T18:20:06+05:30"
+    "at": "2026-12-10T09:42:01+05:30"
   },
   "lastRuns": [
+    {
+      "id": "publisher-hourly-20261210-0942-bbcd96",
+      "workflow": "publisher-hourly",
+      "trigger": "schedule",
+      "startedAt": "2026-12-10T09:42:01+05:30",
+      "endedAt": "2026-12-10T09:42:01+05:30",
+      "ok": true,
+      "agents": [
+        {
+          "name": "publisher",
+          "ok": true,
+          "ms": 40,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "0 published, 1 waiting, 0 failed, 2 expired"
+        }
+      ],
+      "changed": [
+        "company/state/drafts/kd-2026-12-08-breach-mechanics-unlocked/draft.json",
+        "company/state/drafts/rp-2026-12-07-browser-side-kundali-privacy/draft.json",
+        "company/state/drafts/index.json",
+        "company/state/status.json",
+        "company/state/runs/2026-12.jsonl"
+      ],
+      "errors": [],
+      "budgetUsedUsd": 0,
+      "publisher": {
+        "decisions": [
+          {
+            "draftId": "rp-2026-12-09-guided-7-step-biodata-flow",
+            "page": "rishtapatra",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "kd-2026-12-10-server-side-breach-mechanics",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "jr-2026-12-08-deterministic-scoring-mechanism",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "jr-2026-12-09-structural-layout-checks-and-free-export",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "jr-2026-12-10-measurable-layout-rules",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "not_due"
+          }
+        ],
+        "staleEdits": [],
+        "expired": [
+          "kd-2026-12-08-breach-mechanics-unlocked",
+          "rp-2026-12-07-browser-side-kundali-privacy"
+        ],
+        "rejected": [],
+        "pages": {
+          "rishtapatra": {
+            "outcome": "page_not_configured"
+          },
+          "kaatdo": {
+            "outcome": "page_not_configured"
+          },
+          "job_rez": {
+            "outcome": "page_not_configured"
+          }
+        }
+      },
+      "budgetPaidEquivalentUsd": 0.2516
+    },
     {
       "id": "publisher-hourly-20261209-1820-1ac923",
       "workflow": "publisher-hourly",
@@ -1574,100 +1653,11 @@
         }
       },
       "budgetPaidEquivalentUsd": 0.074556
-    },
-    {
-      "id": "publisher-hourly-20261204-1514-80cc5c",
-      "workflow": "publisher-hourly",
-      "trigger": "schedule",
-      "startedAt": "2026-12-04T15:14:21+05:30",
-      "endedAt": "2026-12-04T15:14:21+05:30",
-      "ok": true,
-      "agents": [
-        {
-          "name": "publisher",
-          "ok": true,
-          "ms": 26,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "0 published, 3 waiting, 0 failed, 1 expired"
-        }
-      ],
-      "changed": [
-        "company/state/drafts/jr-2026-12-02-live-jobs-panel-tracking/draft.json",
-        "company/state/drafts/index.json",
-        "company/state/status.json",
-        "company/state/runs/2026-12.jsonl"
-      ],
-      "errors": [],
-      "budgetUsedUsd": 0,
-      "publisher": {
-        "decisions": [
-          {
-            "draftId": "rp-2026-12-02-three-core-tools-family-guide",
-            "page": "rishtapatra",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "rp-2026-12-04-local-first-privacy",
-            "page": "rishtapatra",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "kd-2026-12-03-six-rule-suite",
-            "page": "kaatdo",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "kd-2026-12-05-six-rule-enforcements",
-            "page": "kaatdo",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "kd-2026-12-06-second-level-square-off",
-            "page": "kaatdo",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "jr-2026-12-03-master-resume-branching-workflow",
-            "page": "job_rez",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "jr-2026-12-04-master-branch-workflow",
-            "page": "job_rez",
-            "publish": false,
-            "reason": "page_not_configured"
-          }
-        ],
-        "staleEdits": [],
-        "expired": [
-          "jr-2026-12-02-live-jobs-panel-tracking"
-        ],
-        "rejected": [],
-        "pages": {
-          "rishtapatra": {
-            "outcome": "page_not_configured"
-          },
-          "kaatdo": {
-            "outcome": "page_not_configured"
-          },
-          "job_rez": {
-            "outcome": "page_not_configured"
-          }
-        }
-      },
-      "budgetPaidEquivalentUsd": 0.074556
     }
   ],
   "queue": {
-    "rishtapatra": 2,
-    "kaatdo": 2,
+    "rishtapatra": 1,
+    "kaatdo": 1,
     "job_rez": 3
   },
   "blocked": {
