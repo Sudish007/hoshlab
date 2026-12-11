@@ -1,52 +1,32 @@
 {
-  "generatedAt": "2026-12-10T20:04:25+05:30",
+  "generatedAt": "2026-12-11T20:49:47+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "rishtapatra-2026-12-07-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-07T19:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft rp-2026-12-07-browser-side-kundali-privacy expired -3 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "kaatdo-2026-12-08-0815",
-      "page": "kaatdo",
-      "at": "2026-12-08T08:15:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-08-breach-mechanics-unlocked expired -2.5 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-08-1230",
       "page": "job_rez",
       "at": "2026-12-08T12:30:00+05:30",
       "format": "image",
       "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-08-deterministic-scoring-mechanism expired -2.3 days before the slot (lead 3 days)",
-      "draftId": "jr-2026-12-08-deterministic-scoring-mechanism",
-      "ideaId": "jr-i0038"
+      "reason": "dropped: draft jr-2026-12-08-deterministic-scoring-mechanism expired -3.3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-09-1230",
       "page": "job_rez",
       "at": "2026-12-09T12:30:00+05:30",
       "format": "carousel",
-      "status": "queued",
-      "ideaId": "jr-i0031",
-      "reason": "Matches priority 2 on layout rules and unwatermarked exports.",
-      "draftId": "jr-2026-12-09-structural-layout-checks-and-free-export"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-09-structural-layout-checks-and-free-export expired -2.3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "rishtapatra-2026-12-09-1930",
       "page": "rishtapatra",
       "at": "2026-12-09T19:30:00+05:30",
       "format": "carousel",
-      "status": "queued",
-      "ideaId": "rp-i0001",
-      "reason": "Assigned an existing carousel idea matching the priority for the guided 7-step editor and one-page live preview.",
-      "draftId": "rp-2026-12-09-guided-7-step-biodata-flow"
+      "status": "dropped",
+      "reason": "dropped: draft rp-2026-12-09-guided-7-step-biodata-flow expired -2.1 days before the slot (lead 3 days)",
+      "draftId": "rp-2026-12-09-guided-7-step-biodata-flow",
+      "ideaId": "rp-i0001"
     },
     {
       "slotId": "kaatdo-2026-12-10-0815",
@@ -69,40 +49,24 @@
       "draftId": "jr-2026-12-10-measurable-layout-rules"
     },
     {
-      "slotId": "job_rez-2026-12-11-1230",
-      "page": "job_rez",
-      "at": "2026-12-11T12:30:00+05:30",
-      "format": "reel",
-      "status": "planned",
-      "ideaId": "jr-i0008",
-      "reason": "Assigning an open reel idea covering Job DNA scores and deterministic taxonomy matching to fill the open reel slot."
-    },
-    {
-      "slotId": "rishtapatra-2026-12-11-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-11T19:30:00+05:30",
-      "format": "image",
-      "status": "planned",
-      "ideaId": "rp-i0031",
-      "reason": "Assigning an existing open idea focusing on local-first browser privacy and free Janam Kundali matching the first CEO priority."
-    },
-    {
       "slotId": "kaatdo-2026-12-12-1100",
       "page": "kaatdo",
       "at": "2026-12-12T11:00:00+05:30",
       "format": "carousel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0036",
-      "reason": "Filling carousel slot with server-side breach response mechanics prioritizing automated order cancellation and position squaring off."
+      "reason": "Filling carousel slot with server-side breach response mechanics prioritizing automated order cancellation and position squaring off.",
+      "draftId": "kd-2026-12-12-breach-response-action-new"
     },
     {
       "slotId": "rishtapatra-2026-12-12-1930",
       "page": "rishtapatra",
       "at": "2026-12-12T19:30:00+05:30",
       "format": "reel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "rp-i0027",
-      "reason": "Assigned open reel idea addressing local-first astrology processing and free products to fill the Friday reel slot."
+      "reason": "Assigned open reel idea addressing local-first astrology processing and free products to fill the Friday reel slot.",
+      "draftId": "rp-2026-12-12-in-browser-astrology-calculation"
     },
     {
       "slotId": "kaatdo-2026-12-13-1100",
@@ -301,6 +265,24 @@
       "status": "planned",
       "ideaId": "jr-i0047",
       "reason": "Addresses priority 1 focusing on master resume structure and branching."
+    },
+    {
+      "slotId": "job_rez-2026-12-25-1230",
+      "page": "job_rez",
+      "at": "2026-12-25T12:30:00+05:30",
+      "format": "reel",
+      "status": "planned",
+      "ideaId": "jr-i0008",
+      "reason": "Directly addresses Priority 1 using an existing open reel idea covering deterministic Job DNA role scoring."
+    },
+    {
+      "slotId": "rishtapatra-2026-12-25-1930",
+      "page": "rishtapatra",
+      "at": "2026-12-25T19:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "rp-i0031",
+      "reason": "Directly reinforces Priority 2 by highlighting client-side Kundali calculation and browser privacy for the single open image slot."
     }
   ]
 }

@@ -1,0 +1,100 @@
+{
+  "id": "rp-2026-12-12-in-browser-astrology-calculation",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0027",
+  "slotId": "rishtapatra-2026-12-12-1930",
+  "slotAt": "2026-12-12T19:30:00+05:30",
+  "format": "reel",
+  "language": "hi",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-11T20:49:47+05:30",
+  "updatedAt": "2026-12-11T20:49:47+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261211-2049-4c0fb8",
+  "caption": "क्या आप जानते हैं कि आपकी जन्म कुंडली आपके फोन के ब्राउज़र में ही सुरक्षित तैयार होती है?\n\nRishtaPatra brings you three products: biodata maker · Rishta Connect (matchmaking) · Janam Kundali (free).\n\nWhen you use Janam Kundali on our site, the astrology calculation happens locally: Janam Kundali is computed client-side (the astrology engine runs in the browser); no request carries birth data.\n\nNote: Kundali details are indicative; consult your pandit.\n\nExplore free Janam Kundali on your device at rishtapatra.com.",
+  "hashtags": [
+    "#RishtaPatra",
+    "#JanamKundali",
+    "#Kundali",
+    "#Biodata",
+    "#Rishta"
+  ],
+  "altText": "Kinetic text animation explaining in-browser Janam Kundali calculation on RishtaPatra.",
+  "factsUsed": [
+    {
+      "factId": "rp-f04",
+      "quote": "Three products: biodata maker · Rishta Connect (matchmaking) · Janam Kundali (free)"
+    },
+    {
+      "factId": "rp-f07",
+      "quote": "Janam Kundali is computed client-side (the astrology engine runs in the browser); no request carries birth data"
+    },
+    {
+      "factId": "rp-f09",
+      "quote": "Kundali disclaimer: \"indicative, North Indian method; consult your pandit/astrologer\"; no health, money or legal advice"
+    }
+  ],
+  "reel": {
+    "style": "kinetic",
+    "durationSec": 18,
+    "scenes": [
+      {
+        "text": "जन्म कुंडली आपके फोन के ब्राउज़र में ही तैयार होती है",
+        "seconds": 4
+      },
+      {
+        "text": "Janam Kundali is computed client-side in the browser",
+        "seconds": 5
+      },
+      {
+        "text": "No request carries birth data across the internet",
+        "seconds": 4
+      },
+      {
+        "text": "Three products on rishtapatra.com · Janam Kundali (free)",
+        "seconds": 5
+      }
+    ]
+  },
+  "writerNote": "Kinetic reel format focusing on client-side Janam Kundali computation (rp-f07) with required disclaimer fragments ('indicative' and 'consult your pandit'). Total duration is 18s across 4 scenes.",
+  "media": [
+    {
+      "kind": "video",
+      "path": "media/rp-2026-12-12-in-browser-astrology-calculation/reel-5676b974.mp4",
+      "bytes": 228920,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "5676b974ecb5fb7a3cb6b4c0ca63709061d12f1a6e53ae567af94a4f27be6efe",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-12-in-browser-astrology-calculation/reel-5676b974.mp4",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-12-in-browser-astrology-calculation/reel-5676b974.mp4",
+      "durationSec": 18,
+      "probe": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixFmt": "yuv420p",
+        "frameRate": "30/1",
+        "durationSec": 18,
+        "bytes": 228920,
+        "faststart": true
+      }
+    },
+    {
+      "kind": "poster",
+      "path": "media/rp-2026-12-12-in-browser-astrology-calculation/poster-70cd9346.jpg",
+      "bytes": 82201,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "70cd9346fb619dfadd8fc49ff0f65f0e0549c3ebaae5544743aeb347d8d18fcb",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-12-in-browser-astrology-calculation/poster-70cd9346.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-12-in-browser-astrology-calculation/poster-70cd9346.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "reel kinetic · 4 scenes · 18 s · 540 frames · cream and maroon",
+  "qaRef": "drafts/rp-2026-12-12-in-browser-astrology-calculation/qa.json"
+}

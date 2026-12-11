@@ -1,0 +1,116 @@
+{
+  "id": "kd-2026-12-12-breach-response-action-new",
+  "page": "kaatdo",
+  "ideaId": "kd-i0036",
+  "slotId": "kaatdo-2026-12-12-1100",
+  "slotAt": "2026-12-12T11:00:00+05:30",
+  "format": "carousel",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-11T20:49:47+05:30",
+  "updatedAt": "2026-12-11T20:49:47+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261211-2049-4c0fb8",
+  "caption": "Every pending order cancels the moment your daily threshold breaches.\n\nWhen a limit triggers, KaatDo acts server-side on your connected broker: cancels every pending order, squares off every position at market, and keeps the account locked until close. If trading activity reappears, it re-fires.\n\nSupported on six brokers via official trade APIs: Fyers, Upstox, Zerodha, Angel One, Dhan, and Groww.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#TradingDiscipline",
+    "#RiskManagement",
+    "#FandO",
+    "#TradeAPIs",
+    "#BrokerIntegration"
+  ],
+  "altText": "Text slide showing breach sequence: cancels pending orders, squares off positions, locks account.",
+  "factsUsed": [
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "slides": [
+    {
+      "heading": "Rule Breach Detected",
+      "body": "Your threshold is crossed. KaatDo begins immediate breach protocol on your broker.",
+      "altText": "Slide reading Rule Breach Detected. Your threshold is crossed. KaatDo begins immediate protocol."
+    },
+    {
+      "heading": "Pending Orders Cancelled",
+      "body": "Every pending order is cancelled immediately via official broker trade APIs.",
+      "altText": "Slide reading Pending Orders Cancelled. Every pending order is cancelled immediately via APIs."
+    },
+    {
+      "heading": "Market Square Off",
+      "body": "Every open position is squared off at market. KaatDo locks the account until close.",
+      "altText": "Slide reading Market Square Off. Every open position is squared off at market."
+    },
+    {
+      "heading": "Re-fire Loop Active",
+      "body": "The kill switch re-fires if new trading activity reappears before market close.",
+      "altText": "Slide reading Re-fire Loop Active. The kill switch re-fires if trading activity reappears."
+    }
+  ],
+  "altTexts": [
+    "Slide reading Rule Breach Detected. Your threshold is crossed. KaatDo begins immediate protocol.",
+    "Slide reading Pending Orders Cancelled. Every pending order is cancelled immediately via APIs.",
+    "Slide reading Market Square Off. Every open position is squared off at market.",
+    "Slide reading Re-fire Loop Active. The kill switch re-fires if trading activity reappears."
+  ],
+  "writerNote": "Carried the required hook cleanly in caption and respected all mandatory disclaimers. Zero emojis, terse console tone.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-12-breach-response-action-new/slide-1-fa80050e.jpg",
+      "bytes": 71199,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "fa80050eafbe4206c0327aea13152d00744fb836246429a7cab11d1b1de0ecf3",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-12-breach-response-action-new/slide-1-fa80050e.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-12-breach-response-action-new/slide-1-fa80050e.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-12-breach-response-action-new/slide-2-8d394e03.jpg",
+      "bytes": 72175,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "8d394e0381136c43ace0b3b817b10d8ab1d424b77070e232cd365c18a610fa2e",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-12-breach-response-action-new/slide-2-8d394e03.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-12-breach-response-action-new/slide-2-8d394e03.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-12-breach-response-action-new/slide-3-0d179fce.jpg",
+      "bytes": 67051,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "0d179fce340f918024bb721c4c2a98ca7df38357dde72f2a09a4b47657d64a6f",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-12-breach-response-action-new/slide-3-0d179fce.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-12-breach-response-action-new/slide-3-0d179fce.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-12-breach-response-action-new/slide-4-9ce7c1e2.jpg",
+      "bytes": 68824,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "9ce7c1e247844c8e881d63524f279aa42f601798257a11fa334cb58b7dd33b06",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-12-breach-response-action-new/slide-4-9ce7c1e2.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-12-breach-response-action-new/slide-4-9ce7c1e2.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "4 slides · variant A · dark console palette",
+  "qaRef": "drafts/kd-2026-12-12-breach-response-action-new/qa.json"
+}
