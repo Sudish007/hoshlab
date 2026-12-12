@@ -1,0 +1,58 @@
+{
+  "id": "rp-2026-12-14-local-first-browser-security",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0025",
+  "slotId": "rishtapatra-2026-12-14-1930",
+  "slotAt": "2026-12-14T19:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-12T20:24:36+05:30",
+  "updatedAt": "2026-12-12T20:24:36+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261212-2024-805aa3",
+  "caption": "Your personal details and photos never touch a remote server while creating your biodata.\n\nWhen preparing for a rishta, privacy matters for you and your family. In the RishtaPatra biodata maker, local-first design ensures every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional.\n\nYou keep full control over your information from start to finish.\n\nBuild your biodata at rishtapatra.com",
+  "hashtags": [
+    "#RishtaPatra",
+    "#Biodata",
+    "#BiodataMaker",
+    "#PrivacyFirst",
+    "#FamilyFirst"
+  ],
+  "altText": "Graphic card stating: Built inside your browser. Saved directly on your device. rishtapatra.com",
+  "factsUsed": [
+    {
+      "factId": "rp-f05",
+      "quote": "Local-first: every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional"
+    }
+  ],
+  "artwork": {
+    "headline": "Private Biodata Maker",
+    "subline": "Every detail and photo stays strictly inside your browser.",
+    "facts": [
+      "Processed in the browser",
+      "Saved only on your device",
+      "An account is optional"
+    ],
+    "footer": "rishtapatra.com"
+  },
+  "writerNote": "Post strictly covers local-first browser flow for the biodata maker (rp-f05). No kundali triggers present, so no kundali disclaimer needed.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-14-local-first-browser-security/image-1-b47c2fb0.jpg",
+      "bytes": 95184,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "b47c2fb09836949d9939badd01107b5bc068f0048dbcb37538fc237969bc1f8a",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-14-local-first-browser-security/image-1-b47c2fb0.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-14-local-first-browser-security/image-1-b47c2fb0.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · cream and maroon",
+  "qaRef": "drafts/rp-2026-12-14-local-first-browser-security/qa.json"
+}

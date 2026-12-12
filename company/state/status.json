@@ -1,12 +1,101 @@
 {
-  "updatedAt": "2026-12-12T09:45:10+05:30",
+  "updatedAt": "2026-12-12T20:34:36+05:30",
   "lastRun": {
-    "id": "publisher-hourly-20261212-0945-3f1d74",
-    "workflow": "publisher-hourly",
+    "id": "engine-daily-20261212-2024-805aa3",
+    "workflow": "engine-daily",
     "ok": true,
-    "at": "2026-12-12T09:45:10+05:30"
+    "at": "2026-12-12T20:34:36+05:30"
   },
   "lastRuns": [
+    {
+      "id": "engine-daily-20261212-2024-805aa3",
+      "workflow": "engine-daily",
+      "trigger": "schedule",
+      "startedAt": "2026-12-12T20:24:36+05:30",
+      "endedAt": "2026-12-12T20:34:36+05:30",
+      "ok": true,
+      "agents": [
+        {
+          "name": "ceo",
+          "ok": true,
+          "ms": 0,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "skipped: not Monday and state/memos/2026-W50.md exists",
+          "skipped": "not_due"
+        },
+        {
+          "name": "hr",
+          "ok": true,
+          "ms": 0,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "skipped: not_due — not the 1st of the month and hr/proposals/2026-11.json exists (the review runs on the 1st or with `node engine/index.js hr`)",
+          "skipped": "not_due"
+        },
+        {
+          "name": "strategist",
+          "ok": true,
+          "ms": 55123,
+          "calls": 3,
+          "costUsd": 0,
+          "paidEquivalentUsd": 0.007552,
+          "note": "rishtapatra: 1 ideas, 10 slots, 1 assigned, 1 dropped | kaatdo: 3 ideas, 10 slots, 1 assigned, 1 dropped | job_rez: 0 ideas, 11 slots, 1 dropped, model not called (backlog full) | completed models: Google Gemini · gemini-3.5-flash-lite (@rishtapatra); Google Gemini · gemini-3.8-flash (@kaatdo)"
+        },
+        {
+          "name": "writer",
+          "ok": false,
+          "ms": 326572,
+          "calls": 10,
+          "costUsd": 0,
+          "paidEquivalentUsd": 0.052694,
+          "note": "kaatdo-2026-12-13-1100: invalid_output after one repair call (gemini/gemini-3.8-flash) | kaatdo-2026-12-15-0815: invalid_output after one repair call (gemini/gemini-3.5-flash-lite) | 3 written, 0 reworked, 2 invalid_output | completed models: Google Gemini · gemini-3.8-flash (@job_rez); Google Gemini · gemini-3.8-flash (@rishtapatra); Google Gemini · gemini-3.5-flash-lite (@job_rez)"
+        },
+        {
+          "name": "designer",
+          "ok": true,
+          "ms": 2506,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "3 rendered, 0 refused"
+        },
+        {
+          "name": "qa",
+          "ok": true,
+          "ms": 216032,
+          "calls": 5,
+          "costUsd": 0,
+          "paidEquivalentUsd": 0.007836,
+          "note": "3 queued, 0 rework, 0 blocked | completed models: Google Gemini · gemini-3.5-flash-lite (@job_rez); Google Gemini · gemini-3.5-flash-lite (@job_rez); Google Gemini · gemini-3.8-flash (@rishtapatra)"
+        },
+        {
+          "name": "analyst",
+          "ok": true,
+          "ms": 0,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "skipped: not Sunday (the Analyst runs on Sundays or with --agents analyst)",
+          "skipped": "not_due"
+        }
+      ],
+      "changed": [
+        "company/state/calendar.json",
+        "company/state/ideas.jsonl",
+        "company/state/drafts/jr-2026-12-14-honest-evidence-notes/draft.json",
+        "company/state/drafts/rp-2026-12-14-local-first-browser-security/draft.json",
+        "company/state/drafts/jr-2026-12-15-branch-score-tracking/draft.json",
+        "company/state/drafts/jr-2026-12-14-honest-evidence-notes/qa.json",
+        "company/state/drafts/jr-2026-12-15-branch-score-tracking/qa.json",
+        "company/state/drafts/rp-2026-12-14-local-first-browser-security/qa.json",
+        "company/state/drafts/index.json",
+        "company/state/usage/2026-12.jsonl",
+        "company/state/status.json",
+        "company/state/runs/2026-12.jsonl"
+      ],
+      "errors": [],
+      "budgetUsedUsd": 0,
+      "budgetPaidEquivalentUsd": 0.357077
+    },
     {
       "id": "publisher-hourly-20261212-0945-3f1d74",
       "workflow": "publisher-hourly",
@@ -1552,85 +1641,12 @@
       "errors": [],
       "budgetUsedUsd": 0,
       "budgetPaidEquivalentUsd": 0.184621
-    },
-    {
-      "id": "publisher-hourly-20261206-0713-3cf856",
-      "workflow": "publisher-hourly",
-      "trigger": "schedule",
-      "startedAt": "2026-12-06T07:13:04+05:30",
-      "endedAt": "2026-12-06T07:13:04+05:30",
-      "ok": true,
-      "agents": [
-        {
-          "name": "publisher",
-          "ok": true,
-          "ms": 28,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "0 published, 1 waiting, 0 failed, 0 expired"
-        }
-      ],
-      "changed": [
-        "company/state/status.json",
-        "company/state/runs/2026-12.jsonl"
-      ],
-      "errors": [],
-      "budgetUsedUsd": 0,
-      "publisher": {
-        "decisions": [
-          {
-            "draftId": "rp-2026-12-04-local-first-privacy",
-            "page": "rishtapatra",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "rp-2026-12-05-safe-matchmaking-on-rishta-connect",
-            "page": "rishtapatra",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "kd-2026-12-05-six-rule-enforcements",
-            "page": "kaatdo",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "kd-2026-12-06-second-level-square-off",
-            "page": "kaatdo",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "jr-2026-12-04-master-branch-workflow",
-            "page": "job_rez",
-            "publish": false,
-            "reason": "page_not_configured"
-          }
-        ],
-        "staleEdits": [],
-        "expired": [],
-        "rejected": [],
-        "pages": {
-          "rishtapatra": {
-            "outcome": "page_not_configured"
-          },
-          "kaatdo": {
-            "outcome": "page_not_configured"
-          },
-          "job_rez": {
-            "outcome": "page_not_configured"
-          }
-        }
-      },
-      "budgetPaidEquivalentUsd": 0.107598
     }
   ],
   "queue": {
-    "rishtapatra": 1,
+    "rishtapatra": 2,
     "kaatdo": 1,
-    "job_rez": 1
+    "job_rez": 3
   },
   "blocked": {
     "job_rez": 1
@@ -1641,7 +1657,7 @@
     "limitUsd": 25,
     "exhausted": false,
     "warn": false,
-    "paidEquivalentUsd": 0.288995
+    "paidEquivalentUsd": 0.357077
   },
   "pages": {
     "rishtapatra": {
@@ -1663,7 +1679,5 @@
       "lastPublishedAt": null
     }
   },
-  "flags": [
-    "provider_down:gemini"
-  ]
+  "flags": []
 }
