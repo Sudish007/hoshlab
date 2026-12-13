@@ -1,0 +1,67 @@
+{
+  "id": "kd-2026-12-15-official-six-broker-stack",
+  "page": "kaatdo",
+  "ideaId": "kd-i0033",
+  "slotId": "kaatdo-2026-12-15-0815",
+  "slotAt": "2026-12-15T08:15:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-13T19:04:51+05:30",
+  "updatedAt": "2026-12-13T19:04:51+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261213-1904-e1c88c",
+  "caption": "Server-side risk controls built on official broker APIs.\n\nKaatDo is the kill switch for Indian F&O traders. It connects across six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww. Evaluations run server-side using official trade APIs.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI. Broker API execution is never guaranteed.\n\n#KaatDo #KillSwitch #TradingTools #FandO #RiskManagement #BrokerAPI",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#TradingTools",
+    "#FandO",
+    "#RiskManagement",
+    "#BrokerAPI"
+  ],
+  "altText": "Text graphic showing six brokers and server-side risk controls built on official trade APIs",
+  "factsUsed": [
+    {
+      "factId": "kd-f02",
+      "quote": "Tagline \"The kill switch for Indian F&O traders\""
+    },
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "artwork": {
+    "headline": "Six brokers. Official trade APIs.",
+    "subline": "The kill switch for Indian F&O traders.",
+    "facts": [
+      "Server-side monitoring on Fyers, Upstox, Zerodha",
+      "Angel One, Dhan and Groww supported",
+      "Executes risk rules directly via official APIs"
+    ],
+    "footer": "kaatdo.com"
+  },
+  "writerNote": "Shortened altText to 91 characters to strictly satisfy the 100 character cap.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-15-official-six-broker-stack/image-1-32f3cbaa.jpg",
+      "bytes": 114660,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "32f3cbaa3f9072337842f6ef1f251f7a28027ae822cfd4f251da6dd10ae68856",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-15-official-six-broker-stack/image-1-32f3cbaa.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-15-official-six-broker-stack/image-1-32f3cbaa.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · dark console palette",
+  "qaRef": "drafts/kd-2026-12-15-official-six-broker-stack/qa.json"
+}

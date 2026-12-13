@@ -1,0 +1,105 @@
+{
+  "id": "jr-2026-12-16-deterministic-role-match",
+  "page": "job_rez",
+  "ideaId": "jr-i0015",
+  "slotId": "job_rez-2026-12-16-1230",
+  "slotAt": "2026-12-16T12:30:00+05:30",
+  "format": "carousel",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-13T19:04:51+05:30",
+  "updatedAt": "2026-12-13T19:04:51+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261213-1904-e1c88c",
+  "caption": "Role matching runs on a deterministic technology taxonomy.\n\nMatching a resume branch against a job posting should not depend on unpredictable models or opaque scoring. JobRez uses a deterministic match engine based on a curated technology taxonomy with aliases and whole-word matching.\n\nRequired terms are weighted double and preferred terms once. The evaluation uses no cloud AI and provides no external verification.\n\nSee how role matching works at jobrez.com.",
+  "hashtags": [
+    "#JobRez",
+    "#ResumeEngineering",
+    "#TechCareers",
+    "#SoftwareEngineering",
+    "#JobSearch"
+  ],
+  "altText": "Carousel graphic explaining deterministic role matching and taxonomy weights in JobRez.",
+  "factsUsed": [
+    {
+      "factId": "jr-f05",
+      "quote": "Role match is deterministic: a curated technology taxonomy with aliases, whole-word matching, required terms weighted double and preferred terms once; no cloud AI, no external verification"
+    }
+  ],
+  "slides": [
+    {
+      "heading": "Deterministic role match",
+      "body": "Role matching in JobRez is deterministic. It evaluates postings using a curated technology taxonomy with aliases rather than opaque scoring.",
+      "altText": "Slide 1 text card stating Deterministic role match using a curated technology taxonomy."
+    },
+    {
+      "heading": "Whole-word matching",
+      "body": "Terms match on full tokens with mapped aliases, preventing false positives from partial substrings across your master resume branch.",
+      "altText": "Slide 2 text card explaining whole-word matching and technology aliases."
+    },
+    {
+      "heading": "Weighted criteria",
+      "body": "Scoring applies clear rules: required terms are weighted double and preferred terms once.",
+      "altText": "Slide 3 text card explaining required terms weighted double and preferred terms once."
+    },
+    {
+      "heading": "No cloud AI",
+      "body": "Calculations use no cloud AI and no external verification. Role match is repeatable, inspectable logic on jobrez.com.",
+      "altText": "Slide 4 text card stating no cloud AI and no external verification on jobrez.com."
+    }
+  ],
+  "altTexts": [
+    "Slide 1 text card stating Deterministic role match using a curated technology taxonomy.",
+    "Slide 2 text card explaining whole-word matching and technology aliases.",
+    "Slide 3 text card explaining required terms weighted double and preferred terms once.",
+    "Slide 4 text card stating no cloud AI and no external verification on jobrez.com."
+  ],
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-16-deterministic-role-match/slide-1-f58ecd0c.jpg",
+      "bytes": 93884,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "f58ecd0ccf692e463e6a329f44c39ca69735212eb145182109cd9c4f76e821ed",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-16-deterministic-role-match/slide-1-f58ecd0c.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-16-deterministic-role-match/slide-1-f58ecd0c.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-16-deterministic-role-match/slide-2-1f6c7745.jpg",
+      "bytes": 91971,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "1f6c7745a914df3cdf060cd5411cd833a8a154449cae93b1eb85b6e1bc27ef00",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-16-deterministic-role-match/slide-2-1f6c7745.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-16-deterministic-role-match/slide-2-1f6c7745.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-16-deterministic-role-match/slide-3-0ca20009.jpg",
+      "bytes": 71397,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "0ca20009e2a7d69f52b5dadccedb886339dea6b86ccae8f24f6ef8f97ffbdf8c",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-16-deterministic-role-match/slide-3-0ca20009.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-16-deterministic-role-match/slide-3-0ca20009.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-16-deterministic-role-match/slide-4-a10f3b60.jpg",
+      "bytes": 76423,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "a10f3b60eeacb1dbbb19e38bcb7365cfd8d1805c9bbe800fe850f474d50780f0",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-16-deterministic-role-match/slide-4-a10f3b60.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-16-deterministic-role-match/slide-4-a10f3b60.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "4 slides · variant A · cream on ink",
+  "qaRef": "drafts/jr-2026-12-16-deterministic-role-match/qa.json"
+}

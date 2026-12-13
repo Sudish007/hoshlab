@@ -1,32 +1,14 @@
 {
-  "generatedAt": "2026-12-12T20:24:36+05:30",
+  "generatedAt": "2026-12-13T19:04:51+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "rishtapatra-2026-12-09-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-09T19:30:00+05:30",
-      "format": "carousel",
-      "status": "dropped",
-      "reason": "dropped: draft rp-2026-12-09-guided-7-step-biodata-flow expired -3 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "kaatdo-2026-12-10-0815",
-      "page": "kaatdo",
-      "at": "2026-12-10T08:15:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-10-server-side-breach-mechanics expired -2.5 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-10-1230",
       "page": "job_rez",
       "at": "2026-12-10T12:30:00+05:30",
       "format": "image",
       "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-10-measurable-layout-rules expired -2.3 days before the slot (lead 3 days)",
-      "draftId": "jr-2026-12-10-measurable-layout-rules",
-      "ideaId": "jr-i0016"
+      "reason": "dropped: draft jr-2026-12-10-measurable-layout-rules expired -3.3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "kaatdo-2026-12-12-1100",
@@ -47,15 +29,6 @@
       "ideaId": "rp-i0027",
       "reason": "Assigned open reel idea addressing local-first astrology processing and free products to fill the Friday reel slot.",
       "draftId": "rp-2026-12-12-in-browser-astrology-calculation"
-    },
-    {
-      "slotId": "kaatdo-2026-12-13-1100",
-      "page": "kaatdo",
-      "at": "2026-12-13T11:00:00+05:30",
-      "format": "reel",
-      "status": "planned",
-      "ideaId": "kd-i0037",
-      "reason": "Assigning new reel idea covering server-side breach response mechanics to fill the Saturday cadence slot under priority one, including mandatory disclaimers."
     },
     {
       "slotId": "job_rez-2026-12-14-1230",
@@ -82,9 +55,10 @@
       "page": "kaatdo",
       "at": "2026-12-15T08:15:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0033",
-      "reason": "Assigning open idea covering official six broker stack aligned with priority one."
+      "reason": "Assigning open idea covering official six broker stack aligned with priority one.",
+      "draftId": "kd-2026-12-15-official-six-broker-stack"
     },
     {
       "slotId": "job_rez-2026-12-15-1230",
@@ -101,9 +75,10 @@
       "page": "job_rez",
       "at": "2026-12-16T12:30:00+05:30",
       "format": "carousel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "jr-i0015",
-      "reason": "Assigning existing open carousel idea focusing on deterministic role matching to fulfill priority one."
+      "reason": "Assigning existing open carousel idea focusing on deterministic role matching to fulfill priority one.",
+      "draftId": "jr-2026-12-16-deterministic-role-match"
     },
     {
       "slotId": "rishtapatra-2026-12-16-1930",
@@ -284,6 +259,15 @@
       "status": "planned",
       "ideaId": "rp-i0043",
       "reason": "Filling the scheduled Friday reel slot with a priority two Janam Kundali client-side privacy concept."
+    },
+    {
+      "slotId": "kaatdo-2026-12-27-1100",
+      "page": "kaatdo",
+      "at": "2026-12-27T11:00:00+05:30",
+      "format": "reel",
+      "status": "planned",
+      "ideaId": "kd-i0048",
+      "reason": "Aligns directly with priority 1 and 2 by demonstrating the server-side breach chain across official broker trade APIs in a reel format."
     }
   ]
 }
