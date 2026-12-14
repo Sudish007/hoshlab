@@ -1,34 +1,26 @@
 {
-  "generatedAt": "2026-12-13T19:04:51+05:30",
+  "generatedAt": "2026-12-14T19:55:04+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "job_rez-2026-12-10-1230",
-      "page": "job_rez",
-      "at": "2026-12-10T12:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-10-measurable-layout-rules expired -3.3 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "kaatdo-2026-12-12-1100",
       "page": "kaatdo",
       "at": "2026-12-12T11:00:00+05:30",
       "format": "carousel",
-      "status": "queued",
-      "ideaId": "kd-i0036",
-      "reason": "Filling carousel slot with server-side breach response mechanics prioritizing automated order cancellation and position squaring off.",
-      "draftId": "kd-2026-12-12-breach-response-action-new"
+      "status": "dropped",
+      "reason": "dropped: draft kd-2026-12-12-breach-response-action-new expired -2.4 days before the slot (lead 3 days)",
+      "draftId": "kd-2026-12-12-breach-response-action-new",
+      "ideaId": "kd-i0036"
     },
     {
       "slotId": "rishtapatra-2026-12-12-1930",
       "page": "rishtapatra",
       "at": "2026-12-12T19:30:00+05:30",
       "format": "reel",
-      "status": "queued",
-      "ideaId": "rp-i0027",
-      "reason": "Assigned open reel idea addressing local-first astrology processing and free products to fill the Friday reel slot.",
-      "draftId": "rp-2026-12-12-in-browser-astrology-calculation"
+      "status": "dropped",
+      "reason": "dropped: draft rp-2026-12-12-in-browser-astrology-calculation expired -2 days before the slot (lead 3 days)",
+      "draftId": "rp-2026-12-12-in-browser-astrology-calculation",
+      "ideaId": "rp-i0027"
     },
     {
       "slotId": "job_rez-2026-12-14-1230",
@@ -94,9 +86,10 @@
       "page": "kaatdo",
       "at": "2026-12-17T08:15:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0038",
-      "reason": "Assigning an open idea aligned with priority 1 covering server-side kill switch mechanics."
+      "reason": "Assigning an open idea aligned with priority 1 covering server-side kill switch mechanics.",
+      "draftId": "kd-2026-12-17-broker-api-risk-stack"
     },
     {
       "slotId": "job_rez-2026-12-17-1230",
@@ -268,6 +261,24 @@
       "status": "planned",
       "ideaId": "kd-i0048",
       "reason": "Aligns directly with priority 1 and 2 by demonstrating the server-side breach chain across official broker trade APIs in a reel format."
+    },
+    {
+      "slotId": "job_rez-2026-12-28-1230",
+      "page": "job_rez",
+      "at": "2026-12-28T12:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "jr-i0043",
+      "reason": "Assigning an open idea about self-reported evidence tags to fulfill the CEO priority on honest evidence for the Monday image slot."
+    },
+    {
+      "slotId": "rishtapatra-2026-12-28-1930",
+      "page": "rishtapatra",
+      "at": "2026-12-28T19:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "rp-i0041",
+      "reason": "Assigned open idea emphasizing local-first device privacy matching the CEO priority for user trust."
     }
   ]
 }

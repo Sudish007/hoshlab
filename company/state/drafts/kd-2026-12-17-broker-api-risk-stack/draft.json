@@ -1,0 +1,69 @@
+{
+  "id": "kd-2026-12-17-broker-api-risk-stack",
+  "page": "kaatdo",
+  "ideaId": "kd-i0038",
+  "slotId": "kaatdo-2026-12-17-0815",
+  "slotAt": "2026-12-17T08:15:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-14T19:55:04+05:30",
+  "updatedAt": "2026-12-14T19:55:04+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261214-1955-a68cb9",
+  "caption": "Server-side kill switch operates directly across six supported brokers.\n\nKaatDo runs across Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built directly on their official trade APIs.\n\nWhen a rule breaches, KaatDo cancels every pending order, squares off every position at market, and keeps the account locked until close. If trading activity reappears, the switch re-fires.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.\n\n#KaatDo #KillSwitch #BrokerAPI #TradingTools #RiskManagement #FandO #TradingDiscipline #ServerSide",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#BrokerAPI",
+    "#TradingTools",
+    "#RiskManagement",
+    "#FandO",
+    "#TradingDiscipline",
+    "#ServerSide"
+  ],
+  "altText": "Branded text artwork with headline Server-side kill switch and subline Six supported brokers.",
+  "factsUsed": [
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "artwork": {
+    "headline": "Server-side kill switch",
+    "subline": "Six supported brokers via official APIs.",
+    "facts": [
+      "Fyers, Upstox, Zerodha, Angel One, Dhan and Groww",
+      "Official trade APIs",
+      "Automatic square off on breach"
+    ],
+    "footer": "kaatdo.com"
+  },
+  "writerNote": "Used fact ids kd-f03, kd-f05, and kd-f10. Followed console tone and required disclaimers without using forbidden terms.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-17-broker-api-risk-stack/image-1-14ebd706.jpg",
+      "bytes": 97857,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "14ebd70673fec296dd495968b668604ec94d320364166410f383b0d6fa3f986c",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-17-broker-api-risk-stack/image-1-14ebd706.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-17-broker-api-risk-stack/image-1-14ebd706.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · dark console palette",
+  "qaRef": "drafts/kd-2026-12-17-broker-api-risk-stack/qa.json"
+}
