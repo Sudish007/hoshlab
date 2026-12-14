@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:55:04+05:30",
+  "updatedAt": "2026-12-14T21:12:56+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -851,12 +851,12 @@
     {
       "id": "kd-2026-12-12-breach-response-action-new",
       "page": "kaatdo",
-      "status": "queued",
+      "status": "expired",
       "format": "carousel",
       "slotId": "kaatdo-2026-12-12-1100",
       "slotAt": "2026-12-12T11:00:00+05:30",
       "revision": 1,
-      "updatedAt": "2026-12-11T20:49:47+05:30",
+      "updatedAt": "2026-12-14T21:12:56+05:30",
       "qa": true
     },
     {
@@ -1225,12 +1225,12 @@
     {
       "id": "rp-2026-12-12-in-browser-astrology-calculation",
       "page": "rishtapatra",
-      "status": "queued",
+      "status": "expired",
       "format": "reel",
       "slotId": "rishtapatra-2026-12-12-1930",
       "slotAt": "2026-12-12T19:30:00+05:30",
       "revision": 1,
-      "updatedAt": "2026-12-11T20:49:47+05:30",
+      "updatedAt": "2026-12-14T21:12:56+05:30",
       "qa": true
     },
     {
