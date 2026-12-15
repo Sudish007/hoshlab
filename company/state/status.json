@@ -1,12 +1,93 @@
 {
-  "updatedAt": "2026-12-15T18:12:54+05:30",
+  "updatedAt": "2026-12-16T01:13:21+05:30",
   "lastRun": {
-    "id": "publisher-hourly-20261215-1812-c1724d",
-    "workflow": "publisher-hourly",
+    "id": "engine-daily-20261216-0108-1fa0e0",
+    "workflow": "engine-daily",
     "ok": true,
-    "at": "2026-12-15T18:12:54+05:30"
+    "at": "2026-12-16T01:13:21+05:30"
   },
   "lastRuns": [
+    {
+      "id": "engine-daily-20261216-0108-1fa0e0",
+      "workflow": "engine-daily",
+      "trigger": "schedule",
+      "startedAt": "2026-12-16T01:08:23+05:30",
+      "endedAt": "2026-12-16T01:13:21+05:30",
+      "ok": true,
+      "agents": [
+        {
+          "name": "ceo",
+          "ok": true,
+          "ms": 0,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "skipped: not Monday and state/memos/2026-W51.md exists",
+          "skipped": "not_due"
+        },
+        {
+          "name": "hr",
+          "ok": true,
+          "ms": 0,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "skipped: not_due — not the 1st of the month and hr/proposals/2026-11.json exists (the review runs on the 1st or with `node engine/index.js hr`)",
+          "skipped": "not_due"
+        },
+        {
+          "name": "strategist",
+          "ok": true,
+          "ms": 146201,
+          "calls": 4,
+          "costUsd": 0,
+          "paidEquivalentUsd": 0.00405,
+          "note": "rishtapatra: 0 ideas, 10 slots, 1 dropped, model not called (backlog full) | kaatdo: 0 ideas, 10 slots, 1 assigned, 1 dropped | job_rez: 0 ideas, 12 slots, 1 assigned (1 from the backlog) | completed models: Google Gemini · gemini-3.5-flash-lite (@kaatdo); Google Gemini · gemini-3.5-flash-lite (@job_rez)"
+        },
+        {
+          "name": "writer",
+          "ok": false,
+          "ms": 151520,
+          "calls": 3,
+          "costUsd": 0,
+          "paidEquivalentUsd": 0.003365,
+          "note": "rishtapatra-2026-12-16-1930: AllProvidersFailedError: writer: no provider answered — gemini: gemini: timeout after 120000 ms | gemini: gemini: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | 0 written, 0 reworked"
+        },
+        {
+          "name": "designer",
+          "ok": true,
+          "ms": 0,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "0 rendered, 0 refused"
+        },
+        {
+          "name": "qa",
+          "ok": true,
+          "ms": 0,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "0 queued, 0 rework, 0 blocked"
+        },
+        {
+          "name": "analyst",
+          "ok": true,
+          "ms": 0,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "skipped: not Sunday (the Analyst runs on Sundays or with --agents analyst)",
+          "skipped": "not_due"
+        }
+      ],
+      "changed": [
+        "company/state/calendar.json",
+        "company/state/ideas.jsonl",
+        "company/state/usage/2026-12.jsonl",
+        "company/state/status.json",
+        "company/state/runs/2026-12.jsonl"
+      ],
+      "errors": [],
+      "budgetUsedUsd": 0,
+      "budgetPaidEquivalentUsd": 0.421406
+    },
     {
       "id": "publisher-hourly-20261215-1812-c1724d",
       "workflow": "publisher-hourly",
@@ -1500,87 +1581,6 @@
         }
       },
       "budgetPaidEquivalentUsd": 0.243266
-    },
-    {
-      "id": "engine-daily-20261208-1629-39e792",
-      "workflow": "engine-daily",
-      "trigger": "schedule",
-      "startedAt": "2026-12-08T16:29:55+05:30",
-      "endedAt": "2026-12-08T16:31:49+05:30",
-      "ok": true,
-      "agents": [
-        {
-          "name": "ceo",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not Monday and state/memos/2026-W50.md exists",
-          "skipped": "not_due"
-        },
-        {
-          "name": "hr",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not_due — not the 1st of the month and hr/proposals/2026-11.json exists (the review runs on the 1st or with `node engine/index.js hr`)",
-          "skipped": "not_due"
-        },
-        {
-          "name": "strategist",
-          "ok": true,
-          "ms": 81576,
-          "calls": 7,
-          "costUsd": 0,
-          "paidEquivalentUsd": 0.005383,
-          "note": "rishtapatra: 0 ideas, 10 slots, 1 assigned, 1 dropped | kaatdo: 0 ideas, 11 slots, 1 assigned, 2 dropped | job_rez: 1 ideas, 12 slots, 1 assigned, 1 dropped | completed models: Google Gemini · gemini-3.1-flash-lite (@rishtapatra); Google Gemini · gemini-3.5-flash-lite (@kaatdo); Google Gemini · gemini-3.5-flash-lite (@job_rez)"
-        },
-        {
-          "name": "writer",
-          "ok": false,
-          "ms": 32022,
-          "calls": 3,
-          "costUsd": 0,
-          "paidEquivalentUsd": 0.003236,
-          "note": "job_rez-2026-12-11-1230: AllProvidersFailedError: writer: no provider answered — gemini: gemini: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini: gemini: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | 0 written, 0 reworked"
-        },
-        {
-          "name": "designer",
-          "ok": true,
-          "ms": 1,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "0 rendered, 0 refused"
-        },
-        {
-          "name": "qa",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "0 queued, 0 rework, 0 blocked"
-        },
-        {
-          "name": "analyst",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not Sunday (the Analyst runs on Sundays or with --agents analyst)",
-          "skipped": "not_due"
-        }
-      ],
-      "changed": [
-        "company/state/calendar.json",
-        "company/state/ideas.jsonl",
-        "company/state/usage/2026-12.jsonl",
-        "company/state/status.json",
-        "company/state/runs/2026-12.jsonl"
-      ],
-      "errors": [],
-      "budgetUsedUsd": 0,
-      "budgetPaidEquivalentUsd": 0.243266
     }
   ],
   "queue": {
@@ -1597,7 +1597,7 @@
     "limitUsd": 25,
     "exhausted": false,
     "warn": false,
-    "paidEquivalentUsd": 0.413991
+    "paidEquivalentUsd": 0.421406
   },
   "pages": {
     "rishtapatra": {
@@ -1619,5 +1619,7 @@
       "lastPublishedAt": null
     }
   },
-  "flags": []
+  "flags": [
+    "provider_down:gemini"
+  ]
 }

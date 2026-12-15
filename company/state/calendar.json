@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:55:04+05:30",
+  "generatedAt": "2026-12-16T01:08:23+05:30",
   "horizonDays": 14,
   "slots": [
     {
@@ -8,9 +8,7 @@
       "at": "2026-12-12T11:00:00+05:30",
       "format": "carousel",
       "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-12-breach-response-action-new expired -2.4 days before the slot (lead 3 days)",
-      "draftId": "kd-2026-12-12-breach-response-action-new",
-      "ideaId": "kd-i0036"
+      "reason": "dropped: draft kd-2026-12-12-breach-response-action-new expired -3.6 days before the slot (lead 3 days)"
     },
     {
       "slotId": "rishtapatra-2026-12-12-1930",
@@ -18,9 +16,7 @@
       "at": "2026-12-12T19:30:00+05:30",
       "format": "reel",
       "status": "dropped",
-      "reason": "dropped: draft rp-2026-12-12-in-browser-astrology-calculation expired -2 days before the slot (lead 3 days)",
-      "draftId": "rp-2026-12-12-in-browser-astrology-calculation",
-      "ideaId": "rp-i0027"
+      "reason": "dropped: draft rp-2026-12-12-in-browser-astrology-calculation expired -3.2 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-14-1230",
@@ -279,6 +275,24 @@
       "status": "planned",
       "ideaId": "rp-i0041",
       "reason": "Assigned open idea emphasizing local-first device privacy matching the CEO priority for user trust."
+    },
+    {
+      "slotId": "kaatdo-2026-12-29-0815",
+      "page": "kaatdo",
+      "at": "2026-12-29T08:15:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "kd-i0034",
+      "reason": "Assigning an open idea on risk management rules matching priority 1."
+    },
+    {
+      "slotId": "job_rez-2026-12-29-1230",
+      "page": "job_rez",
+      "at": "2026-12-29T12:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "jr-i0009",
+      "reason": "backlog idea jr-i0009 (Resume templates and typography)"
     }
   ]
 }
