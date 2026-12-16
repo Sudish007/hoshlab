@@ -1,12 +1,91 @@
 {
-  "updatedAt": "2026-12-16T17:23:11+05:30",
+  "updatedAt": "2026-12-16T23:29:21+05:30",
   "lastRun": {
-    "id": "engine-daily-20261216-1717-ad2339",
-    "workflow": "engine-daily",
+    "id": "publisher-hourly-20261216-2329-b53334",
+    "workflow": "publisher-hourly",
     "ok": true,
-    "at": "2026-12-16T17:23:11+05:30"
+    "at": "2026-12-16T23:29:21+05:30"
   },
   "lastRuns": [
+    {
+      "id": "publisher-hourly-20261216-2329-b53334",
+      "workflow": "publisher-hourly",
+      "trigger": "schedule",
+      "startedAt": "2026-12-16T23:29:21+05:30",
+      "endedAt": "2026-12-16T23:29:21+05:30",
+      "ok": true,
+      "agents": [
+        {
+          "name": "publisher",
+          "ok": true,
+          "ms": 36,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "0 published, 2 waiting, 0 failed, 2 expired"
+        }
+      ],
+      "changed": [
+        "company/state/drafts/jr-2026-12-14-honest-evidence-notes/draft.json",
+        "company/state/drafts/rp-2026-12-14-local-first-browser-security/draft.json",
+        "company/state/drafts/index.json",
+        "company/state/status.json",
+        "company/state/runs/2026-12.jsonl"
+      ],
+      "errors": [],
+      "budgetUsedUsd": 0,
+      "publisher": {
+        "decisions": [
+          {
+            "draftId": "kd-2026-12-15-official-six-broker-stack",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "kd-2026-12-17-broker-api-risk-stack",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "not_due"
+          },
+          {
+            "draftId": "kd-2026-12-19-broker-api-mechanics-breakdown",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "not_due"
+          },
+          {
+            "draftId": "jr-2026-12-15-branch-score-tracking",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "jr-2026-12-16-deterministic-role-match",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "page_not_configured"
+          }
+        ],
+        "staleEdits": [],
+        "expired": [
+          "jr-2026-12-14-honest-evidence-notes",
+          "rp-2026-12-14-local-first-browser-security"
+        ],
+        "rejected": [],
+        "pages": {
+          "rishtapatra": {
+            "outcome": "idle"
+          },
+          "kaatdo": {
+            "outcome": "page_not_configured"
+          },
+          "job_rez": {
+            "outcome": "page_not_configured"
+          }
+        }
+      },
+      "budgetPaidEquivalentUsd": 0.4403
+    },
     {
       "id": "engine-daily-20261216-1717-ad2339",
       "workflow": "engine-daily",
@@ -1490,93 +1569,12 @@
         }
       },
       "budgetPaidEquivalentUsd": 0.2516
-    },
-    {
-      "id": "engine-daily-20261209-1708-993454",
-      "workflow": "engine-daily",
-      "trigger": "schedule",
-      "startedAt": "2026-12-09T17:08:28+05:30",
-      "endedAt": "2026-12-09T17:09:35+05:30",
-      "ok": true,
-      "agents": [
-        {
-          "name": "ceo",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not Monday and state/memos/2026-W50.md exists",
-          "skipped": "not_due"
-        },
-        {
-          "name": "hr",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not_due — not the 1st of the month and hr/proposals/2026-11.json exists (the review runs on the 1st or with `node engine/index.js hr`)",
-          "skipped": "not_due"
-        },
-        {
-          "name": "strategist",
-          "ok": true,
-          "ms": 41393,
-          "calls": 1,
-          "costUsd": 0,
-          "paidEquivalentUsd": 0.005115,
-          "note": "rishtapatra: 0 ideas, 9 slots, model not called (backlog full) | kaatdo: 0 ideas, 10 slots, 1 dropped, model not called (backlog full) | job_rez: 2 ideas, 12 slots, 1 assigned | completed models: Google Gemini · gemini-3.8-flash (@job_rez)"
-        },
-        {
-          "name": "writer",
-          "ok": false,
-          "ms": 24917,
-          "calls": 3,
-          "costUsd": 0,
-          "paidEquivalentUsd": 0.003219,
-          "note": "rishtapatra-2026-12-11-1930: AllProvidersFailedError: writer: no provider answered — gemini: gemini: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini: gemini: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | 0 written, 0 reworked"
-        },
-        {
-          "name": "designer",
-          "ok": true,
-          "ms": 1,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "0 rendered, 0 refused"
-        },
-        {
-          "name": "qa",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "0 queued, 0 rework, 0 blocked"
-        },
-        {
-          "name": "analyst",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not Sunday (the Analyst runs on Sundays or with --agents analyst)",
-          "skipped": "not_due"
-        }
-      ],
-      "changed": [
-        "company/state/calendar.json",
-        "company/state/ideas.jsonl",
-        "company/state/usage/2026-12.jsonl",
-        "company/state/status.json",
-        "company/state/runs/2026-12.jsonl"
-      ],
-      "errors": [],
-      "budgetUsedUsd": 0,
-      "budgetPaidEquivalentUsd": 0.2516
     }
   ],
   "queue": {
-    "rishtapatra": 1,
+    "rishtapatra": 0,
     "kaatdo": 3,
-    "job_rez": 3
+    "job_rez": 2
   },
   "blocked": {
     "job_rez": 1
