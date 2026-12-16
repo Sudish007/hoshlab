@@ -1,32 +1,16 @@
 {
-  "generatedAt": "2026-12-16T01:08:23+05:30",
+  "generatedAt": "2026-12-16T17:17:34+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "kaatdo-2026-12-12-1100",
-      "page": "kaatdo",
-      "at": "2026-12-12T11:00:00+05:30",
-      "format": "carousel",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-12-breach-response-action-new expired -3.6 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "rishtapatra-2026-12-12-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-12T19:30:00+05:30",
-      "format": "reel",
-      "status": "dropped",
-      "reason": "dropped: draft rp-2026-12-12-in-browser-astrology-calculation expired -3.2 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-14-1230",
       "page": "job_rez",
       "at": "2026-12-14T12:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "jr-i0005",
-      "reason": "Assigning an existing open idea covering self-reported evidence notes under priority 2.",
-      "draftId": "jr-2026-12-14-honest-evidence-notes"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-14-honest-evidence-notes expired -2.2 days before the slot (lead 3 days)",
+      "draftId": "jr-2026-12-14-honest-evidence-notes",
+      "ideaId": "jr-i0005"
     },
     {
       "slotId": "rishtapatra-2026-12-14-1930",
@@ -119,9 +103,10 @@
       "page": "kaatdo",
       "at": "2026-12-19T11:00:00+05:30",
       "format": "carousel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0040",
-      "reason": "Directly matches Priority 1 with a multi-step carousel detailing server-side mechanics across the six supported brokers."
+      "reason": "Directly matches Priority 1 with a multi-step carousel detailing server-side mechanics across the six supported brokers.",
+      "draftId": "kd-2026-12-19-broker-api-mechanics-breakdown"
     },
     {
       "slotId": "rishtapatra-2026-12-19-1930",
@@ -293,6 +278,15 @@
       "status": "planned",
       "ideaId": "jr-i0009",
       "reason": "backlog idea jr-i0009 (Resume templates and typography)"
+    },
+    {
+      "slotId": "job_rez-2026-12-30-1230",
+      "page": "job_rez",
+      "at": "2026-12-30T12:30:00+05:30",
+      "format": "carousel",
+      "status": "planned",
+      "ideaId": "jr-i0045",
+      "reason": "Directly addresses priority 1 on master resume branching and Job DNA scoring using an existing open carousel idea."
     }
   ]
 }

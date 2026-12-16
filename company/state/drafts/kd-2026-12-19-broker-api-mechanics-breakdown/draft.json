@@ -1,0 +1,117 @@
+{
+  "id": "kd-2026-12-19-broker-api-mechanics-breakdown",
+  "page": "kaatdo",
+  "ideaId": "kd-i0040",
+  "slotId": "kaatdo-2026-12-19-1100",
+  "slotAt": "2026-12-19T11:00:00+05:30",
+  "format": "carousel",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-16T17:17:34+05:30",
+  "updatedAt": "2026-12-16T17:17:34+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261216-1717-ad2339",
+  "caption": "Six broker APIs. One server-side switch when rules breach.\n\nKaatDo operates a server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs.\n\nWhen your rule breaches, the server cancels every pending order and squares off every position at market. The account stays locked until close, and re-fires if trading activity reappears.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.\n\n#KaatDo #KillSwitch #TradingTools #BrokerAPI #RiskManagement #FandO #TradingDiscipline #ServerSide",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#TradingTools",
+    "#BrokerAPI",
+    "#RiskManagement",
+    "#FandO",
+    "#TradingDiscipline",
+    "#ServerSide"
+  ],
+  "altText": "Carousel slide showing broker API mechanics for KaatDo kill switch execution.",
+  "factsUsed": [
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "slides": [
+    {
+      "heading": "Six Broker APIs",
+      "body": "KaatDo runs a server-side kill switch across Fyers, Upstox, Zerodha, Angel One, Dhan and Groww using official trade APIs.",
+      "altText": "Slide 1: Six Broker APIs and official trade integration."
+    },
+    {
+      "heading": "Rule Breach Trigger",
+      "body": "When a limit breaches, the server intervenes immediately without relying on your browser or local scripts.",
+      "altText": "Slide 2: Rule Breach Trigger on server side."
+    },
+    {
+      "heading": "Automatic Square Off",
+      "body": "Every pending order is cancelled and every open position is squared off at market price.",
+      "altText": "Slide 3: Automatic Square Off of pending orders and open positions."
+    },
+    {
+      "heading": "Locked Until Close",
+      "body": "The account remains locked until market close. Any further trading attempt re-fires the kill switch.",
+      "altText": "Slide 4: Locked Until Close and re-fire protection."
+    }
+  ],
+  "altTexts": [
+    "Slide 1: Six Broker APIs and official trade integration.",
+    "Slide 2: Rule Breach Trigger on server side.",
+    "Slide 3: Automatic Square Off of pending orders and open positions.",
+    "Slide 4: Locked Until Close and re-fire protection."
+  ],
+  "writerNote": "Carried out a 4-slide carousel detailing broker API mechanics, breach handling, and execution without violating constraints or using forbidden words.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-19-broker-api-mechanics-breakdown/slide-1-7589f8c2.jpg",
+      "bytes": 76098,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "7589f8c24f35e4ac639cae6343d24f5295d7b0cb07b3f09767635984f31e1379",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-19-broker-api-mechanics-breakdown/slide-1-7589f8c2.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-19-broker-api-mechanics-breakdown/slide-1-7589f8c2.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-19-broker-api-mechanics-breakdown/slide-2-d44450c9.jpg",
+      "bytes": 73620,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "d44450c9566ed7f3ae5e08950070b25bf2fd69e69e73ce8fee9ee754424fbfee",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-19-broker-api-mechanics-breakdown/slide-2-d44450c9.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-19-broker-api-mechanics-breakdown/slide-2-d44450c9.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-19-broker-api-mechanics-breakdown/slide-3-fa3d05f2.jpg",
+      "bytes": 70005,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "fa3d05f2ac1e5ed9001ac64f220610909b3f2c5b0f2127422668a98c07a66cd7",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-19-broker-api-mechanics-breakdown/slide-3-fa3d05f2.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-19-broker-api-mechanics-breakdown/slide-3-fa3d05f2.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-19-broker-api-mechanics-breakdown/slide-4-ac62df0f.jpg",
+      "bytes": 74655,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "ac62df0f4a9ced36f4c1c1540370854a5d7237e36234b84afc5d05189d1d13e6",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-19-broker-api-mechanics-breakdown/slide-4-ac62df0f.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-19-broker-api-mechanics-breakdown/slide-4-ac62df0f.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "4 slides · variant A · dark console palette",
+  "qaRef": "drafts/kd-2026-12-19-broker-api-mechanics-breakdown/qa.json"
+}
