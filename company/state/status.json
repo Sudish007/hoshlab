@@ -1,12 +1,85 @@
 {
-  "updatedAt": "2026-12-16T23:29:21+05:30",
+  "updatedAt": "2026-12-17T05:39:54+05:30",
   "lastRun": {
-    "id": "publisher-hourly-20261216-2329-b53334",
+    "id": "publisher-hourly-20261217-0539-e6169b",
     "workflow": "publisher-hourly",
     "ok": true,
-    "at": "2026-12-16T23:29:21+05:30"
+    "at": "2026-12-17T05:39:54+05:30"
   },
   "lastRuns": [
+    {
+      "id": "publisher-hourly-20261217-0539-e6169b",
+      "workflow": "publisher-hourly",
+      "trigger": "schedule",
+      "startedAt": "2026-12-17T05:39:54+05:30",
+      "endedAt": "2026-12-17T05:39:54+05:30",
+      "ok": true,
+      "agents": [
+        {
+          "name": "publisher",
+          "ok": true,
+          "ms": 27,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "0 published, 2 waiting, 0 failed, 0 expired"
+        }
+      ],
+      "changed": [
+        "company/state/status.json",
+        "company/state/runs/2026-12.jsonl"
+      ],
+      "errors": [],
+      "budgetUsedUsd": 0,
+      "publisher": {
+        "decisions": [
+          {
+            "draftId": "kd-2026-12-15-official-six-broker-stack",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "kd-2026-12-17-broker-api-risk-stack",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "not_due"
+          },
+          {
+            "draftId": "kd-2026-12-19-broker-api-mechanics-breakdown",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "not_due"
+          },
+          {
+            "draftId": "jr-2026-12-15-branch-score-tracking",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "jr-2026-12-16-deterministic-role-match",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "page_not_configured"
+          }
+        ],
+        "staleEdits": [],
+        "expired": [],
+        "rejected": [],
+        "pages": {
+          "rishtapatra": {
+            "outcome": "idle"
+          },
+          "kaatdo": {
+            "outcome": "page_not_configured"
+          },
+          "job_rez": {
+            "outcome": "page_not_configured"
+          }
+        }
+      },
+      "budgetPaidEquivalentUsd": 0.4403
+    },
     {
       "id": "publisher-hourly-20261216-2329-b53334",
       "workflow": "publisher-hourly",
@@ -1470,91 +1543,6 @@
           "kd-2026-12-08-breach-mechanics-unlocked",
           "rp-2026-12-07-browser-side-kundali-privacy"
         ],
-        "rejected": [],
-        "pages": {
-          "rishtapatra": {
-            "outcome": "page_not_configured"
-          },
-          "kaatdo": {
-            "outcome": "page_not_configured"
-          },
-          "job_rez": {
-            "outcome": "page_not_configured"
-          }
-        }
-      },
-      "budgetPaidEquivalentUsd": 0.2516
-    },
-    {
-      "id": "publisher-hourly-20261209-1820-1ac923",
-      "workflow": "publisher-hourly",
-      "trigger": "schedule",
-      "startedAt": "2026-12-09T18:20:06+05:30",
-      "endedAt": "2026-12-09T18:20:06+05:30",
-      "ok": true,
-      "agents": [
-        {
-          "name": "publisher",
-          "ok": true,
-          "ms": 31,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "0 published, 3 waiting, 0 failed, 0 expired"
-        }
-      ],
-      "changed": [
-        "company/state/status.json",
-        "company/state/runs/2026-12.jsonl"
-      ],
-      "errors": [],
-      "budgetUsedUsd": 0,
-      "publisher": {
-        "decisions": [
-          {
-            "draftId": "rp-2026-12-07-browser-side-kundali-privacy",
-            "page": "rishtapatra",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "rp-2026-12-09-guided-7-step-biodata-flow",
-            "page": "rishtapatra",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "kd-2026-12-08-breach-mechanics-unlocked",
-            "page": "kaatdo",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "kd-2026-12-10-server-side-breach-mechanics",
-            "page": "kaatdo",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "jr-2026-12-08-deterministic-scoring-mechanism",
-            "page": "job_rez",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "jr-2026-12-09-structural-layout-checks-and-free-export",
-            "page": "job_rez",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "jr-2026-12-10-measurable-layout-rules",
-            "page": "job_rez",
-            "publish": false,
-            "reason": "not_due"
-          }
-        ],
-        "staleEdits": [],
-        "expired": [],
         "rejected": [],
         "pages": {
           "rishtapatra": {
