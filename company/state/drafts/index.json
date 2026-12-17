@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:29:21+05:30",
+  "updatedAt": "2026-12-17T11:27:21+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -862,12 +862,12 @@
     {
       "id": "kd-2026-12-15-official-six-broker-stack",
       "page": "kaatdo",
-      "status": "queued",
+      "status": "expired",
       "format": "image",
       "slotId": "kaatdo-2026-12-15-0815",
       "slotAt": "2026-12-15T08:15:00+05:30",
       "revision": 1,
-      "updatedAt": "2026-12-13T19:04:51+05:30",
+      "updatedAt": "2026-12-17T11:27:21+05:30",
       "qa": true
     },
     {
