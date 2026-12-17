@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:17:34+05:30",
+  "generatedAt": "2026-12-17T11:33:12+05:30",
   "horizonDays": 14,
   "slots": [
     {
@@ -8,29 +8,23 @@
       "at": "2026-12-14T12:30:00+05:30",
       "format": "image",
       "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-14-honest-evidence-notes expired -2.2 days before the slot (lead 3 days)",
-      "draftId": "jr-2026-12-14-honest-evidence-notes",
-      "ideaId": "jr-i0005"
+      "reason": "dropped: draft jr-2026-12-14-honest-evidence-notes expired -3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "rishtapatra-2026-12-14-1930",
       "page": "rishtapatra",
       "at": "2026-12-14T19:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "rp-i0025",
-      "reason": "Assigning an existing backlog idea focusing on priority 1 (local-first browser processing and privacy) to fill the open image slot.",
-      "draftId": "rp-2026-12-14-local-first-browser-security"
+      "status": "dropped",
+      "reason": "dropped: draft rp-2026-12-14-local-first-browser-security expired -2.7 days before the slot (lead 3 days)"
     },
     {
       "slotId": "kaatdo-2026-12-15-0815",
       "page": "kaatdo",
       "at": "2026-12-15T08:15:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "kd-i0033",
-      "reason": "Assigning open idea covering official six broker stack aligned with priority one.",
-      "draftId": "kd-2026-12-15-official-six-broker-stack"
+      "status": "dropped",
+      "reason": "dropped: draft kd-2026-12-15-official-six-broker-stack expired -2.1 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-15-1230",
@@ -51,15 +45,6 @@
       "ideaId": "jr-i0015",
       "reason": "Assigning existing open carousel idea focusing on deterministic role matching to fulfill priority one.",
       "draftId": "jr-2026-12-16-deterministic-role-match"
-    },
-    {
-      "slotId": "rishtapatra-2026-12-16-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-16T19:30:00+05:30",
-      "format": "carousel",
-      "status": "planned",
-      "ideaId": "rp-i0017",
-      "reason": "Assigning an existing open idea covering privacy and free Janam Kundali computed on the user's device."
     },
     {
       "slotId": "kaatdo-2026-12-17-0815",
@@ -287,6 +272,24 @@
       "status": "planned",
       "ideaId": "jr-i0045",
       "reason": "Directly addresses priority 1 on master resume branching and Job DNA scoring using an existing open carousel idea."
+    },
+    {
+      "slotId": "rishtapatra-2026-12-30-1930",
+      "page": "rishtapatra",
+      "at": "2026-12-30T19:30:00+05:30",
+      "format": "carousel",
+      "status": "planned",
+      "ideaId": "rp-i0017",
+      "reason": "Aligns with top priority 'local-first privacy' and perfectly satisfies the carousel slot requirement with a device-only Kundali theme."
+    },
+    {
+      "slotId": "kaatdo-2026-12-31-0815",
+      "page": "kaatdo",
+      "at": "2026-12-31T08:15:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "kd-i0012",
+      "reason": "Assigning open idea kd-i0012 matching priority 1 (risk management rules) for the image slot."
     }
   ]
 }
