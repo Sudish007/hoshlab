@@ -1,12 +1,71 @@
 {
-  "updatedAt": "2026-12-18T11:09:56+05:30",
+  "updatedAt": "2026-12-18T15:11:34+05:30",
   "lastRun": {
-    "id": "engine-daily-20261218-1103-d0823a",
-    "workflow": "engine-daily",
+    "id": "publisher-hourly-20261218-1511-89825e",
+    "workflow": "publisher-hourly",
     "ok": true,
-    "at": "2026-12-18T11:09:56+05:30"
+    "at": "2026-12-18T15:11:34+05:30"
   },
   "lastRuns": [
+    {
+      "id": "publisher-hourly-20261218-1511-89825e",
+      "workflow": "publisher-hourly",
+      "trigger": "schedule",
+      "startedAt": "2026-12-18T15:11:34+05:30",
+      "endedAt": "2026-12-18T15:11:34+05:30",
+      "ok": true,
+      "agents": [
+        {
+          "name": "publisher",
+          "ok": true,
+          "ms": 41,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "0 published, 1 waiting, 0 failed, 1 expired"
+        }
+      ],
+      "changed": [
+        "company/state/drafts/jr-2026-12-16-deterministic-role-match/draft.json",
+        "company/state/drafts/index.json",
+        "company/state/status.json",
+        "company/state/runs/2026-12.jsonl"
+      ],
+      "errors": [],
+      "budgetUsedUsd": 0,
+      "publisher": {
+        "decisions": [
+          {
+            "draftId": "kd-2026-12-17-broker-api-risk-stack",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "kd-2026-12-19-broker-api-mechanics-breakdown",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "not_due"
+          }
+        ],
+        "staleEdits": [],
+        "expired": [
+          "jr-2026-12-16-deterministic-role-match"
+        ],
+        "rejected": [],
+        "pages": {
+          "rishtapatra": {
+            "outcome": "idle"
+          },
+          "kaatdo": {
+            "outcome": "page_not_configured"
+          },
+          "job_rez": {
+            "outcome": "idle"
+          }
+        }
+      },
+      "budgetPaidEquivalentUsd": 0.485586
+    },
     {
       "id": "engine-daily-20261218-1103-d0823a",
       "workflow": "engine-daily",
@@ -1422,89 +1481,12 @@
         }
       },
       "budgetPaidEquivalentUsd": 0.357077
-    },
-    {
-      "id": "publisher-hourly-20261213-0118-702187",
-      "workflow": "publisher-hourly",
-      "trigger": "schedule",
-      "startedAt": "2026-12-13T01:18:48+05:30",
-      "endedAt": "2026-12-13T01:18:48+05:30",
-      "ok": true,
-      "agents": [
-        {
-          "name": "publisher",
-          "ok": true,
-          "ms": 32,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "0 published, 3 waiting, 0 failed, 1 expired"
-        }
-      ],
-      "changed": [
-        "company/state/drafts/jr-2026-12-10-measurable-layout-rules/draft.json",
-        "company/state/drafts/index.json",
-        "company/state/status.json",
-        "company/state/runs/2026-12.jsonl"
-      ],
-      "errors": [],
-      "budgetUsedUsd": 0,
-      "publisher": {
-        "decisions": [
-          {
-            "draftId": "rp-2026-12-12-in-browser-astrology-calculation",
-            "page": "rishtapatra",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "rp-2026-12-14-local-first-browser-security",
-            "page": "rishtapatra",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "kd-2026-12-12-breach-response-action-new",
-            "page": "kaatdo",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "jr-2026-12-14-honest-evidence-notes",
-            "page": "job_rez",
-            "publish": false,
-            "reason": "not_due"
-          },
-          {
-            "draftId": "jr-2026-12-15-branch-score-tracking",
-            "page": "job_rez",
-            "publish": false,
-            "reason": "not_due"
-          }
-        ],
-        "staleEdits": [],
-        "expired": [
-          "jr-2026-12-10-measurable-layout-rules"
-        ],
-        "rejected": [],
-        "pages": {
-          "rishtapatra": {
-            "outcome": "page_not_configured"
-          },
-          "kaatdo": {
-            "outcome": "page_not_configured"
-          },
-          "job_rez": {
-            "outcome": "idle"
-          }
-        }
-      },
-      "budgetPaidEquivalentUsd": 0.357077
     }
   ],
   "queue": {
     "rishtapatra": 0,
     "kaatdo": 2,
-    "job_rez": 1
+    "job_rez": 0
   },
   "blocked": {
     "job_rez": 1
