@@ -1,40 +1,14 @@
 {
-  "generatedAt": "2026-12-17T11:33:12+05:30",
+  "generatedAt": "2026-12-18T11:03:33+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "job_rez-2026-12-14-1230",
-      "page": "job_rez",
-      "at": "2026-12-14T12:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-14-honest-evidence-notes expired -3 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "rishtapatra-2026-12-14-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-14T19:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft rp-2026-12-14-local-first-browser-security expired -2.7 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "kaatdo-2026-12-15-0815",
-      "page": "kaatdo",
-      "at": "2026-12-15T08:15:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-15-official-six-broker-stack expired -2.1 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-15-1230",
       "page": "job_rez",
       "at": "2026-12-15T12:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "jr-i0020",
-      "reason": "Assigning backlog idea on branch score tracking to meet priority one on honest master resume branching.",
-      "draftId": "jr-2026-12-15-branch-score-tracking"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-15-branch-score-tracking expired -2.9 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-16-1230",
@@ -55,15 +29,6 @@
       "ideaId": "kd-i0038",
       "reason": "Assigning an open idea aligned with priority 1 covering server-side kill switch mechanics.",
       "draftId": "kd-2026-12-17-broker-api-risk-stack"
-    },
-    {
-      "slotId": "job_rez-2026-12-17-1230",
-      "page": "job_rez",
-      "at": "2026-12-17T12:30:00+05:30",
-      "format": "image",
-      "status": "planned",
-      "ideaId": "jr-i0040",
-      "reason": "Assigning an open idea focusing on master resume branching and role scoring to cover priority one."
     },
     {
       "slotId": "job_rez-2026-12-18-1230",
@@ -290,6 +255,15 @@
       "status": "planned",
       "ideaId": "kd-i0012",
       "reason": "Assigning open idea kd-i0012 matching priority 1 (risk management rules) for the image slot."
+    },
+    {
+      "slotId": "job_rez-2026-12-31-1230",
+      "page": "job_rez",
+      "at": "2026-12-31T12:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "jr-i0040",
+      "reason": "Directly targets CEO Priority 1 by covering the core workflow of master resume branching and Job DNA scoring."
     }
   ]
 }
