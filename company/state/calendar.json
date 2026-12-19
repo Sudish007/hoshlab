@@ -1,52 +1,24 @@
 {
-  "generatedAt": "2026-12-18T11:03:33+05:30",
+  "generatedAt": "2026-12-19T10:54:46+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "job_rez-2026-12-15-1230",
-      "page": "job_rez",
-      "at": "2026-12-15T12:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-15-branch-score-tracking expired -2.9 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-16-1230",
       "page": "job_rez",
       "at": "2026-12-16T12:30:00+05:30",
       "format": "carousel",
-      "status": "queued",
-      "ideaId": "jr-i0015",
-      "reason": "Assigning existing open carousel idea focusing on deterministic role matching to fulfill priority one.",
-      "draftId": "jr-2026-12-16-deterministic-role-match"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-16-deterministic-role-match expired -2.9 days before the slot (lead 3 days)"
     },
     {
       "slotId": "kaatdo-2026-12-17-0815",
       "page": "kaatdo",
       "at": "2026-12-17T08:15:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "kd-i0038",
-      "reason": "Assigning an open idea aligned with priority 1 covering server-side kill switch mechanics.",
-      "draftId": "kd-2026-12-17-broker-api-risk-stack"
-    },
-    {
-      "slotId": "job_rez-2026-12-18-1230",
-      "page": "job_rez",
-      "at": "2026-12-18T12:30:00+05:30",
-      "format": "reel",
-      "status": "planned",
-      "ideaId": "jr-i0041",
-      "reason": "Aligns the open reel slot directly with CEO priority 1 on master resume branching and deterministic scoring."
-    },
-    {
-      "slotId": "rishtapatra-2026-12-18-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-18T19:30:00+05:30",
-      "format": "image",
-      "status": "planned",
-      "ideaId": "rp-i0035",
-      "reason": "Aligns with Priority 1 on local-first browser processing and device-only privacy in an image format."
+      "status": "dropped",
+      "reason": "dropped: draft kd-2026-12-17-broker-api-risk-stack expired -2.1 days before the slot (lead 3 days)",
+      "draftId": "kd-2026-12-17-broker-api-risk-stack",
+      "ideaId": "kd-i0038"
     },
     {
       "slotId": "kaatdo-2026-12-19-1100",
@@ -264,6 +236,24 @@
       "status": "planned",
       "ideaId": "jr-i0040",
       "reason": "Directly targets CEO Priority 1 by covering the core workflow of master resume branching and Job DNA scoring."
+    },
+    {
+      "slotId": "job_rez-2027-01-01-1230",
+      "page": "job_rez",
+      "at": "2027-01-01T12:30:00+05:30",
+      "format": "reel",
+      "status": "planned",
+      "ideaId": "jr-i0041",
+      "reason": "Assigns reel format fulfilling CEO Priority 1 on master resume branching and deterministic scoring."
+    },
+    {
+      "slotId": "rishtapatra-2027-01-01-1930",
+      "page": "rishtapatra",
+      "at": "2027-01-01T19:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "rp-i0038",
+      "reason": "Directly supports Priority 1 (local-first privacy) using an existing ready image idea."
     }
   ]
 }
