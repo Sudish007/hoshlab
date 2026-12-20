@@ -1,0 +1,103 @@
+{
+  "id": "kd-2026-12-20-server-kill-switch-flow",
+  "page": "kaatdo",
+  "ideaId": "kd-i0044",
+  "slotId": "kaatdo-2026-12-20-1100",
+  "slotAt": "2026-12-20T11:00:00+05:30",
+  "format": "reel",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-20T10:44:52+05:30",
+  "updatedAt": "2026-12-20T10:44:52+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261220-1044-80302d",
+  "caption": "Your rule triggers. Every pending order cancels immediately. When a breach occurs, KaatDo cancels every pending order and squares off every position at market through official broker APIs across six supported brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww. kaatdo.com काट दो. KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI. Broker API execution is never guaranteed.",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#TradingDiscipline",
+    "#RiskManagement",
+    "#FandO",
+    "#TradeExecution",
+    "#ServerSide",
+    "#TradingTools"
+  ],
+  "altText": "Reel graphic showing server-side kill switch action when a rule triggers.",
+  "factsUsed": [
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "reel": {
+    "style": "kinetic",
+    "durationSec": 16,
+    "scenes": [
+      {
+        "text": "Your rule triggers. Every order cancels.",
+        "seconds": 4
+      },
+      {
+        "text": "Server-side kill switch fires instantly.",
+        "seconds": 4
+      },
+      {
+        "text": "All pending orders cancelled at market.",
+        "seconds": 4
+      },
+      {
+        "text": "Positions squared off. Account locked.",
+        "seconds": 4
+      }
+    ]
+  },
+  "writerNote": "Kinetic reel covering server kill switch execution flow across official broker APIs, maintaining concise risk-first tone with mandatory disclaimers.",
+  "media": [
+    {
+      "kind": "video",
+      "path": "media/kd-2026-12-20-server-kill-switch-flow/reel-90c4f1d4.mp4",
+      "bytes": 138220,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "90c4f1d4a0bedbe9905ead6043d358e8406671e6d441dd0e6623bae84dfe888a",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-20-server-kill-switch-flow/reel-90c4f1d4.mp4",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-20-server-kill-switch-flow/reel-90c4f1d4.mp4",
+      "durationSec": 16,
+      "probe": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixFmt": "yuv420p",
+        "frameRate": "30/1",
+        "durationSec": 16,
+        "bytes": 138220,
+        "faststart": true
+      }
+    },
+    {
+      "kind": "poster",
+      "path": "media/kd-2026-12-20-server-kill-switch-flow/poster-b16f27ce.jpg",
+      "bytes": 62797,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "b16f27ce987a1ee8bd5f53fc82ab5e0e8be568f225935b3059c3c94005172eef",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-20-server-kill-switch-flow/poster-b16f27ce.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-20-server-kill-switch-flow/poster-b16f27ce.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "reel kinetic · 4 scenes · 16 s · 480 frames · dark console palette",
+  "qaRef": "drafts/kd-2026-12-20-server-kill-switch-flow/qa.json"
+}

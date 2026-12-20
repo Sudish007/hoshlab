@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:48:19+05:30",
+  "updatedAt": "2026-12-20T10:44:52+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -486,6 +486,17 @@
       "qa": true
     },
     {
+      "id": "jr-2026-12-21-exporting-clean-documents-without-fees",
+      "page": "job_rez",
+      "status": "queued",
+      "format": "image",
+      "slotId": "job_rez-2026-12-21-1230",
+      "slotAt": "2026-12-21T12:30:00+05:30",
+      "revision": 1,
+      "updatedAt": "2026-12-20T10:44:52+05:30",
+      "qa": true
+    },
+    {
       "id": "kd-2026-10-15-automated-breach-reaction",
       "page": "kaatdo",
       "status": "expired",
@@ -893,6 +904,17 @@
       "qa": true
     },
     {
+      "id": "kd-2026-12-20-server-kill-switch-flow",
+      "page": "kaatdo",
+      "status": "queued",
+      "format": "reel",
+      "slotId": "kaatdo-2026-12-20-1100",
+      "slotAt": "2026-12-20T11:00:00+05:30",
+      "revision": 1,
+      "updatedAt": "2026-12-20T10:44:52+05:30",
+      "qa": true
+    },
+    {
       "id": "rp-2026-10-14-guided-7-step-biodata-flow",
       "page": "rishtapatra",
       "status": "expired",
@@ -1253,6 +1275,17 @@
       "slotAt": "2026-12-14T19:30:00+05:30",
       "revision": 1,
       "updatedAt": "2026-12-16T23:29:21+05:30",
+      "qa": true
+    },
+    {
+      "id": "rp-2026-12-21-local-first-browser-privacy",
+      "page": "rishtapatra",
+      "status": "queued",
+      "format": "image",
+      "slotId": "rishtapatra-2026-12-21-1930",
+      "slotAt": "2026-12-21T19:30:00+05:30",
+      "revision": 1,
+      "updatedAt": "2026-12-20T10:44:52+05:30",
       "qa": true
     }
   ]

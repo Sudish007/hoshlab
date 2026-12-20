@@ -1,0 +1,60 @@
+{
+  "id": "jr-2026-12-21-exporting-clean-documents-without-fees",
+  "page": "job_rez",
+  "ideaId": "jr-i0029",
+  "slotId": "job_rez-2026-12-21-1230",
+  "slotAt": "2026-12-21T12:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-20T10:44:52+05:30",
+  "updatedAt": "2026-12-20T10:44:52+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261220-1044-80302d",
+  "caption": "PDF and plain-text exports are unlimited and watermark-free on the free plan.\n\nJobRez provides one honest master resume, branched for every role and matched to real postings, while keeping exports clean and accessible. You can export your documents to PDF, Word, and plain text. PDF and plain-text export are unlimited and watermark-free on the free plan, while Word document export is part of Pro.\n\nBuild your master resume at https://jobrez.com.",
+  "hashtags": [
+    "#jobrez",
+    "#masterresume",
+    "#career",
+    "#jobhunt"
+  ],
+  "altText": "Artwork: Clean exports free of limits",
+  "factsUsed": [
+    {
+      "factId": "jr-f03",
+      "quote": "One honest master resume, branched for every role and matched to real postings. ATS-safe by structure, private by default, free to export."
+    },
+    {
+      "factId": "jr-f09",
+      "quote": "Exports to PDF, Word and plain text; PDF and plain-text export are unlimited and watermark-free on the free plan; Word (.docx) export is Pro"
+    }
+  ],
+  "artwork": {
+    "headline": "Clean exports, free of limits",
+    "subline": "Export documents without watermarks",
+    "facts": [
+      "PDF and plain-text export are free",
+      "Exports to PDF, Word, and plain text"
+    ],
+    "footer": "jobrez.com"
+  },
+  "writerNote": "Corrected the altText length to under 100 characters and shortened artwork facts to under 70 characters.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-21-exporting-clean-documents-without-fees/image-1-3c0c320d.jpg",
+      "bytes": 89612,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "3c0c320d81f68162debe4ed29d1e5ed8e488dbe548066fe21dcadc69bf19a934",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-21-exporting-clean-documents-without-fees/image-1-3c0c320d.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-21-exporting-clean-documents-without-fees/image-1-3c0c320d.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · violet on cream",
+  "qaRef": "drafts/jr-2026-12-21-exporting-clean-documents-without-fees/qa.json"
+}

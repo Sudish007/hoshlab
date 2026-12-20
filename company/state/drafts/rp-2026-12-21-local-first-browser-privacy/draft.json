@@ -1,0 +1,55 @@
+{
+  "id": "rp-2026-12-21-local-first-browser-privacy",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0039",
+  "slotId": "rishtapatra-2026-12-21-1930",
+  "slotAt": "2026-12-21T19:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-20T10:44:52+05:30",
+  "updatedAt": "2026-12-20T10:44:52+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261220-1044-80302d",
+  "caption": "Your personal details and photos never touch a remote server.\n\nWhen you create your biodata, privacy is essential. Every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional.\n\nBuild your biodata at rishtapatra.com.\n\n#RishtaPatra #BiodataMaker",
+  "hashtags": [
+    "#RishtaPatra",
+    "#BiodataMaker"
+  ],
+  "altText": "Branded text artwork with headline Your personal details never touch a remote server",
+  "factsUsed": [
+    {
+      "factId": "rp-f05",
+      "quote": "Local-first: every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional"
+    }
+  ],
+  "artwork": {
+    "headline": "Your personal details never touch a remote server",
+    "subline": "Every detail and photo stays strictly inside your browser.",
+    "facts": [
+      "Processed locally in your browser",
+      "Saved only on your device",
+      "An account is completely optional"
+    ],
+    "footer": "rishtapatra.com"
+  },
+  "writerNote": "Corrected alt text length to be under 100 characters while describing the rendered text artwork.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-21-local-first-browser-privacy/image-1-484b3fde.jpg",
+      "bytes": 112191,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "484b3fde49592d0d6920ca95f3cae8dcde5e5fb8c5a46221e3d09471891f40fd",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-21-local-first-browser-privacy/image-1-484b3fde.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-21-local-first-browser-privacy/image-1-484b3fde.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant B · cream and maroon",
+  "qaRef": "drafts/rp-2026-12-21-local-first-browser-privacy/qa.json"
+}
