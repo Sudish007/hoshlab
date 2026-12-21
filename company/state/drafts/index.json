@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:21:11+05:30",
+  "updatedAt": "2026-12-21T14:29:57+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -906,12 +906,12 @@
     {
       "id": "kd-2026-12-19-broker-api-mechanics-breakdown",
       "page": "kaatdo",
-      "status": "queued",
+      "status": "expired",
       "format": "carousel",
       "slotId": "kaatdo-2026-12-19-1100",
       "slotAt": "2026-12-19T11:00:00+05:30",
       "revision": 1,
-      "updatedAt": "2026-12-16T17:17:34+05:30",
+      "updatedAt": "2026-12-21T14:29:57+05:30",
       "qa": true
     },
     {
