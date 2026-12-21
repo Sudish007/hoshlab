@@ -1,0 +1,107 @@
+{
+  "id": "jr-2026-12-23-layout-inspection-rules",
+  "page": "job_rez",
+  "ideaId": "jr-i0042",
+  "slotId": "job_rez-2026-12-23-1230",
+  "slotAt": "2026-12-23T12:30:00+05:30",
+  "format": "carousel",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-21T11:21:11+05:30",
+  "updatedAt": "2026-12-21T11:21:11+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261221-1121-f8e7fd",
+  "caption": "Six layout rules run on the rendered page after every edit.\n\nFormatting breaks when decorative designs violate structural document conventions. Instead of vague claims, JobRez inspects the rendered output directly across the layout rules:\n\n- Single-column order\n- Standard headings\n- Real bullet lists\n- Selectable text\n- No tables or floats\n- Body text of at least 9.5pt\n\nThis inspection is not a certification against any ATS vendor. It simply measures layout properties directly on the page.\n\nLearn more at jobrez.com.",
+  "hashtags": [
+    "#JobRez",
+    "#ResumeFormatting",
+    "#SoftwareEngineering",
+    "#TechJobs",
+    "#CareerTools",
+    "#ResumeTips"
+  ],
+  "altText": "Slide series detailing six layout rules measured on the rendered page after every edit.",
+  "factsUsed": [
+    {
+      "factId": "jr-f07",
+      "quote": "Six layout rules measured on the rendered page after every edit (single-column order, standard headings, real bullet lists, selectable text, no tables or floats, body text of at least 9.5pt); \"not a certification against any ATS vendor\""
+    }
+  ],
+  "slides": [
+    {
+      "heading": "Six Layout Rules",
+      "body": "JobRez measures six concrete layout rules on the rendered page after every edit. This is not a certification against any ATS vendor.",
+      "altText": "Slide titled Six Layout Rules detailing layout checks on the rendered page."
+    },
+    {
+      "heading": "Structure and Headings",
+      "body": "Checks include single-column order and standard headings to maintain linear document hierarchy.",
+      "altText": "Slide titled Structure and Headings reviewing single-column order and standard headings."
+    },
+    {
+      "heading": "Lists and Typography",
+      "body": "Checks include real bullet lists and body text of at least 9.5pt for typographic structure.",
+      "altText": "Slide titled Lists and Typography reviewing real bullet lists and 9.5pt body text."
+    },
+    {
+      "heading": "Text and Container Layout",
+      "body": "Checks verify selectable text and ensure no tables or floats appear in the layout.",
+      "altText": "Slide titled Text and Container Layout reviewing selectable text with no tables or floats."
+    }
+  ],
+  "altTexts": [
+    "Slide titled Six Layout Rules detailing layout checks on the rendered page.",
+    "Slide titled Structure and Headings reviewing single-column order and standard headings.",
+    "Slide titled Lists and Typography reviewing real bullet lists and 9.5pt body text.",
+    "Slide titled Text and Container Layout reviewing selectable text with no tables or floats."
+  ],
+  "writerNote": "Rework addressed: Removed ungrounded numbers (1, 2, 3, 4, 5, 6 numbering markers) from the caption and slide bodies so only sourced numbers (six layout rules and 9.5pt from jr-f07) remain. Kept 'not a certification against any ATS vendor' verbatim.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-23-layout-inspection-rules/slide-1-7549e4f6.jpg",
+      "bytes": 84590,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "7549e4f63788f014eb262ebb560bc5b6ac630f401690caf64637677bd1b52b2e",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-23-layout-inspection-rules/slide-1-7549e4f6.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-23-layout-inspection-rules/slide-1-7549e4f6.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-23-layout-inspection-rules/slide-2-9bd3394b.jpg",
+      "bytes": 80909,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "9bd3394bbdf18a11c8595e79deb85a7bda83e91252bba40523d2a2518761f232",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-23-layout-inspection-rules/slide-2-9bd3394b.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-23-layout-inspection-rules/slide-2-9bd3394b.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-23-layout-inspection-rules/slide-3-55e89f5b.jpg",
+      "bytes": 74793,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "55e89f5be827ddfb6d97b27b2d79185da91fb6faa7a3c284c570e344c150ad22",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-23-layout-inspection-rules/slide-3-55e89f5b.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-23-layout-inspection-rules/slide-3-55e89f5b.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-23-layout-inspection-rules/slide-4-6ffe6bd5.jpg",
+      "bytes": 81307,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "6ffe6bd5aa3d97ffa5775513a3d3748feac8214fcfa3c7ccd49653305ac520b2",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-23-layout-inspection-rules/slide-4-6ffe6bd5.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-23-layout-inspection-rules/slide-4-6ffe6bd5.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/jr-2026-12-23-layout-inspection-rules/qa.json",
+  "designNote": "4 slides · variant A · cream on ink"
+}

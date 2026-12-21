@@ -1,0 +1,68 @@
+{
+  "id": "kd-2026-12-22-server-side-broker-integration",
+  "page": "kaatdo",
+  "ideaId": "kd-i0039",
+  "slotId": "kaatdo-2026-12-22-0815",
+  "slotAt": "2026-12-22T08:15:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-21T11:21:11+05:30",
+  "updatedAt": "2026-12-21T11:21:11+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261221-1121-f8e7fd",
+  "caption": "Your broker API executes the kill switch server-side when limits breach.\n\nKaatDo connects directly to official trade APIs across six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan, and Groww.\n\nWhen a rule triggers, the server takes over: it cancels every pending order, squares off every position at market, and keeps the account locked until close. If trading activity reappears, the switch re-fires.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#TradingDiscipline",
+    "#RiskManagement",
+    "#FandO",
+    "#BrokerIntegration",
+    "#TradingAPI"
+  ],
+  "altText": "Branded text graphic reading Server-Side Broker Integration and listing official trade APIs.",
+  "factsUsed": [
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "artwork": {
+    "headline": "Server-side kill switch integration",
+    "subline": "Built directly on official trade APIs across six supported brokers.",
+    "facts": [
+      "Fyers, Upstox, Zerodha, Angel One, Dhan, Groww",
+      "Cancels pending orders and squares off at market",
+      "Account stays locked until market close"
+    ],
+    "footer": "kaatdo.com"
+  },
+  "writerNote": "Included all required disclaimers (not investment advice, not registered with SEBI, execution is never guaranteed). Sign-off 'काट दो.' is in Devanagari as authorized.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-22-server-side-broker-integration/image-1-2d20220d.jpg",
+      "bytes": 125140,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "2d20220d62ec09d0a0b6a95492943cf96efbf960c9a89c1716d05945cc20797d",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-22-server-side-broker-integration/image-1-2d20220d.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-22-server-side-broker-integration/image-1-2d20220d.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · dark console palette",
+  "qaRef": "drafts/kd-2026-12-22-server-side-broker-integration/qa.json"
+}
