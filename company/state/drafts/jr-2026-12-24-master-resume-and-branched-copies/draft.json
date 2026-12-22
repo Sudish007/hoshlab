@@ -1,0 +1,66 @@
+{
+  "id": "jr-2026-12-24-master-resume-and-branched-copies",
+  "page": "job_rez",
+  "ideaId": "jr-i0047",
+  "slotId": "job_rez-2026-12-24-1230",
+  "slotAt": "2026-12-24T12:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-22T12:20:15+05:30",
+  "updatedAt": "2026-12-22T12:20:15+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261222-1220-3b6eab",
+  "caption": "Keep one honest master resume and branch copies tailored for each specific posting. One honest master resume, branched for every role and matched to real postings, allows you to maintain separate files without version drift. Each branch is scored against the posting in Job DNA using a curated technology taxonomy with aliases and whole-word matching, where required terms are weighted double and preferred terms once, without external verification. Build your master resume at jobrez.com.",
+  "hashtags": [
+    "#jobrez",
+    "#masterresume",
+    "#jobdna",
+    "#career",
+    "#resume"
+  ],
+  "altText": "Master resume and branched copies graphic showing JobRez tagline and master resume branching details",
+  "factsUsed": [
+    {
+      "factId": "jr-f03",
+      "quote": "One honest master resume, branched for every role and matched to real postings. ATS-safe by structure, private by default, free to export."
+    },
+    {
+      "factId": "jr-f04",
+      "quote": "One master resume; branches are copies tailored per role; each branch is scored against the posting in Job DNA"
+    },
+    {
+      "factId": "jr-f05",
+      "quote": "Role match is deterministic: a curated technology taxonomy with aliases, whole-word matching, required terms weighted double and preferred terms once; no cloud AI, no external verification"
+    }
+  ],
+  "artwork": {
+    "headline": "Master Resume and Branched Copies",
+    "subline": "Maintain one master resume and branch copies tailored for each specific role",
+    "facts": [
+      "Branches are copies tailored per role",
+      "Each branch is scored against the posting in Job DNA",
+      "Deterministic role matching with no cloud AI"
+    ],
+    "footer": "jobrez.com"
+  },
+  "writerNote": "Adjusted caption opening structure to avoid high Jaccard similarity with recent captions while retaining all required facts.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-24-master-resume-and-branched-copies/image-1-d923a7f9.jpg",
+      "bytes": 128457,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "d923a7f91729627b848fc6d880185da2d61612c4d0b5464c1f9b9acd346e142e",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-24-master-resume-and-branched-copies/image-1-d923a7f9.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-24-master-resume-and-branched-copies/image-1-d923a7f9.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/jr-2026-12-24-master-resume-and-branched-copies/qa.json",
+  "designNote": "variant A · violet on cream"
+}

@@ -1,0 +1,99 @@
+{
+  "draftId": "jr-2026-12-24-master-resume-and-branched-copies",
+  "revision": 2,
+  "at": "2026-12-22T12:20:15+05:30",
+  "passed": true,
+  "deterministic": {
+    "passed": true,
+    "checks": [
+      {
+        "id": "caption_length",
+        "ok": true,
+        "detail": "536/2200"
+      },
+      {
+        "id": "hashtags",
+        "ok": true,
+        "detail": "5/8"
+      },
+      {
+        "id": "disclaimer",
+        "ok": true,
+        "detail": "none defined"
+      },
+      {
+        "id": "forbidden",
+        "ok": true,
+        "detail": "25 patterns, no match"
+      },
+      {
+        "id": "numbers_sourced",
+        "ok": true,
+        "detail": "no numbers"
+      },
+      {
+        "id": "alt_text",
+        "ok": true,
+        "detail": "100/100"
+      },
+      {
+        "id": "language",
+        "ok": true,
+        "detail": "ok (en; no Devanagari)"
+      },
+      {
+        "id": "media_spec",
+        "ok": true,
+        "detail": "1080x1350 jpeg 128 KB"
+      },
+      {
+        "id": "links",
+        "ok": true,
+        "detail": "2 link tokens, all on jobrez.com"
+      },
+      {
+        "id": "emoji",
+        "ok": true,
+        "detail": "0/0 (none)"
+      },
+      {
+        "id": "duplicate",
+        "ok": true,
+        "detail": "max jaccard 0.22 over 30 recent captions"
+      },
+      {
+        "id": "brand_lint",
+        "ok": true,
+        "detail": "no OF-2 tokens; no ₹ amounts"
+      }
+    ]
+  },
+  "model": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "verdict": "pass",
+    "toneScore": 5,
+    "claims": [
+      {
+        "claim": "Keep one honest master resume and branch copies tailored for each specific posting.",
+        "ok": true,
+        "factId": "jr-f04"
+      },
+      {
+        "claim": "One honest master resume, branched for every role and matched to real postings",
+        "ok": true,
+        "factId": "jr-f03"
+      },
+      {
+        "claim": "Each branch is scored against the posting in Job DNA using a curated technology taxonomy with aliases and whole-word matching, where required terms are weighted double and preferred terms once, without external verification.",
+        "ok": true,
+        "factId": "jr-f05"
+      }
+    ],
+    "reasons": [],
+    "notes": "Draft adheres strictly to voice guidelines, uses proper fact sources, contains no emojis, and complies with all style and formatting requirements."
+  },
+  "reasons": [],
+  "mock": false,
+  "runId": "engine-daily-20261222-1220-3b6eab"
+}

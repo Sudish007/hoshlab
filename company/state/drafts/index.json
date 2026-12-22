@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:29:57+05:30",
+  "updatedAt": "2026-12-22T12:20:15+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -497,6 +497,17 @@
       "qa": true
     },
     {
+      "id": "jr-2026-12-22-master-resume-branching",
+      "page": "job_rez",
+      "status": "queued",
+      "format": "image",
+      "slotId": "job_rez-2026-12-22-1230",
+      "slotAt": "2026-12-22T12:30:00+05:30",
+      "revision": 2,
+      "updatedAt": "2026-12-22T12:20:15+05:30",
+      "qa": true
+    },
+    {
       "id": "jr-2026-12-23-layout-inspection-rules",
       "page": "job_rez",
       "status": "queued",
@@ -505,6 +516,17 @@
       "slotAt": "2026-12-23T12:30:00+05:30",
       "revision": 2,
       "updatedAt": "2026-12-21T11:21:11+05:30",
+      "qa": true
+    },
+    {
+      "id": "jr-2026-12-24-master-resume-and-branched-copies",
+      "page": "job_rez",
+      "status": "queued",
+      "format": "image",
+      "slotId": "job_rez-2026-12-24-1230",
+      "slotAt": "2026-12-24T12:30:00+05:30",
+      "revision": 2,
+      "updatedAt": "2026-12-22T12:20:15+05:30",
       "qa": true
     },
     {
