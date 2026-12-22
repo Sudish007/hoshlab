@@ -1,12 +1,97 @@
 {
-  "updatedAt": "2026-12-22T00:32:45+05:30",
+  "updatedAt": "2026-12-22T06:59:13+05:30",
   "lastRun": {
-    "id": "publisher-hourly-20261222-0032-93b44a",
+    "id": "publisher-hourly-20261222-0659-a3786e",
     "workflow": "publisher-hourly",
     "ok": true,
-    "at": "2026-12-22T00:32:45+05:30"
+    "at": "2026-12-22T06:59:13+05:30"
   },
   "lastRuns": [
+    {
+      "id": "publisher-hourly-20261222-0659-a3786e",
+      "workflow": "publisher-hourly",
+      "trigger": "schedule",
+      "startedAt": "2026-12-22T06:59:12+05:30",
+      "endedAt": "2026-12-22T06:59:13+05:30",
+      "ok": true,
+      "agents": [
+        {
+          "name": "publisher",
+          "ok": true,
+          "ms": 36,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "0 published, 4 waiting, 0 failed, 0 expired"
+        }
+      ],
+      "changed": [
+        "company/state/status.json",
+        "company/state/runs/2026-12.jsonl"
+      ],
+      "errors": [],
+      "budgetUsedUsd": 0,
+      "publisher": {
+        "decisions": [
+          {
+            "draftId": "rp-2026-12-21-local-first-browser-privacy",
+            "page": "rishtapatra",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "rp-2026-12-23-client-side-kundali-privacy",
+            "page": "rishtapatra",
+            "publish": false,
+            "reason": "not_due"
+          },
+          {
+            "draftId": "kd-2026-12-20-server-kill-switch-flow",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "kd-2026-12-22-server-side-broker-integration",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "not_due"
+          },
+          {
+            "draftId": "kd-2026-12-24-breach-mechanics-unlocked",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "not_due"
+          },
+          {
+            "draftId": "jr-2026-12-21-exporting-clean-documents-without-fees",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "jr-2026-12-23-layout-inspection-rules",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "not_due"
+          }
+        ],
+        "staleEdits": [],
+        "expired": [],
+        "rejected": [],
+        "pages": {
+          "rishtapatra": {
+            "outcome": "page_not_configured"
+          },
+          "kaatdo": {
+            "outcome": "page_not_configured"
+          },
+          "job_rez": {
+            "outcome": "page_not_configured"
+          }
+        }
+      },
+      "budgetPaidEquivalentUsd": 0.632616
+    },
     {
       "id": "publisher-hourly-20261222-0032-93b44a",
       "workflow": "publisher-hourly",
@@ -1220,65 +1305,6 @@
         ],
         "staleEdits": [],
         "expired": [],
-        "rejected": [],
-        "pages": {
-          "rishtapatra": {
-            "outcome": "idle"
-          },
-          "kaatdo": {
-            "outcome": "page_not_configured"
-          },
-          "job_rez": {
-            "outcome": "idle"
-          }
-        }
-      },
-      "budgetPaidEquivalentUsd": 0.485586
-    },
-    {
-      "id": "publisher-hourly-20261218-1511-89825e",
-      "workflow": "publisher-hourly",
-      "trigger": "schedule",
-      "startedAt": "2026-12-18T15:11:34+05:30",
-      "endedAt": "2026-12-18T15:11:34+05:30",
-      "ok": true,
-      "agents": [
-        {
-          "name": "publisher",
-          "ok": true,
-          "ms": 41,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "0 published, 1 waiting, 0 failed, 1 expired"
-        }
-      ],
-      "changed": [
-        "company/state/drafts/jr-2026-12-16-deterministic-role-match/draft.json",
-        "company/state/drafts/index.json",
-        "company/state/status.json",
-        "company/state/runs/2026-12.jsonl"
-      ],
-      "errors": [],
-      "budgetUsedUsd": 0,
-      "publisher": {
-        "decisions": [
-          {
-            "draftId": "kd-2026-12-17-broker-api-risk-stack",
-            "page": "kaatdo",
-            "publish": false,
-            "reason": "page_not_configured"
-          },
-          {
-            "draftId": "kd-2026-12-19-broker-api-mechanics-breakdown",
-            "page": "kaatdo",
-            "publish": false,
-            "reason": "not_due"
-          }
-        ],
-        "staleEdits": [],
-        "expired": [
-          "jr-2026-12-16-deterministic-role-match"
-        ],
         "rejected": [],
         "pages": {
           "rishtapatra": {
