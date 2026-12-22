@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:20:15+05:30",
+  "updatedAt": "2026-12-22T14:28:59+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -939,12 +939,12 @@
     {
       "id": "kd-2026-12-20-server-kill-switch-flow",
       "page": "kaatdo",
-      "status": "queued",
+      "status": "expired",
       "format": "reel",
       "slotId": "kaatdo-2026-12-20-1100",
       "slotAt": "2026-12-20T11:00:00+05:30",
       "revision": 1,
-      "updatedAt": "2026-12-20T10:44:52+05:30",
+      "updatedAt": "2026-12-22T14:28:59+05:30",
       "qa": true
     },
     {
