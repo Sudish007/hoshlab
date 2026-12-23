@@ -1,0 +1,96 @@
+{
+  "id": "jr-2026-12-25-job-dna-score-breakdown",
+  "page": "job_rez",
+  "ideaId": "jr-i0008",
+  "slotId": "job_rez-2026-12-25-1230",
+  "slotAt": "2026-12-25T12:30:00+05:30",
+  "format": "reel",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-23T12:02:29+05:30",
+  "updatedAt": "2026-12-23T12:02:29+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261223-1202-96a3c4",
+  "caption": "Job DNA scores each resume branch against target postings using deterministic role matching. A curated technology taxonomy handles aliases and whole-word matching, weighting required terms double and preferred terms once. No cloud AI and no external verification are used. Build your master resume at jobrez.com.",
+  "hashtags": [
+    "#JobRez",
+    "#JobDNA",
+    "#Resume",
+    "#TechCareers",
+    "#Engineering"
+  ],
+  "altText": "Reel titled Job DNA score breakdown showing deterministic whole word taxonomy matching text slides",
+  "factsUsed": [
+    {
+      "factId": "jr-f04",
+      "quote": "One master resume; branches are copies tailored per role; each branch is scored against the posting in Job DNA"
+    },
+    {
+      "factId": "jr-f05",
+      "quote": "Role match is deterministic: a curated technology taxonomy with aliases, whole-word matching, required terms weighted double and preferred terms once; no cloud AI, no external verification"
+    }
+  ],
+  "reel": {
+    "style": "kinetic",
+    "durationSec": 18,
+    "scenes": [
+      {
+        "text": "Job DNA scores each branch.",
+        "seconds": 4
+      },
+      {
+        "text": "Deterministic role matching.",
+        "seconds": 4
+      },
+      {
+        "text": "Curated technology taxonomy.",
+        "seconds": 5
+      },
+      {
+        "text": "Required terms weighted double.",
+        "seconds": 5
+      }
+    ]
+  },
+  "writerNote": "Rewrote the caption structure entirely to avoid the high Jaccard similarity score noted in the recent captions review while retaining exact facts.",
+  "media": [
+    {
+      "kind": "video",
+      "path": "media/jr-2026-12-25-job-dna-score-breakdown/reel-e38e5864.mp4",
+      "bytes": 176938,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "e38e5864848d18e4db1ab70a2b1935d3cc545cebb8c4a58a8aba61c3666c45d8",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-25-job-dna-score-breakdown/reel-e38e5864.mp4",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-25-job-dna-score-breakdown/reel-e38e5864.mp4",
+      "durationSec": 18,
+      "probe": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixFmt": "yuv420p",
+        "frameRate": "30/1",
+        "durationSec": 18,
+        "bytes": 176938,
+        "faststart": true
+      }
+    },
+    {
+      "kind": "poster",
+      "path": "media/jr-2026-12-25-job-dna-score-breakdown/poster-72255b27.jpg",
+      "bytes": 63455,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "72255b27da559764b3f99132ba6afd3ec06445cae49d864a423a63cec787ce54",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-25-job-dna-score-breakdown/poster-72255b27.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-25-job-dna-score-breakdown/poster-72255b27.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/jr-2026-12-25-job-dna-score-breakdown/qa.json",
+  "designNote": "reel kinetic · 4 scenes · 18 s · 540 frames · violet on cream"
+}
