@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:48:58+05:30",
+  "updatedAt": "2026-12-24T17:03:27+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -499,12 +499,12 @@
     {
       "id": "jr-2026-12-22-master-resume-branching",
       "page": "job_rez",
-      "status": "queued",
+      "status": "expired",
       "format": "image",
       "slotId": "job_rez-2026-12-22-1230",
       "slotAt": "2026-12-22T12:30:00+05:30",
       "revision": 2,
-      "updatedAt": "2026-12-22T12:20:15+05:30",
+      "updatedAt": "2026-12-24T17:03:27+05:30",
       "qa": true
     },
     {
