@@ -1,0 +1,69 @@
+{
+  "id": "rp-2026-12-25-browser-side-kundali-privacy-new",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0031",
+  "slotId": "rishtapatra-2026-12-25-1930",
+  "slotAt": "2026-12-25T19:30:00+05:30",
+  "format": "image",
+  "language": "hi",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-24T11:48:58+05:30",
+  "updatedAt": "2026-12-24T11:48:58+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261224-1148-c0ec0f",
+  "caption": "जन्म कुंडली बनाते समय आपकी जानकारी आपके फोन से बाहर नहीं जाती।\n\nजब आप अपनी जन्म कुंडली तैयार करते हैं, तो सुरक्षा सबसे पहले आती है। RishtaPatra के पास तीन उत्पाद हैं: biodata maker, Rishta Connect, और Janam Kundali (free)।\n\nहमारी सेवा के साथ, Janam Kundali is computed client-side: the astrology engine runs in the browser, so no request carries birth data.\n\nNote: Kundali details are indicative; consult your pandit.\n\nrishtapatra.com पर अपनी कुंडली बनाएं।\n\n#RishtaPatra #Kundali #Biodata #Rishta #JanamKundali #Astrology #Privacy #Family",
+  "hashtags": [
+    "#RishtaPatra",
+    "#Kundali",
+    "#Biodata",
+    "#Rishta",
+    "#JanamKundali",
+    "#Astrology",
+    "#Privacy",
+    "#Family"
+  ],
+  "altText": "Text artwork graphic with Janam Kundali in browser and birth data stays private",
+  "factsUsed": [
+    {
+      "factId": "rp-f04",
+      "quote": "Three products: biodata maker · Rishta Connect (matchmaking) · Janam Kundali (free)"
+    },
+    {
+      "factId": "rp-f07",
+      "quote": "Janam Kundali is computed client-side (the astrology engine runs in the browser); no request carries birth data"
+    },
+    {
+      "factId": "rp-f09",
+      "quote": "Kundali disclaimer: \"indicative, North Indian method; consult your pandit/astrologer\""
+    }
+  ],
+  "artwork": {
+    "headline": "जन्म कुंडली आपके ब्राउज़र में",
+    "subline": "जन्म विवरण आपके फोन से बाहर नहीं जाता",
+    "facts": [
+      "Janam Kundali is free and computed client-side",
+      "No request carries your birth details",
+      "Indicative calculations; consult your pandit"
+    ],
+    "footer": "rishtapatra.com"
+  },
+  "writerNote": "Corrected alt text length to be under 100 characters while keeping all required disclaimer fragments and facts.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-25-browser-side-kundali-privacy-new/image-1-31ac21e5.jpg",
+      "bytes": 105844,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "31ac21e5e3cdc937ab823fa3231232b5ec33f942009546452bb3d49e73f633d0",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-25-browser-side-kundali-privacy-new/image-1-31ac21e5.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-25-browser-side-kundali-privacy-new/image-1-31ac21e5.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · cream and maroon",
+  "qaRef": "drafts/rp-2026-12-25-browser-side-kundali-privacy-new/qa.json"
+}

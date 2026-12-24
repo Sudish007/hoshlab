@@ -1,44 +1,30 @@
 {
-  "generatedAt": "2026-12-23T12:02:29+05:30",
+  "generatedAt": "2026-12-24T11:48:58+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "kaatdo-2026-12-20-1100",
-      "page": "kaatdo",
-      "at": "2026-12-20T11:00:00+05:30",
-      "format": "reel",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-20-server-kill-switch-flow expired -3 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-21-1230",
       "page": "job_rez",
       "at": "2026-12-21T12:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "jr-i0029",
-      "reason": "Uses open idea jr-i0029 focusing on unlimited watermark-free PDF exports, directly addressing priority two.",
-      "draftId": "jr-2026-12-21-exporting-clean-documents-without-fees"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-21-exporting-clean-documents-without-fees expired -3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "rishtapatra-2026-12-21-1930",
       "page": "rishtapatra",
       "at": "2026-12-21T19:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "rp-i0039",
-      "reason": "This idea directly addresses the top priority of local-first privacy and client-side processing, fitting the required image format.",
-      "draftId": "rp-2026-12-21-local-first-browser-privacy"
+      "status": "dropped",
+      "reason": "dropped: draft rp-2026-12-21-local-first-browser-privacy expired -2.7 days before the slot (lead 3 days)"
     },
     {
       "slotId": "kaatdo-2026-12-22-0815",
       "page": "kaatdo",
       "at": "2026-12-22T08:15:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "kd-i0039",
-      "reason": "Assigning existing open idea focusing on the core server-side kill switch and supported brokers per CEO priority 1.",
-      "draftId": "kd-2026-12-22-server-side-broker-integration"
+      "status": "dropped",
+      "reason": "dropped: draft kd-2026-12-22-server-side-broker-integration expired -2.1 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-22-1230",
@@ -105,18 +91,20 @@
       "page": "rishtapatra",
       "at": "2026-12-25T19:30:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "rp-i0031",
-      "reason": "Directly reinforces Priority 2 by highlighting client-side Kundali calculation and browser privacy for the single open image slot."
+      "reason": "Directly reinforces Priority 2 by highlighting client-side Kundali calculation and browser privacy for the single open image slot.",
+      "draftId": "rp-2026-12-25-browser-side-kundali-privacy-new"
     },
     {
       "slotId": "kaatdo-2026-12-26-1100",
       "page": "kaatdo",
       "at": "2026-12-26T11:00:00+05:30",
       "format": "carousel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0047",
-      "reason": "Directly addresses CEO priority two with a carousel breakdown of the six rules and breach actions."
+      "reason": "Directly addresses CEO priority two with a carousel breakdown of the six rules and breach actions.",
+      "draftId": "kd-2026-12-26-six-automated-control-rules"
     },
     {
       "slotId": "rishtapatra-2026-12-26-1930",
@@ -288,6 +276,33 @@
       "status": "planned",
       "ideaId": "jr-i0058",
       "reason": "Assigning priority one Master resume branching theme to fill the open image slot."
+    },
+    {
+      "slotId": "job_rez-2027-01-06-1230",
+      "page": "job_rez",
+      "at": "2027-01-06T12:30:00+05:30",
+      "format": "carousel",
+      "status": "planned",
+      "ideaId": "jr-i0051",
+      "reason": "Assigning carousel to the open slot to cover structural layout rules."
+    },
+    {
+      "slotId": "rishtapatra-2027-01-06-1930",
+      "page": "rishtapatra",
+      "at": "2027-01-06T19:30:00+05:30",
+      "format": "carousel",
+      "status": "planned",
+      "ideaId": "rp-i0037",
+      "reason": "Assigning an existing open carousel idea addressing the core products and Janam Kundali to align with priority themes."
+    },
+    {
+      "slotId": "kaatdo-2027-01-07-0815",
+      "page": "kaatdo",
+      "at": "2027-01-07T08:15:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "kd-i0039",
+      "reason": "Assigning an open idea covering server-side broker integration to fulfill the Thursday morning image slot."
     }
   ]
 }

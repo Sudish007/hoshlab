@@ -1,0 +1,104 @@
+{
+  "draftId": "kd-2026-12-26-six-automated-control-rules",
+  "revision": 2,
+  "at": "2026-12-24T11:48:58+05:30",
+  "passed": true,
+  "deterministic": {
+    "passed": true,
+    "checks": [
+      {
+        "id": "caption_length",
+        "ok": true,
+        "detail": "667/2200"
+      },
+      {
+        "id": "hashtags",
+        "ok": true,
+        "detail": "8/8"
+      },
+      {
+        "id": "disclaimer",
+        "ok": true,
+        "detail": "always → 3/3 groups"
+      },
+      {
+        "id": "forbidden",
+        "ok": true,
+        "detail": "10 patterns, no match"
+      },
+      {
+        "id": "numbers_sourced",
+        "ok": true,
+        "detail": "no numbers"
+      },
+      {
+        "id": "alt_text",
+        "ok": true,
+        "detail": "4 alt texts, longest 67/100"
+      },
+      {
+        "id": "language",
+        "ok": true,
+        "detail": "ok (en; Devanagari only \"काट दो\")"
+      },
+      {
+        "id": "media_spec",
+        "ok": true,
+        "detail": "4 × 1080x1350 jpeg max 80 KB"
+      },
+      {
+        "id": "links",
+        "ok": true,
+        "detail": "1 link token, all on kaatdo.com"
+      },
+      {
+        "id": "emoji",
+        "ok": true,
+        "detail": "0/0 (none)"
+      },
+      {
+        "id": "duplicate",
+        "ok": true,
+        "detail": "max jaccard 0.34 over 30 recent captions"
+      },
+      {
+        "id": "brand_lint",
+        "ok": true,
+        "detail": "OF-2 applies to @job_rez only; no ₹ amounts"
+      }
+    ]
+  },
+  "model": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "verdict": "pass",
+    "toneScore": 4,
+    "claims": [
+      {
+        "claim": "KaatDo runs a server-side kill switch across six brokers via official trade APIs: Fyers, Upstox, Zerodha, Angel One, Dhan, and Groww",
+        "ok": true,
+        "factId": "kd-f03"
+      },
+      {
+        "claim": "Set max_daily_loss, profit_target, max_trades, kill_time, kill_days, and kill_dates",
+        "ok": true,
+        "factId": "kd-f04"
+      },
+      {
+        "claim": "When a limit breaches, KaatDo cancels pending orders, squares off positions at market, locks the account until close, and re-fires if activity returns",
+        "ok": true,
+        "factId": "kd-f05"
+      },
+      {
+        "claim": "KaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.",
+        "ok": true,
+        "factId": "kd-f10"
+      }
+    ],
+    "reasons": [],
+    "notes": "Tone is appropriately terse, technical, and risk-focused. Disclaimers are intact and verbatim."
+  },
+  "reasons": [],
+  "mock": false,
+  "runId": "engine-daily-20261224-1148-c0ec0f"
+}

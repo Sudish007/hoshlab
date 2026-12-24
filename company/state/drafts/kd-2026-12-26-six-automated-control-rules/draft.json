@@ -1,0 +1,117 @@
+{
+  "id": "kd-2026-12-26-six-automated-control-rules",
+  "page": "kaatdo",
+  "ideaId": "kd-i0047",
+  "slotId": "kaatdo-2026-12-26-1100",
+  "slotAt": "2026-12-26T11:00:00+05:30",
+  "format": "carousel",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-24T11:48:58+05:30",
+  "updatedAt": "2026-12-24T11:48:58+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261224-1148-c0ec0f",
+  "caption": "Configure six automated boundaries before your trading session opens. KaatDo runs a server-side kill switch across six brokers via official trade APIs: Fyers, Upstox, Zerodha, Angel One, Dhan, and Groww. Set max_daily_loss, profit_target, max_trades, kill_time, kill_days, and kill_dates. When a limit breaches, KaatDo cancels pending orders, squares off positions at market, locks the account until close, and re-fires if activity returns. kaatdo.com काट दो. KaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#TradingDiscipline",
+    "#RiskManagement",
+    "#FandO",
+    "#TradingTools",
+    "#ServerSide",
+    "#BrokerAPIs"
+  ],
+  "altText": "Carousel slide showing six automated control rules for risk parameters.",
+  "factsUsed": [
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f04",
+      "quote": "Six rules: max_daily_loss, profit_target, max_trades, kill_time, kill_days, kill_dates"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    }
+  ],
+  "slides": [
+    {
+      "heading": "Six Automated Rules",
+      "body": "Configure six server-side rules to enforce risk parameters and systematically cut exposure across supported brokers.",
+      "altText": "Slide 1: Six Automated Rules. Configure six server-side rules."
+    },
+    {
+      "heading": "Supported Brokers",
+      "body": "Built on official trade APIs across Fyers, Upstox, Zerodha, Angel One, Dhan, and Groww.",
+      "altText": "Slide 2: Supported Brokers. Built on official trade APIs."
+    },
+    {
+      "heading": "Defined Parameters",
+      "body": "Set limits for max_daily_loss, profit_target, max_trades, kill_time, kill_days, and kill_dates.",
+      "altText": "Slide 3: Defined Parameters. Set limits for daily loss and targets."
+    },
+    {
+      "heading": "Breach Action",
+      "body": "Cancels every pending order, squares off every position at market, locks account until close, and re-fires if needed.",
+      "altText": "Slide 4: Breach Action. Cancels orders and locks account."
+    }
+  ],
+  "altTexts": [
+    "Slide 1: Six Automated Rules. Configure six server-side rules.",
+    "Slide 2: Supported Brokers. Built on official trade APIs.",
+    "Slide 3: Defined Parameters. Set limits for daily loss and targets.",
+    "Slide 4: Breach Action. Cancels orders and locks account."
+  ],
+  "writerNote": "Adjusted caption phrasing and opening structure to reduce Jaccard similarity against recent captions while retaining all required mandatory disclaimers and fact ids.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-26-six-automated-control-rules/slide-1-28c6e79f.jpg",
+      "bytes": 79707,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "28c6e79f957f2b354b406bd8b9ea4d351429719f3a96b716dcadf7fdd303317d",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-26-six-automated-control-rules/slide-1-28c6e79f.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-26-six-automated-control-rules/slide-1-28c6e79f.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-26-six-automated-control-rules/slide-2-c2b20bee.jpg",
+      "bytes": 69932,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "c2b20beeee1e8ebde63b60aaf57c9200b11749f74dfca2dd463faa07b17f511b",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-26-six-automated-control-rules/slide-2-c2b20bee.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-26-six-automated-control-rules/slide-2-c2b20bee.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-26-six-automated-control-rules/slide-3-e352c7e1.jpg",
+      "bytes": 71090,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "e352c7e11af2c7fd0abd7f94e9434218234a3015693c6647d290849be537d5d9",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-26-six-automated-control-rules/slide-3-e352c7e1.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-26-six-automated-control-rules/slide-3-e352c7e1.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-26-six-automated-control-rules/slide-4-524ea46b.jpg",
+      "bytes": 77443,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "524ea46b55c1af8a809a3636753e3df2d0a9e15fd83da7f782908a2d30327b2e",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-26-six-automated-control-rules/slide-4-524ea46b.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-26-six-automated-control-rules/slide-4-524ea46b.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/kd-2026-12-26-six-automated-control-rules/qa.json",
+  "designNote": "4 slides · variant A · dark console palette"
+}
