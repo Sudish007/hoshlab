@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:03:27+05:30",
+  "updatedAt": "2026-12-25T11:51:33+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -992,6 +992,17 @@
       "qa": true
     },
     {
+      "id": "kd-2026-12-27-server-side-execution-chain",
+      "page": "kaatdo",
+      "status": "queued",
+      "format": "reel",
+      "slotId": "kaatdo-2026-12-27-1100",
+      "slotAt": "2026-12-27T11:00:00+05:30",
+      "revision": 2,
+      "updatedAt": "2026-12-25T11:51:33+05:30",
+      "qa": true
+    },
+    {
       "id": "rp-2026-10-14-guided-7-step-biodata-flow",
       "page": "rishtapatra",
       "status": "expired",
@@ -1385,6 +1396,17 @@
       "slotAt": "2026-12-25T19:30:00+05:30",
       "revision": 1,
       "updatedAt": "2026-12-24T11:48:58+05:30",
+      "qa": true
+    },
+    {
+      "id": "rp-2026-12-26-client-side-kundali-engine-reel",
+      "page": "rishtapatra",
+      "status": "queued",
+      "format": "reel",
+      "slotId": "rishtapatra-2026-12-26-1930",
+      "slotAt": "2026-12-26T19:30:00+05:30",
+      "revision": 1,
+      "updatedAt": "2026-12-25T11:51:33+05:30",
       "qa": true
     }
   ]

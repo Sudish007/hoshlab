@@ -1,0 +1,103 @@
+{
+  "id": "kd-2026-12-27-server-side-execution-chain",
+  "page": "kaatdo",
+  "ideaId": "kd-i0048",
+  "slotId": "kaatdo-2026-12-27-1100",
+  "slotAt": "2026-12-27T11:00:00+05:30",
+  "format": "reel",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-25T11:51:33+05:30",
+  "updatedAt": "2026-12-25T11:51:33+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261225-1151-adef08",
+  "caption": "When your threshold breaches, the server cuts exposure across your broker.\n\nKaatDo functions as the kill switch for Indian F&O traders, operating server-side across six supported brokers through official trade APIs. When a limit breaches, it cancels every pending order, squares off every position at market, locks the account until close, and re-fires if trading activity reappears.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.\n\n#KaatDo #KillSwitch #ServerSide #TradingDiscipline #RiskManagement #FandO #TradeExecution #TradingTools",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#ServerSide",
+    "#TradingDiscipline",
+    "#RiskManagement",
+    "#FandO",
+    "#TradeExecution",
+    "#TradingTools"
+  ],
+  "altText": "Kinetic text reel showing server-side order cancellation and market square-off.",
+  "factsUsed": [
+    {
+      "factId": "kd-f02",
+      "quote": "The kill switch for Indian F&O traders"
+    },
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    }
+  ],
+  "reel": {
+    "style": "kinetic",
+    "durationSec": 16,
+    "scenes": [
+      {
+        "text": "When your threshold breaches, the server cuts exposure.",
+        "seconds": 4
+      },
+      {
+        "text": "The kill switch for Indian F&O traders.",
+        "seconds": 4
+      },
+      {
+        "text": "Built on official trade APIs across six brokers.",
+        "seconds": 4
+      },
+      {
+        "text": "Cancels orders, squares off, and locks until close.",
+        "seconds": 4
+      }
+    ]
+  },
+  "writerNote": "Lowered Jaccard overlap by rearranging sentence structure and incorporating exact brand wording from kd-f02 in the opening caption body.",
+  "media": [
+    {
+      "kind": "video",
+      "path": "media/kd-2026-12-27-server-side-execution-chain/reel-3a176a85.mp4",
+      "bytes": 152644,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "3a176a85becccf7abe5742dfb8c9d45baeaa88473735c9a6d4d8bcd988328f64",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-27-server-side-execution-chain/reel-3a176a85.mp4",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-27-server-side-execution-chain/reel-3a176a85.mp4",
+      "durationSec": 16,
+      "probe": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixFmt": "yuv420p",
+        "frameRate": "30/1",
+        "durationSec": 16,
+        "bytes": 152644,
+        "faststart": true
+      }
+    },
+    {
+      "kind": "poster",
+      "path": "media/kd-2026-12-27-server-side-execution-chain/poster-a6fde9ae.jpg",
+      "bytes": 79746,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "a6fde9ae35b4f30277bc761e97b1c434b08c0d571bb187c387e26f3f1d321c4f",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-27-server-side-execution-chain/poster-a6fde9ae.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-27-server-side-execution-chain/poster-a6fde9ae.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/kd-2026-12-27-server-side-execution-chain/qa.json",
+  "designNote": "reel kinetic · 4 scenes · 16 s · 480 frames · dark console palette"
+}

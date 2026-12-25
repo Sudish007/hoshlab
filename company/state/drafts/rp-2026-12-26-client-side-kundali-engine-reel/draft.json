@@ -1,0 +1,99 @@
+{
+  "id": "rp-2026-12-26-client-side-kundali-engine-reel",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0043",
+  "slotId": "rishtapatra-2026-12-26-1930",
+  "slotAt": "2026-12-26T19:30:00+05:30",
+  "format": "reel",
+  "language": "hi",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-25T11:51:33+05:30",
+  "updatedAt": "2026-12-25T11:51:33+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261225-1151-adef08",
+  "caption": "अपनी जन्म कुंडली सीधे अपने डिवाइस पर सुरक्षित रूप से बनाएं।\n\nRishtaPatra के तीन उत्पादों में से एक है Janam Kundali (free)। जब आप अपनी जन्म कुंडली तैयार करते हैं, तो यह पूरी तरह client-side computed होती है यानी astrology engine सीधे आपके browser में चलता है, और कोई भी request आपका जन्म विवरण बाहर नहीं भेजती।\n\nNote: Kundali calculations are indicative; consult your pandit.\n\nVisit rishtapatra.com to explore Janam Kundali on your device.",
+  "hashtags": [
+    "#RishtaPatra",
+    "#Kundali",
+    "#JanamKundali",
+    "#Biodata"
+  ],
+  "altText": "A kinetic text card reading अपनी जन्म कुंडली सीधे अपने डिवाइस पर सुरक्षित रूप से बनाएं",
+  "factsUsed": [
+    {
+      "factId": "rp-f04",
+      "quote": "Three products: biodata maker · Rishta Connect (matchmaking) · Janam Kundali (free)"
+    },
+    {
+      "factId": "rp-f07",
+      "quote": "Janam Kundali is computed client-side (the astrology engine runs in the browser); no request carries birth data"
+    },
+    {
+      "factId": "rp-f09",
+      "quote": "Kundali disclaimer: \"indicative, North Indian method; consult your pandit/astrologer\""
+    }
+  ],
+  "reel": {
+    "style": "kinetic",
+    "durationSec": 16,
+    "scenes": [
+      {
+        "text": "अपनी जन्म कुंडली सीधे अपने डिवाइस पर सुरक्षित रूप से बनाएं।",
+        "seconds": 4
+      },
+      {
+        "text": "Janam Kundali is free and available on RishtaPatra.",
+        "seconds": 4
+      },
+      {
+        "text": "The astrology engine runs entirely in your browser.",
+        "seconds": 4
+      },
+      {
+        "text": "No request ever carries your birth data outside.",
+        "seconds": 4
+      }
+    ]
+  },
+  "writerNote": "Produced a kinetic reel highlighting the client-side Janam Kundali engine with mandatory disclaimer fragments included.",
+  "media": [
+    {
+      "kind": "video",
+      "path": "media/rp-2026-12-26-client-side-kundali-engine-reel/reel-077720c4.mp4",
+      "bytes": 168361,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "077720c487b83b0394d5c17ff3467431f82e7e9a049a99a88fcb3a0f44d00d2b",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-26-client-side-kundali-engine-reel/reel-077720c4.mp4",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-26-client-side-kundali-engine-reel/reel-077720c4.mp4",
+      "durationSec": 16,
+      "probe": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixFmt": "yuv420p",
+        "frameRate": "30/1",
+        "durationSec": 16,
+        "bytes": 168361,
+        "faststart": true
+      }
+    },
+    {
+      "kind": "poster",
+      "path": "media/rp-2026-12-26-client-side-kundali-engine-reel/poster-9a283fd6.jpg",
+      "bytes": 87492,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "9a283fd69b6cae620adc9e814aae0d2ea1692498630c269c43a58d4fc979f921",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-26-client-side-kundali-engine-reel/poster-9a283fd6.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-26-client-side-kundali-engine-reel/poster-9a283fd6.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "reel kinetic · 4 scenes · 16 s · 480 frames · cream and maroon",
+  "qaRef": "drafts/rp-2026-12-26-client-side-kundali-engine-reel/qa.json"
+}
