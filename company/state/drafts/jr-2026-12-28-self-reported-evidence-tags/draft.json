@@ -1,0 +1,56 @@
+{
+  "id": "jr-2026-12-28-self-reported-evidence-tags",
+  "page": "job_rez",
+  "ideaId": "jr-i0043",
+  "slotId": "job_rez-2026-12-28-1230",
+  "slotAt": "2026-12-28T12:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-26T11:38:12+05:30",
+  "updatedAt": "2026-12-26T11:38:12+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261226-1138-b8b1c0",
+  "caption": "Evidence notes track linked sources, self-attested claims, and open items.\n\nIn JobRez, evidence notes are self-reported. You can attach a linked source where a URL is attached, record a self-attested claim where a source was named, or leave an item open when nothing supports the claim yet. Nothing on the platform is externally verified.\n\nLearn more at https://jobrez.com.",
+  "hashtags": [
+    "#jobrez",
+    "#masterresume",
+    "#engineering"
+  ],
+  "altText": "Text graphic titled Evidence Notes with sections for linked source, self-attested, and open items.",
+  "factsUsed": [
+    {
+      "factId": "jr-f06",
+      "quote": "Evidence notes are self-reported: \"linked source\" (a URL is attached), \"self-attested\" (a source was named), \"open\" (nothing supports the claim yet); nothing is externally verified"
+    }
+  ],
+  "artwork": {
+    "headline": "Evidence Notes",
+    "subline": "Track linked sources, self-attested claims, and open items.",
+    "facts": [
+      "Linked source with URL attached",
+      "Self-attested source naming",
+      "Open items awaiting support"
+    ],
+    "footer": "jobrez.com"
+  },
+  "writerNote": "Used fact jr-f06 regarding self-reported evidence states (linked source, self-attested, open) with no external verification.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-28-self-reported-evidence-tags/image-1-2fdccfed.jpg",
+      "bytes": 87342,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "2fdccfeda8f2ab9acb1b9515d3e1f4e30eb9fd5ce831b8fce0c24c0a2da2fb5b",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-28-self-reported-evidence-tags/image-1-2fdccfed.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-28-self-reported-evidence-tags/image-1-2fdccfed.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · violet on cream",
+  "qaRef": "drafts/jr-2026-12-28-self-reported-evidence-tags/qa.json"
+}

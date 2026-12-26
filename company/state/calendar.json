@@ -1,44 +1,30 @@
 {
-  "generatedAt": "2026-12-25T11:51:33+05:30",
+  "generatedAt": "2026-12-26T11:38:12+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "job_rez-2026-12-22-1230",
-      "page": "job_rez",
-      "at": "2026-12-22T12:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-22-master-resume-branching expired -3 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-23-1230",
       "page": "job_rez",
       "at": "2026-12-23T12:30:00+05:30",
       "format": "carousel",
-      "status": "queued",
-      "ideaId": "jr-i0042",
-      "reason": "Directly supports Priority 2 on layout rules with an existing open carousel idea.",
-      "draftId": "jr-2026-12-23-layout-inspection-rules"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-23-layout-inspection-rules expired -3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "rishtapatra-2026-12-23-1930",
       "page": "rishtapatra",
       "at": "2026-12-23T19:30:00+05:30",
       "format": "carousel",
-      "status": "queued",
-      "ideaId": "rp-i0040",
-      "reason": "Filling the carousel slot focusing on priority 2 regarding free client-side Janam Kundali computation.",
-      "draftId": "rp-2026-12-23-client-side-kundali-privacy"
+      "status": "dropped",
+      "reason": "dropped: draft rp-2026-12-23-client-side-kundali-privacy expired -2.7 days before the slot (lead 3 days)"
     },
     {
       "slotId": "kaatdo-2026-12-24-0815",
       "page": "kaatdo",
       "at": "2026-12-24T08:15:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "kd-i0032",
-      "reason": "Assigned existing open idea covering rule breach response and automated order cancellation under priority two.",
-      "draftId": "kd-2026-12-24-breach-mechanics-unlocked"
+      "status": "dropped",
+      "reason": "dropped: draft kd-2026-12-24-breach-mechanics-unlocked expired -2.1 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-24-1230",
@@ -105,27 +91,30 @@
       "page": "job_rez",
       "at": "2026-12-28T12:30:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "jr-i0043",
-      "reason": "Assigning an open idea about self-reported evidence tags to fulfill the CEO priority on honest evidence for the Monday image slot."
+      "reason": "Assigning an open idea about self-reported evidence tags to fulfill the CEO priority on honest evidence for the Monday image slot.",
+      "draftId": "jr-2026-12-28-self-reported-evidence-tags"
     },
     {
       "slotId": "rishtapatra-2026-12-28-1930",
       "page": "rishtapatra",
       "at": "2026-12-28T19:30:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "rp-i0041",
-      "reason": "Assigned open idea emphasizing local-first device privacy matching the CEO priority for user trust."
+      "reason": "Assigned open idea emphasizing local-first device privacy matching the CEO priority for user trust.",
+      "draftId": "rp-2026-12-28-device-only-privacy-assurance"
     },
     {
       "slotId": "kaatdo-2026-12-29-0815",
       "page": "kaatdo",
       "at": "2026-12-29T08:15:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0034",
-      "reason": "Assigning an open idea on risk management rules matching priority 1."
+      "reason": "Assigning an open idea on risk management rules matching priority 1.",
+      "draftId": "kd-2026-12-29-six-core-risk-rules"
     },
     {
       "slotId": "job_rez-2026-12-29-1230",
@@ -288,6 +277,33 @@
       "status": "planned",
       "ideaId": "jr-i0044",
       "reason": "Assigning an open idea focusing on master resume branching and deterministic scoring to fulfill the priority theme."
+    },
+    {
+      "slotId": "job_rez-2027-01-08-1230",
+      "page": "job_rez",
+      "at": "2027-01-08T12:30:00+05:30",
+      "format": "reel",
+      "status": "planned",
+      "ideaId": "jr-i0017",
+      "reason": "Assigning open reel idea to fill the Thursday reel slot, addressing live job postings without country tokens."
+    },
+    {
+      "slotId": "rishtapatra-2027-01-08-1930",
+      "page": "rishtapatra",
+      "at": "2027-01-08T19:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "rp-i0032",
+      "reason": "Assigning an existing open idea focusing on browser local privacy matching the top CEO priority on local-first data processing."
+    },
+    {
+      "slotId": "kaatdo-2027-01-09-1100",
+      "page": "kaatdo",
+      "at": "2027-01-09T11:00:00+05:30",
+      "format": "carousel",
+      "status": "planned",
+      "ideaId": "kd-i0053",
+      "reason": "Filling the Saturday carousel slot with core execution mechanics matching priority 1."
     }
   ]
 }

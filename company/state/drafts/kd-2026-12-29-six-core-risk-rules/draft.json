@@ -1,0 +1,63 @@
+{
+  "id": "kd-2026-12-29-six-core-risk-rules",
+  "page": "kaatdo",
+  "ideaId": "kd-i0034",
+  "slotId": "kaatdo-2026-12-29-0815",
+  "slotAt": "2026-12-29T08:15:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-26T11:38:12+05:30",
+  "updatedAt": "2026-12-26T11:38:12+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261226-1138-b8b1c0",
+  "caption": "Six parameters control your session. You configure max_daily_loss, profit_target, max_trades, kill_time, kill_days, and kill_dates before the market opens. Once trading starts, rules are locked for the session.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.",
+  "hashtags": [
+    "#KaatDo",
+    "#RiskManagement",
+    "#TradingDiscipline",
+    "#KillSwitch",
+    "#FandO",
+    "#TradingTools"
+  ],
+  "altText": "Artwork for KaatDo: Six core risk rules, configure your session limits, kaatdo.com",
+  "factsUsed": [
+    {
+      "factId": "kd-f04",
+      "quote": "Six rules: max_daily_loss, profit_target, max_trades, kill_time, kill_days, kill_dates"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "artwork": {
+    "headline": "Six core risk rules",
+    "subline": "Configure your session limits before the market opens",
+    "facts": [
+      "Set max_daily_loss, profit_target, max_trades, and kill_time",
+      "Add kill_days and kill_dates to control active trading schedules",
+      "Rules stay locked during market hours to prevent edits"
+    ],
+    "footer": "kaatdo.com"
+  },
+  "writerNote": "Corrected alt text length to under 100 characters while retaining visible copy and strict compliance.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-29-six-core-risk-rules/image-1-a60adc4e.jpg",
+      "bytes": 117732,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "a60adc4e1ac3744d1fd2e38ff5089c596816640773215aa9a7474da493aaead6",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-29-six-core-risk-rules/image-1-a60adc4e.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-29-six-core-risk-rules/image-1-a60adc4e.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · dark console palette",
+  "qaRef": "drafts/kd-2026-12-29-six-core-risk-rules/qa.json"
+}

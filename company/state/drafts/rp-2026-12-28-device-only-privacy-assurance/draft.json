@@ -1,0 +1,60 @@
+{
+  "id": "rp-2026-12-28-device-only-privacy-assurance",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0041",
+  "slotId": "rishtapatra-2026-12-28-1930",
+  "slotAt": "2026-12-28T19:30:00+05:30",
+  "format": "image",
+  "language": "hi",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-26T11:38:12+05:30",
+  "updatedAt": "2026-12-26T11:38:12+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261226-1138-b8b1c0",
+  "caption": "आपका बायोडाटा और फोटो केवल आपके फोन पर सुरक्षित रहते हैं।\n\nजब आप अपना विवाह बायोडाटा तैयार करते हैं, तो आपकी गोपनीयता सबसे महत्वपूर्ण होती है। RishtaPatra के साथ, every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional.\n\nआप बिना किसी चिंता के अपना बायोडाटा बना सकते हैं क्योंकि आपका डेटा आपके अपने ब्राउज़र में ही रहता है।\n\nअपने परिवार के लिए बायोडाटा बनाएं: rishtapatra.com",
+  "hashtags": [
+    "#RishtaPatra",
+    "#BiodataMaker",
+    "#VivahBiodata",
+    "#Shaadi"
+  ],
+  "altText": "Branded text card graphic titled आपका बायोडाटा और फोटो केवल आपके फोन पर सुरक्षित रहते हैं",
+  "factsUsed": [
+    {
+      "factId": "rp-f05",
+      "quote": "every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional"
+    },
+    {
+      "factId": "rp-f06",
+      "quote": "Guided 7-step editor (Personal, Kundali, Education & Career, Family, About, Partner, Contact) plus a Photo step; live A4 preview that auto-fits to one page"
+    }
+  ],
+  "artwork": {
+    "headline": "आपका बायोडाटा और फोटो केवल आपके फोन पर सुरक्षित रहते हैं",
+    "subline": "Every detail and photo stays secure on your device",
+    "facts": [
+      "Processed locally in your browser",
+      "Saved only on your device without an account"
+    ],
+    "footer": "rishtapatra.com"
+  },
+  "writerNote": "Corrected altText length to be strictly under 100 characters while keeping all other valid components intact.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-28-device-only-privacy-assurance/image-1-7a1cac78.jpg",
+      "bytes": 119565,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "7a1cac789c60d03104bb7874639573b5174b0e6891dfd67fd0b158c047f9a730",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-28-device-only-privacy-assurance/image-1-7a1cac78.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-28-device-only-privacy-assurance/image-1-7a1cac78.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant B · cream and maroon",
+  "qaRef": "drafts/rp-2026-12-28-device-only-privacy-assurance/qa.json"
+}

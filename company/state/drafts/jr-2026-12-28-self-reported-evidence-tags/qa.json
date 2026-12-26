@@ -1,0 +1,114 @@
+{
+  "draftId": "jr-2026-12-28-self-reported-evidence-tags",
+  "revision": 1,
+  "at": "2026-12-26T11:38:12+05:30",
+  "passed": true,
+  "deterministic": {
+    "passed": true,
+    "checks": [
+      {
+        "id": "caption_length",
+        "ok": true,
+        "detail": "409/2200"
+      },
+      {
+        "id": "hashtags",
+        "ok": true,
+        "detail": "3/8"
+      },
+      {
+        "id": "disclaimer",
+        "ok": true,
+        "detail": "none defined"
+      },
+      {
+        "id": "forbidden",
+        "ok": true,
+        "detail": "25 patterns, no match"
+      },
+      {
+        "id": "numbers_sourced",
+        "ok": true,
+        "detail": "no numbers"
+      },
+      {
+        "id": "alt_text",
+        "ok": true,
+        "detail": "98/100"
+      },
+      {
+        "id": "language",
+        "ok": true,
+        "detail": "ok (en; no Devanagari)"
+      },
+      {
+        "id": "media_spec",
+        "ok": true,
+        "detail": "1080x1350 jpeg 87 KB"
+      },
+      {
+        "id": "links",
+        "ok": true,
+        "detail": "2 link tokens, all on jobrez.com"
+      },
+      {
+        "id": "emoji",
+        "ok": true,
+        "detail": "0/0 (none)"
+      },
+      {
+        "id": "duplicate",
+        "ok": true,
+        "detail": "max jaccard 0.30 over 30 recent captions"
+      },
+      {
+        "id": "brand_lint",
+        "ok": true,
+        "detail": "no OF-2 tokens; no ₹ amounts"
+      }
+    ]
+  },
+  "model": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "verdict": "pass",
+    "toneScore": 5,
+    "claims": [
+      {
+        "claim": "Evidence notes track linked sources, self-attested claims, and open items",
+        "ok": true,
+        "factId": "jr-f06"
+      },
+      {
+        "claim": "Evidence notes are self-reported",
+        "ok": true,
+        "factId": "jr-f06"
+      },
+      {
+        "claim": "You can attach a linked source where a URL is attached",
+        "ok": true,
+        "factId": "jr-f06"
+      },
+      {
+        "claim": "Record a self-attested claim where a source was named",
+        "ok": true,
+        "factId": "jr-f06"
+      },
+      {
+        "claim": "Leave an item open when nothing supports the claim yet",
+        "ok": true,
+        "factId": "jr-f06"
+      },
+      {
+        "claim": "Nothing on the platform is externally verified",
+        "ok": true,
+        "factId": "jr-f06"
+      }
+    ],
+    "reasons": [],
+    "notes": "Accurate representation of evidence tracking capabilities using direct facts without overstatement."
+  },
+  "reasons": [],
+  "mock": false,
+  "runId": "engine-daily-20261226-1138-b8b1c0"
+}
