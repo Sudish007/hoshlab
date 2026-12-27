@@ -1,0 +1,63 @@
+{
+  "id": "jr-2026-12-29-resume-templates-and-typography",
+  "page": "job_rez",
+  "ideaId": "jr-i0009",
+  "slotId": "job_rez-2026-12-29-1230",
+  "slotAt": "2026-12-29T12:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-27T11:26:45+05:30",
+  "updatedAt": "2026-12-27T11:26:45+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261227-1126-29d94a",
+  "caption": "Typography and structure matter more than decorative graphics. JobRez provides nine templates across free and Pro tiers. Free options include TeXline, Stack First, and Campus One. Pro options include Nova with its one-column and two-column switch, Product Engineer, Systems Lead, ATS Dense, Staff+ Impact, and Executive Mono. Typefaces include Arial and Georgia on free plans, alongside Calibri, Cambria, and Verdana on Pro, accompanied by seven accents and three density levels. Explore these options at jobrez.com.",
+  "hashtags": [
+    "#jobrez",
+    "#resume",
+    "#typography",
+    "#templates",
+    "#engineering",
+    "#career"
+  ],
+  "altText": "JobRez text graphic showing template and typography options for master resume branches.",
+  "factsUsed": [
+    {
+      "factId": "jr-f10",
+      "quote": "Nine templates: TeXline, Stack First, Campus One (free); Nova, Product Engineer, Systems Lead, ATS Dense, Staff+ Impact, Executive Mono (Pro); Nova has a one-column / two-column switch"
+    },
+    {
+      "factId": "jr-f11",
+      "quote": "Typefaces: Arial and Georgia (free), Calibri, Cambria and Verdana (Pro); seven accents; three densities"
+    }
+  ],
+  "artwork": {
+    "headline": "Templates and Typography",
+    "subline": "Nine templates and selectable typefaces for master resume branches",
+    "facts": [
+      "TeXline, Stack First, and Campus One on free tier",
+      "Nova, Product Engineer, Systems Lead, and more on Pro",
+      "Arial, Georgia, Calibri, Cambria, and Verdana options"
+    ],
+    "footer": "jobrez.com"
+  },
+  "writerNote": "Rewrote caption opening and structure to resolve duplicate similarity check against recent captions while strictly using facts jr-f10 and jr-f11.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-29-resume-templates-and-typography/image-1-68efce18.jpg",
+      "bytes": 124994,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "68efce18a0324badb49af454601e687914e2a8fb1e996e803273c56f3e452873",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-29-resume-templates-and-typography/image-1-68efce18.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-29-resume-templates-and-typography/image-1-68efce18.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/jr-2026-12-29-resume-templates-and-typography/qa.json",
+  "designNote": "variant A · violet on cream"
+}

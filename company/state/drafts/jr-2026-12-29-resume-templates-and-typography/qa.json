@@ -1,0 +1,109 @@
+{
+  "draftId": "jr-2026-12-29-resume-templates-and-typography",
+  "revision": 2,
+  "at": "2026-12-27T11:26:45+05:30",
+  "passed": true,
+  "deterministic": {
+    "passed": true,
+    "checks": [
+      {
+        "id": "caption_length",
+        "ok": true,
+        "detail": "577/2200"
+      },
+      {
+        "id": "hashtags",
+        "ok": true,
+        "detail": "6/8"
+      },
+      {
+        "id": "disclaimer",
+        "ok": true,
+        "detail": "none defined"
+      },
+      {
+        "id": "forbidden",
+        "ok": true,
+        "detail": "25 patterns, no match"
+      },
+      {
+        "id": "numbers_sourced",
+        "ok": true,
+        "detail": "no numbers"
+      },
+      {
+        "id": "alt_text",
+        "ok": true,
+        "detail": "87/100"
+      },
+      {
+        "id": "language",
+        "ok": true,
+        "detail": "ok (en; no Devanagari)"
+      },
+      {
+        "id": "media_spec",
+        "ok": true,
+        "detail": "1080x1350 jpeg 125 KB"
+      },
+      {
+        "id": "links",
+        "ok": true,
+        "detail": "2 link tokens, all on jobrez.com"
+      },
+      {
+        "id": "emoji",
+        "ok": true,
+        "detail": "0/0 (none)"
+      },
+      {
+        "id": "duplicate",
+        "ok": true,
+        "detail": "max jaccard 0.22 over 30 recent captions"
+      },
+      {
+        "id": "brand_lint",
+        "ok": true,
+        "detail": "no OF-2 tokens; no ₹ amounts"
+      }
+    ]
+  },
+  "model": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "verdict": "pass",
+    "toneScore": 5,
+    "claims": [
+      {
+        "claim": "JobRez provides nine templates across free and Pro tiers",
+        "ok": true,
+        "factId": "jr-f10"
+      },
+      {
+        "claim": "Free options include TeXline, Stack First, and Campus One",
+        "ok": true,
+        "factId": "jr-f10"
+      },
+      {
+        "claim": "Pro options include Nova with its one-column and two-column switch, Product Engineer, Systems Lead, ATS Dense, Staff+ Impact, and Executive Mono",
+        "ok": true,
+        "factId": "jr-f10"
+      },
+      {
+        "claim": "Typefaces include Arial and Georgia on free plans, alongside Calibri, Cambria, and Verdana on Pro",
+        "ok": true,
+        "factId": "jr-f11"
+      },
+      {
+        "claim": "Accompanied by seven accents and three density levels",
+        "ok": true,
+        "factId": "jr-f11"
+      }
+    ],
+    "reasons": [],
+    "notes": "Clear, precise description of templates and typography strictly aligned with brand facts."
+  },
+  "reasons": [],
+  "mock": false,
+  "runId": "engine-daily-20261227-1126-29d94a"
+}

@@ -1,12 +1,97 @@
 {
-  "updatedAt": "2026-12-27T07:04:19+05:30",
+  "updatedAt": "2026-12-27T11:34:37+05:30",
   "lastRun": {
-    "id": "publisher-hourly-20261227-0704-4271af",
-    "workflow": "publisher-hourly",
+    "id": "engine-daily-20261227-1126-29d94a",
+    "workflow": "engine-daily",
     "ok": true,
-    "at": "2026-12-27T07:04:19+05:30"
+    "at": "2026-12-27T11:34:37+05:30"
   },
   "lastRuns": [
+    {
+      "id": "engine-daily-20261227-1126-29d94a",
+      "workflow": "engine-daily",
+      "trigger": "schedule",
+      "startedAt": "2026-12-27T11:26:45+05:30",
+      "endedAt": "2026-12-27T11:34:37+05:30",
+      "ok": true,
+      "agents": [
+        {
+          "name": "ceo",
+          "ok": true,
+          "ms": 0,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "skipped: not Monday and state/memos/2026-W52.md exists",
+          "skipped": "not_due"
+        },
+        {
+          "name": "hr",
+          "ok": true,
+          "ms": 0,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "skipped: not_due — not the 1st of the month and hr/proposals/2026-11.json exists (the review runs on the 1st or with `node engine/index.js hr`)",
+          "skipped": "not_due"
+        },
+        {
+          "name": "strategist",
+          "ok": true,
+          "ms": 264990,
+          "calls": 4,
+          "costUsd": 0,
+          "paidEquivalentUsd": 0.003839,
+          "note": "rishtapatra: 0 ideas, 10 slots, 1 assigned | kaatdo: 0 ideas, 10 slots, 1 assigned | job_rez: 0 ideas, 12 slots, 1 dropped, model not called (backlog full) | completed models: Google Gemini · gemini-3.5-flash-lite (@rishtapatra); Google Gemini · gemini-3.5-flash-lite (@kaatdo)"
+        },
+        {
+          "name": "writer",
+          "ok": true,
+          "ms": 171547,
+          "calls": 4,
+          "costUsd": 0,
+          "paidEquivalentUsd": 0.006409,
+          "note": "1 written, 0 reworked | rework loop: 0 written, 1 reworked | completed models: Google Gemini · gemini-3.5-flash-lite (@job_rez); Google Gemini · gemini-3.5-flash-lite (@job_rez)"
+        },
+        {
+          "name": "designer",
+          "ok": true,
+          "ms": 909,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "1 rendered, 0 refused | rework loop: 1 rendered, 0 refused"
+        },
+        {
+          "name": "qa",
+          "ok": true,
+          "ms": 34633,
+          "calls": 2,
+          "costUsd": 0,
+          "paidEquivalentUsd": 0.002463,
+          "note": "0 queued, 1 rework, 0 blocked | rework loop: 1 queued, 0 rework, 0 blocked | completed models: Google Gemini · gemini-3.5-flash-lite (@job_rez)"
+        },
+        {
+          "name": "analyst",
+          "ok": true,
+          "ms": 1,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "insights: 0 posts measured (0 records) | skipped: no_metrics — no insights yet for the 0 posts of the last 28 days — no report written (the first report needs a post that has been live for 48 hours)",
+          "skipped": "no_metrics"
+        }
+      ],
+      "changed": [
+        "company/state/calendar.json",
+        "company/state/ideas.jsonl",
+        "company/state/drafts/jr-2026-12-29-resume-templates-and-typography/draft.json",
+        "company/state/drafts/jr-2026-12-29-resume-templates-and-typography/qa.json",
+        "company/state/drafts/index.json",
+        "company/state/usage/2026-12.jsonl",
+        "company/state/status.json",
+        "company/state/runs/2026-12.jsonl"
+      ],
+      "errors": [],
+      "budgetUsedUsd": 0,
+      "budgetPaidEquivalentUsd": 0.789089
+    },
     {
       "id": "publisher-hourly-20261227-0704-4271af",
       "workflow": "publisher-hourly",
@@ -1685,97 +1770,12 @@
         }
       },
       "budgetPaidEquivalentUsd": 0.687441
-    },
-    {
-      "id": "engine-daily-20261223-1202-96a3c4",
-      "workflow": "engine-daily",
-      "trigger": "schedule",
-      "startedAt": "2026-12-23T12:02:29+05:30",
-      "endedAt": "2026-12-23T12:10:46+05:30",
-      "ok": true,
-      "agents": [
-        {
-          "name": "ceo",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not Monday and state/memos/2026-W52.md exists",
-          "skipped": "not_due"
-        },
-        {
-          "name": "hr",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not_due — not the 1st of the month and hr/proposals/2026-11.json exists (the review runs on the 1st or with `node engine/index.js hr`)",
-          "skipped": "not_due"
-        },
-        {
-          "name": "strategist",
-          "ok": true,
-          "ms": 128794,
-          "calls": 2,
-          "costUsd": 0,
-          "paidEquivalentUsd": 0.002958,
-          "note": "rishtapatra: 0 ideas, 9 slots, model not called (backlog full) | kaatdo: 0 ideas, 10 slots, 1 dropped, model not called (backlog full) | job_rez: 4 ideas, 12 slots, 1 assigned | completed models: Google Gemini · gemini-3.5-flash-lite (@job_rez)"
-        },
-        {
-          "name": "writer",
-          "ok": false,
-          "ms": 237061,
-          "calls": 11,
-          "costUsd": 0,
-          "paidEquivalentUsd": 0.022941,
-          "note": "rishtapatra-2026-12-25-1930: invalid_output after one repair call (gemini/gemini-3.5-flash-lite) | kaatdo-2026-12-26-1100: invalid_output after one repair call (gemini/gemini-3.5-flash-lite) | 1 written, 0 reworked, 2 invalid_output | rework loop: 0 written, 1 reworked | completed models: Google Gemini · gemini-3.5-flash-lite (@job_rez); Google Gemini · gemini-3.5-flash-lite (@job_rez)"
-        },
-        {
-          "name": "designer",
-          "ok": true,
-          "ms": 117186,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "1 rendered, 0 refused | rework loop: 1 rendered, 0 refused"
-        },
-        {
-          "name": "qa",
-          "ok": true,
-          "ms": 13561,
-          "calls": 2,
-          "costUsd": 0,
-          "paidEquivalentUsd": 0.002327,
-          "note": "0 queued, 1 rework, 0 blocked | rework loop: 1 queued, 0 rework, 0 blocked | completed models: Google Gemini · gemini-3.5-flash-lite (@job_rez)"
-        },
-        {
-          "name": "analyst",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not Sunday (the Analyst runs on Sundays or with --agents analyst)",
-          "skipped": "not_due"
-        }
-      ],
-      "changed": [
-        "company/state/calendar.json",
-        "company/state/ideas.jsonl",
-        "company/state/drafts/jr-2026-12-25-job-dna-score-breakdown/draft.json",
-        "company/state/drafts/jr-2026-12-25-job-dna-score-breakdown/qa.json",
-        "company/state/drafts/index.json",
-        "company/state/usage/2026-12.jsonl",
-        "company/state/status.json",
-        "company/state/runs/2026-12.jsonl"
-      ],
-      "errors": [],
-      "budgetUsedUsd": 0,
-      "budgetPaidEquivalentUsd": 0.687441
     }
   ],
   "queue": {
     "rishtapatra": 3,
     "kaatdo": 3,
-    "job_rez": 2
+    "job_rez": 3
   },
   "blocked": {
     "job_rez": 1
@@ -1786,7 +1786,7 @@
     "limitUsd": 25,
     "exhausted": false,
     "warn": false,
-    "paidEquivalentUsd": 0.776378
+    "paidEquivalentUsd": 0.789089
   },
   "pages": {
     "rishtapatra": {

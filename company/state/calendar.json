@@ -1,40 +1,14 @@
 {
-  "generatedAt": "2026-12-26T11:38:12+05:30",
+  "generatedAt": "2026-12-27T11:26:45+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "job_rez-2026-12-23-1230",
-      "page": "job_rez",
-      "at": "2026-12-23T12:30:00+05:30",
-      "format": "carousel",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-23-layout-inspection-rules expired -3 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "rishtapatra-2026-12-23-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-23T19:30:00+05:30",
-      "format": "carousel",
-      "status": "dropped",
-      "reason": "dropped: draft rp-2026-12-23-client-side-kundali-privacy expired -2.7 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "kaatdo-2026-12-24-0815",
-      "page": "kaatdo",
-      "at": "2026-12-24T08:15:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-24-breach-mechanics-unlocked expired -2.1 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-24-1230",
       "page": "job_rez",
       "at": "2026-12-24T12:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "jr-i0047",
-      "reason": "Addresses priority 1 focusing on master resume structure and branching.",
-      "draftId": "jr-2026-12-24-master-resume-and-branched-copies"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-24-master-resume-and-branched-copies expired -3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-25-1230",
@@ -121,9 +95,10 @@
       "page": "job_rez",
       "at": "2026-12-29T12:30:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "jr-i0009",
-      "reason": "backlog idea jr-i0009 (Resume templates and typography)"
+      "reason": "backlog idea jr-i0009 (Resume templates and typography)",
+      "draftId": "jr-2026-12-29-resume-templates-and-typography"
     },
     {
       "slotId": "job_rez-2026-12-30-1230",
@@ -304,6 +279,24 @@
       "status": "planned",
       "ideaId": "kd-i0053",
       "reason": "Filling the Saturday carousel slot with core execution mechanics matching priority 1."
+    },
+    {
+      "slotId": "rishtapatra-2027-01-09-1930",
+      "page": "rishtapatra",
+      "at": "2027-01-09T19:30:00+05:30",
+      "format": "reel",
+      "status": "planned",
+      "ideaId": "rp-i0014",
+      "reason": "Assigning existing open reel idea focusing on the guided editor and single page auto-fit A4 preview."
+    },
+    {
+      "slotId": "kaatdo-2027-01-10-1100",
+      "page": "kaatdo",
+      "at": "2027-01-10T11:00:00+05:30",
+      "format": "reel",
+      "status": "planned",
+      "ideaId": "kd-i0045",
+      "reason": "Addresses the honest operational limitations and re-fire loop priority using an existing open reel idea."
     }
   ]
 }
