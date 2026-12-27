@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:26:45+05:30",
+  "updatedAt": "2026-12-27T14:23:52+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -532,12 +532,12 @@
     {
       "id": "jr-2026-12-25-job-dna-score-breakdown",
       "page": "job_rez",
-      "status": "queued",
+      "status": "expired",
       "format": "reel",
       "slotId": "job_rez-2026-12-25-1230",
       "slotAt": "2026-12-25T12:30:00+05:30",
       "revision": 2,
-      "updatedAt": "2026-12-23T12:02:29+05:30",
+      "updatedAt": "2026-12-27T14:23:52+05:30",
       "qa": true
     },
     {
