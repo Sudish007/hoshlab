@@ -1,44 +1,32 @@
 {
-  "generatedAt": "2026-12-27T11:26:45+05:30",
+  "generatedAt": "2026-12-28T12:22:21+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "job_rez-2026-12-24-1230",
-      "page": "job_rez",
-      "at": "2026-12-24T12:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-24-master-resume-and-branched-copies expired -3 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-25-1230",
       "page": "job_rez",
       "at": "2026-12-25T12:30:00+05:30",
       "format": "reel",
-      "status": "queued",
-      "ideaId": "jr-i0008",
-      "reason": "Directly addresses Priority 1 using an existing open reel idea covering deterministic Job DNA role scoring.",
-      "draftId": "jr-2026-12-25-job-dna-score-breakdown"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-25-job-dna-score-breakdown expired -3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "rishtapatra-2026-12-25-1930",
       "page": "rishtapatra",
       "at": "2026-12-25T19:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "rp-i0031",
-      "reason": "Directly reinforces Priority 2 by highlighting client-side Kundali calculation and browser privacy for the single open image slot.",
-      "draftId": "rp-2026-12-25-browser-side-kundali-privacy-new"
+      "status": "dropped",
+      "reason": "dropped: draft rp-2026-12-25-browser-side-kundali-privacy-new expired -2.7 days before the slot (lead 3 days)"
     },
     {
       "slotId": "kaatdo-2026-12-26-1100",
       "page": "kaatdo",
       "at": "2026-12-26T11:00:00+05:30",
       "format": "carousel",
-      "status": "queued",
-      "ideaId": "kd-i0047",
-      "reason": "Directly addresses CEO priority two with a carousel breakdown of the six rules and breach actions.",
-      "draftId": "kd-2026-12-26-six-automated-control-rules"
+      "status": "dropped",
+      "reason": "dropped: draft kd-2026-12-26-six-automated-control-rules expired -2.1 days before the slot (lead 3 days)",
+      "draftId": "kd-2026-12-26-six-automated-control-rules",
+      "ideaId": "kd-i0047"
     },
     {
       "slotId": "rishtapatra-2026-12-26-1930",
@@ -105,9 +93,10 @@
       "page": "job_rez",
       "at": "2026-12-30T12:30:00+05:30",
       "format": "carousel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "jr-i0045",
-      "reason": "Directly addresses priority 1 on master resume branching and Job DNA scoring using an existing open carousel idea."
+      "reason": "Directly addresses priority 1 on master resume branching and Job DNA scoring using an existing open carousel idea.",
+      "draftId": "jr-2026-12-30-master-resume-and-branches"
     },
     {
       "slotId": "rishtapatra-2026-12-30-1930",
@@ -123,9 +112,10 @@
       "page": "kaatdo",
       "at": "2026-12-31T08:15:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0012",
-      "reason": "Assigning open idea kd-i0012 matching priority 1 (risk management rules) for the image slot."
+      "reason": "Assigning open idea kd-i0012 matching priority 1 (risk management rules) for the image slot.",
+      "draftId": "kd-2026-12-31-breach-response-action"
     },
     {
       "slotId": "job_rez-2026-12-31-1230",

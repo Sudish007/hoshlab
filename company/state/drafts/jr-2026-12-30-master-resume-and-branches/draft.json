@@ -1,0 +1,99 @@
+{
+  "id": "jr-2026-12-30-master-resume-and-branches",
+  "page": "job_rez",
+  "ideaId": "jr-i0045",
+  "slotId": "job_rez-2026-12-30-1230",
+  "slotAt": "2026-12-30T12:30:00+05:30",
+  "format": "carousel",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-28T12:22:21+05:30",
+  "updatedAt": "2026-12-28T12:22:21+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261228-1222-92f9c2",
+  "caption": "Keep one honest master resume and branch copies tailored for each specific posting. By maintaining a single master source, you avoid version drift and keep your professional history consistent. JobRez allows you to create branches for every role, which are then scored against the posting in Job DNA. This matching process is deterministic, using a curated technology taxonomy with aliases and whole-word matching, where required terms are weighted double and preferred terms once. No cloud AI or external verification is used. Start building your master resume at jobrez.com.",
+  "hashtags": [
+    "#masterresume",
+    "#jobrez",
+    "#careertips",
+    "#jobsearch",
+    "#resume",
+    "#jobdna"
+  ],
+  "altText": "Carousel showing master resume, tailored branches, and Job DNA scoring process.",
+  "factsUsed": [
+    {
+      "factId": "jr-f03",
+      "quote": "One honest master resume, branched for every role and matched to real postings."
+    },
+    {
+      "factId": "jr-f04",
+      "quote": "One master resume; branches are copies tailored per role; each branch is scored against the posting in Job DNA"
+    },
+    {
+      "factId": "jr-f05",
+      "quote": "Role match is deterministic: a curated technology taxonomy with aliases, whole-word matching, required terms weighted double and preferred terms once; no cloud AI, no external verification"
+    }
+  ],
+  "slides": [
+    {
+      "heading": "One Master Resume",
+      "body": "Maintain one honest master resume as the single source of truth for your experience.",
+      "altText": "Slide 1: One Master Resume. Maintain one honest master resume as the single source of truth."
+    },
+    {
+      "heading": "Tailored Branches",
+      "body": "Create branches for every role. Each branch is a copy tailored specifically to that job description.",
+      "altText": "Slide 2: Tailored Branches. Create branches for every role, tailored to each job description."
+    },
+    {
+      "heading": "Score with Job DNA",
+      "body": "Each branch is scored against the posting in Job DNA using deterministic matching.",
+      "altText": "Slide 3: Score with Job DNA. Each branch is scored against the posting in Job DNA."
+    }
+  ],
+  "altTexts": [
+    "Slide 1: One Master Resume. Maintain one honest master resume as the single source of truth.",
+    "Slide 2: Tailored Branches. Create branches for every role, tailored to each job description.",
+    "Slide 3: Score with Job DNA. Each branch is scored against the posting in Job DNA."
+  ],
+  "writerNote": "Corrected altText length to stay under 100 characters.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-30-master-resume-and-branches/slide-1-c411fa14.jpg",
+      "bytes": 72463,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "c411fa14c925bf945fd1205823ce2b3cb14e7b3995bece594ffb0e28e1691a13",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-30-master-resume-and-branches/slide-1-c411fa14.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-30-master-resume-and-branches/slide-1-c411fa14.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-30-master-resume-and-branches/slide-2-b5023160.jpg",
+      "bytes": 73340,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "b50231608eca77f3f5c9947aa0cd108eb2d911b56ad8226e5c7d82146a1d7da2",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-30-master-resume-and-branches/slide-2-b5023160.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-30-master-resume-and-branches/slide-2-b5023160.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/jr-2026-12-30-master-resume-and-branches/slide-3-128e355d.jpg",
+      "bytes": 75834,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "128e355dd34872f2c9d555f5a05d8c9495f47c9d440f57b5ebd26c0ce802a259",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2026-12-30-master-resume-and-branches/slide-3-128e355d.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2026-12-30-master-resume-and-branches/slide-3-128e355d.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "3 slides · variant A · cream on ink",
+  "qaRef": "drafts/jr-2026-12-30-master-resume-and-branches/qa.json"
+}

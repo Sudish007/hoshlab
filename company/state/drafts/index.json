@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:46:07+05:30",
+  "updatedAt": "2026-12-28T12:22:21+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -563,6 +563,17 @@
       "qa": true
     },
     {
+      "id": "jr-2026-12-30-master-resume-and-branches",
+      "page": "job_rez",
+      "status": "queued",
+      "format": "carousel",
+      "slotId": "job_rez-2026-12-30-1230",
+      "slotAt": "2026-12-30T12:30:00+05:30",
+      "revision": 1,
+      "updatedAt": "2026-12-28T12:22:21+05:30",
+      "qa": true
+    },
+    {
       "id": "kd-2026-10-15-automated-breach-reaction",
       "page": "kaatdo",
       "status": "expired",
@@ -1033,6 +1044,17 @@
       "slotAt": "2026-12-29T08:15:00+05:30",
       "revision": 1,
       "updatedAt": "2026-12-26T11:38:12+05:30",
+      "qa": true
+    },
+    {
+      "id": "kd-2026-12-31-breach-response-action",
+      "page": "kaatdo",
+      "status": "queued",
+      "format": "image",
+      "slotId": "kaatdo-2026-12-31-0815",
+      "slotAt": "2026-12-31T08:15:00+05:30",
+      "revision": 1,
+      "updatedAt": "2026-12-28T12:22:21+05:30",
       "qa": true
     },
     {

@@ -1,0 +1,65 @@
+{
+  "id": "kd-2026-12-31-breach-response-action",
+  "page": "kaatdo",
+  "ideaId": "kd-i0012",
+  "slotId": "kaatdo-2026-12-31-0815",
+  "slotAt": "2026-12-31T08:15:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-28T12:22:21+05:30",
+  "updatedAt": "2026-12-28T12:22:21+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261228-1222-92f9c2",
+  "caption": "Every pending order cancels the moment your daily threshold breaches. When a breach occurs, KaatDo cancels every pending order and squares off every position at market. The account stays locked until close, and re-fires if trading activity reappears.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.\n\n#KaatDo #KillSwitch #TradingDiscipline #RiskManagement #FandO #TradingTools #ServerSide #MarketRisk",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#TradingDiscipline",
+    "#RiskManagement",
+    "#FandO",
+    "#TradingTools",
+    "#ServerSide",
+    "#MarketRisk"
+  ],
+  "altText": "Artwork for Breach Response Action with square off rules.",
+  "factsUsed": [
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "artwork": {
+    "headline": "Breach Response Action",
+    "subline": "Every pending order cancels the moment your daily threshold breaches.",
+    "facts": [
+      "Cancels every pending order and squares off every position at market",
+      "Keeps the account locked until close",
+      "Re-fires if trading activity reappears"
+    ],
+    "footer": "kaatdo.com"
+  },
+  "writerNote": "Shortened altText to stay well under the 100 character limit.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2026-12-31-breach-response-action/image-1-4028bc94.jpg",
+      "bytes": 121622,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "4028bc940e55dd1580e0d223d31530e3cce6165bb7f0a9f39deb5acaf23b1757",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2026-12-31-breach-response-action/image-1-4028bc94.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2026-12-31-breach-response-action/image-1-4028bc94.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · dark console palette",
+  "qaRef": "drafts/kd-2026-12-31-breach-response-action/qa.json"
+}

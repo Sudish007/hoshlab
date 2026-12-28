@@ -1,0 +1,104 @@
+{
+  "draftId": "jr-2026-12-30-master-resume-and-branches",
+  "revision": 1,
+  "at": "2026-12-28T12:22:21+05:30",
+  "passed": true,
+  "deterministic": {
+    "passed": true,
+    "checks": [
+      {
+        "id": "caption_length",
+        "ok": true,
+        "detail": "638/2200"
+      },
+      {
+        "id": "hashtags",
+        "ok": true,
+        "detail": "6/8"
+      },
+      {
+        "id": "disclaimer",
+        "ok": true,
+        "detail": "none defined"
+      },
+      {
+        "id": "forbidden",
+        "ok": true,
+        "detail": "25 patterns, no match"
+      },
+      {
+        "id": "numbers_sourced",
+        "ok": true,
+        "detail": "no numbers"
+      },
+      {
+        "id": "alt_text",
+        "ok": true,
+        "detail": "3 alt texts, longest 93/100"
+      },
+      {
+        "id": "language",
+        "ok": true,
+        "detail": "ok (en; no Devanagari)"
+      },
+      {
+        "id": "media_spec",
+        "ok": true,
+        "detail": "3 × 1080x1350 jpeg max 76 KB"
+      },
+      {
+        "id": "links",
+        "ok": true,
+        "detail": "1 link token, all on jobrez.com"
+      },
+      {
+        "id": "emoji",
+        "ok": true,
+        "detail": "0/0 (none)"
+      },
+      {
+        "id": "duplicate",
+        "ok": true,
+        "detail": "max jaccard 0.17 over 30 recent captions"
+      },
+      {
+        "id": "brand_lint",
+        "ok": true,
+        "detail": "no OF-2 tokens; no ₹ amounts"
+      }
+    ]
+  },
+  "model": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "verdict": "pass",
+    "toneScore": 5,
+    "claims": [
+      {
+        "claim": "Keep one honest master resume and branch copies tailored for each specific posting",
+        "ok": true,
+        "factId": "jr-f04"
+      },
+      {
+        "claim": "JobRez allows you to create branches for every role, which are then scored against the posting in Job DNA",
+        "ok": true,
+        "factId": "jr-f04"
+      },
+      {
+        "claim": "Matching process is deterministic, using a curated technology taxonomy with aliases and whole-word matching, where required terms are weighted double and preferred terms once",
+        "ok": true,
+        "factId": "jr-f05"
+      },
+      {
+        "claim": "No cloud AI or external verification is used",
+        "ok": true,
+        "factId": "jr-f05"
+      }
+    ],
+    "reasons": [],
+    "notes": "The caption and carousel slides are direct, accurate, and completely aligned with the brand facts and voice guidelines."
+  },
+  "reasons": [],
+  "mock": false,
+  "runId": "engine-daily-20261228-1222-92f9c2"
+}
