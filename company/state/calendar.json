@@ -1,52 +1,32 @@
 {
-  "generatedAt": "2026-12-28T12:22:21+05:30",
+  "generatedAt": "2026-12-29T12:50:51+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "job_rez-2026-12-25-1230",
-      "page": "job_rez",
-      "at": "2026-12-25T12:30:00+05:30",
-      "format": "reel",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-25-job-dna-score-breakdown expired -3 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "rishtapatra-2026-12-25-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-25T19:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft rp-2026-12-25-browser-side-kundali-privacy-new expired -2.7 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "kaatdo-2026-12-26-1100",
       "page": "kaatdo",
       "at": "2026-12-26T11:00:00+05:30",
       "format": "carousel",
       "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-26-six-automated-control-rules expired -2.1 days before the slot (lead 3 days)",
-      "draftId": "kd-2026-12-26-six-automated-control-rules",
-      "ideaId": "kd-i0047"
+      "reason": "dropped: draft kd-2026-12-26-six-automated-control-rules expired -3.1 days before the slot (lead 3 days)"
     },
     {
       "slotId": "rishtapatra-2026-12-26-1930",
       "page": "rishtapatra",
       "at": "2026-12-26T19:30:00+05:30",
       "format": "reel",
-      "status": "queued",
-      "ideaId": "rp-i0043",
-      "reason": "Filling the scheduled Friday reel slot with a priority two Janam Kundali client-side privacy concept.",
-      "draftId": "rp-2026-12-26-client-side-kundali-engine-reel"
+      "status": "dropped",
+      "reason": "dropped: draft rp-2026-12-26-client-side-kundali-engine-reel expired -2.7 days before the slot (lead 3 days)"
     },
     {
       "slotId": "kaatdo-2026-12-27-1100",
       "page": "kaatdo",
       "at": "2026-12-27T11:00:00+05:30",
       "format": "reel",
-      "status": "queued",
-      "ideaId": "kd-i0048",
-      "reason": "Aligns directly with priority 1 and 2 by demonstrating the server-side breach chain across official broker trade APIs in a reel format.",
-      "draftId": "kd-2026-12-27-server-side-execution-chain"
+      "status": "dropped",
+      "reason": "dropped: draft kd-2026-12-27-server-side-execution-chain expired -2.1 days before the slot (lead 3 days)",
+      "draftId": "kd-2026-12-27-server-side-execution-chain",
+      "ideaId": "kd-i0048"
     },
     {
       "slotId": "job_rez-2026-12-28-1230",
@@ -287,6 +267,42 @@
       "status": "planned",
       "ideaId": "kd-i0045",
       "reason": "Addresses the honest operational limitations and re-fire loop priority using an existing open reel idea."
+    },
+    {
+      "slotId": "job_rez-2027-01-11-1230",
+      "page": "job_rez",
+      "at": "2027-01-11T12:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "jr-i0010",
+      "reason": "backlog idea jr-i0010 (Local tracker data privacy)"
+    },
+    {
+      "slotId": "rishtapatra-2027-01-11-1930",
+      "page": "rishtapatra",
+      "at": "2027-01-11T19:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "rp-i0044",
+      "reason": "Assigning existing open idea matching priority 1 for local-first device privacy and client-side processing."
+    },
+    {
+      "slotId": "kaatdo-2027-01-12-0815",
+      "page": "kaatdo",
+      "at": "2027-01-12T08:15:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "kd-i0054",
+      "reason": "Prioritizing the core kill switch mechanism as requested in the CEO memo, ensuring execution is never guaranteed and not investment advice."
+    },
+    {
+      "slotId": "job_rez-2027-01-12-1230",
+      "page": "job_rez",
+      "at": "2027-01-12T12:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "jr-i0060",
+      "reason": "Addresses CEO priority 2 on ATS-safe structure and layout rules."
     }
   ]
 }
