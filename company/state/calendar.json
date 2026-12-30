@@ -1,32 +1,14 @@
 {
-  "generatedAt": "2026-12-29T12:50:51+05:30",
+  "generatedAt": "2026-12-30T12:14:25+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "kaatdo-2026-12-26-1100",
-      "page": "kaatdo",
-      "at": "2026-12-26T11:00:00+05:30",
-      "format": "carousel",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-26-six-automated-control-rules expired -3.1 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "rishtapatra-2026-12-26-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-26T19:30:00+05:30",
-      "format": "reel",
-      "status": "dropped",
-      "reason": "dropped: draft rp-2026-12-26-client-side-kundali-engine-reel expired -2.7 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "kaatdo-2026-12-27-1100",
       "page": "kaatdo",
       "at": "2026-12-27T11:00:00+05:30",
       "format": "reel",
       "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-27-server-side-execution-chain expired -2.1 days before the slot (lead 3 days)",
-      "draftId": "kd-2026-12-27-server-side-execution-chain",
-      "ideaId": "kd-i0048"
+      "reason": "dropped: draft kd-2026-12-27-server-side-execution-chain expired -3.1 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-28-1230",
@@ -83,9 +65,10 @@
       "page": "rishtapatra",
       "at": "2026-12-30T19:30:00+05:30",
       "format": "carousel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "rp-i0017",
-      "reason": "Aligns with top priority 'local-first privacy' and perfectly satisfies the carousel slot requirement with a device-only Kundali theme."
+      "reason": "Aligns with top priority 'local-first privacy' and perfectly satisfies the carousel slot requirement with a device-only Kundali theme.",
+      "draftId": "rp-2026-12-30-private-kundali-on-your-device"
     },
     {
       "slotId": "kaatdo-2026-12-31-0815",
@@ -102,36 +85,40 @@
       "page": "job_rez",
       "at": "2026-12-31T12:30:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "jr-i0040",
-      "reason": "Directly targets CEO Priority 1 by covering the core workflow of master resume branching and Job DNA scoring."
+      "reason": "Directly targets CEO Priority 1 by covering the core workflow of master resume branching and Job DNA scoring.",
+      "draftId": "jr-2026-12-31-master-resume-branching-mechanics"
     },
     {
       "slotId": "job_rez-2027-01-01-1230",
       "page": "job_rez",
       "at": "2027-01-01T12:30:00+05:30",
       "format": "reel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "jr-i0041",
-      "reason": "Assigns reel format fulfilling CEO Priority 1 on master resume branching and deterministic scoring."
+      "reason": "Assigns reel format fulfilling CEO Priority 1 on master resume branching and deterministic scoring.",
+      "draftId": "jr-2027-01-01-master-resume-branching-workflow"
     },
     {
       "slotId": "rishtapatra-2027-01-01-1930",
       "page": "rishtapatra",
       "at": "2027-01-01T19:30:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "rp-i0038",
-      "reason": "Directly supports Priority 1 (local-first privacy) using an existing ready image idea."
+      "reason": "Directly supports Priority 1 (local-first privacy) using an existing ready image idea.",
+      "draftId": "rp-2027-01-01-local-first-device-storage"
     },
     {
       "slotId": "kaatdo-2027-01-02-1100",
       "page": "kaatdo",
       "at": "2027-01-02T11:00:00+05:30",
       "format": "carousel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0050",
-      "reason": "Assigning existing carousel idea covering the six rules to satisfy the open priority for risk management rules."
+      "reason": "Assigning existing carousel idea covering the six rules to satisfy the open priority for risk management rules.",
+      "draftId": "kd-2027-01-02-six-rule-engine-overview"
     },
     {
       "slotId": "rishtapatra-2027-01-02-1930",

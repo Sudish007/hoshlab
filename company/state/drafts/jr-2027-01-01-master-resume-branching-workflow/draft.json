@@ -1,0 +1,99 @@
+{
+  "id": "jr-2027-01-01-master-resume-branching-workflow",
+  "page": "job_rez",
+  "ideaId": "jr-i0041",
+  "slotId": "job_rez-2027-01-01-1230",
+  "slotAt": "2027-01-01T12:30:00+05:30",
+  "format": "reel",
+  "language": "en",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-30T12:14:25+05:30",
+  "updatedAt": "2026-12-30T12:14:25+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261230-1214-2ef38f",
+  "caption": "Maintain one honest master resume and create separate branches tailored to individual roles. JobRez stores your base master resume, allowing you to branch copies for specific positions. Every branch is scored against the target posting using Job DNA. Matching is entirely deterministic, relying on a curated technology taxonomy with whole-word matching and aliases, where required terms carry double weight and preferred terms carry standard weight, ensuring transparent evaluation without cloud AI or external verification. Visit jobrez.com to manage your master resume and branches.",
+  "hashtags": [
+    "#jobrez",
+    "#masterresume",
+    "#resumetips",
+    "#softwareengineering"
+  ],
+  "altText": "Master resume branching workflow text artwork with bold headline and key facts.",
+  "factsUsed": [
+    {
+      "factId": "jr-f03",
+      "quote": "One honest master resume, branched for every role and matched to real postings."
+    },
+    {
+      "factId": "jr-f04",
+      "quote": "One master resume; branches are copies tailored per role; each branch is scored against the posting in Job DNA"
+    },
+    {
+      "factId": "jr-f05",
+      "quote": "Role match is deterministic: a curated technology taxonomy with aliases, whole-word matching, required terms weighted double and preferred terms once; no cloud AI, no external verification"
+    }
+  ],
+  "reel": {
+    "style": "kinetic",
+    "durationSec": 18,
+    "scenes": [
+      {
+        "text": "Keep one master resume and branch copies for each role.",
+        "seconds": 5
+      },
+      {
+        "text": "Each branch is scored against postings in Job DNA.",
+        "seconds": 5
+      },
+      {
+        "text": "Deterministic matching using a curated taxonomy.",
+        "seconds": 4
+      },
+      {
+        "text": "No cloud AI and no external verification.",
+        "seconds": 4
+      }
+    ]
+  },
+  "writerNote": "Adjusted caption wording significantly to reduce Jaccard similarity below the recent captions threshold while maintaining the core master resume branching workflow facts.",
+  "media": [
+    {
+      "kind": "video",
+      "path": "media/jr-2027-01-01-master-resume-branching-workflow/reel-5a36fb99.mp4",
+      "bytes": 208305,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "5a36fb9942456c3031e6d43af2184be38e2dd69cd572bc0b06ac3892b477b0b5",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2027-01-01-master-resume-branching-workflow/reel-5a36fb99.mp4",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2027-01-01-master-resume-branching-workflow/reel-5a36fb99.mp4",
+      "durationSec": 18,
+      "probe": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixFmt": "yuv420p",
+        "frameRate": "30/1",
+        "durationSec": 18,
+        "bytes": 208305,
+        "faststart": true
+      }
+    },
+    {
+      "kind": "poster",
+      "path": "media/jr-2027-01-01-master-resume-branching-workflow/poster-1205fda2.jpg",
+      "bytes": 83616,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "1205fda24b66a5b79d6bf8f0fbbd93bd4a49247935cc404c0edf662ada36d190",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2027-01-01-master-resume-branching-workflow/poster-1205fda2.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2027-01-01-master-resume-branching-workflow/poster-1205fda2.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/jr-2027-01-01-master-resume-branching-workflow/qa.json",
+  "designNote": "reel kinetic · 4 scenes · 18 s · 540 frames · violet on cream"
+}

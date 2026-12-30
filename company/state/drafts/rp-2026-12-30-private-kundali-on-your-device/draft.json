@@ -1,0 +1,114 @@
+{
+  "id": "rp-2026-12-30-private-kundali-on-your-device",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0017",
+  "slotId": "rishtapatra-2026-12-30-1930",
+  "slotAt": "2026-12-30T19:30:00+05:30",
+  "format": "carousel",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-30T12:14:25+05:30",
+  "updatedAt": "2026-12-30T12:14:25+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261230-1214-2ef38f",
+  "caption": "Generating a chart for a rishta should not mean giving away personal information.\n\nAt RishtaPatra, Janam Kundali is free and computed client-side. The astrology engine runs in the browser, so no request carries birth data.\n\nWhen using our biodata maker, every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional.\n\nPlease note: Kundali calculations are indicative; consult your pandit.\n\nExplore at rishtapatra.com",
+  "hashtags": [
+    "#RishtaPatra",
+    "#JanamKundali",
+    "#Kundali",
+    "#Biodata",
+    "#Rishta"
+  ],
+  "altText": "Slide series on private Janam Kundali and local biodata maker on RishtaPatra.",
+  "factsUsed": [
+    {
+      "factId": "rp-f04",
+      "quote": "Three products: biodata maker · Rishta Connect (matchmaking) · Janam Kundali (free)"
+    },
+    {
+      "factId": "rp-f07",
+      "quote": "Janam Kundali is computed client-side (the astrology engine runs in the browser); no request carries birth data"
+    },
+    {
+      "factId": "rp-f05",
+      "quote": "Local-first: every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional"
+    }
+  ],
+  "slides": [
+    {
+      "heading": "Client-Side Janam Kundali",
+      "body": "Your birth details never leave your phone or computer when creating your Janam Kundali.",
+      "altText": "Title slide with heading Client-Side Janam Kundali and body stating birth details stay on device."
+    },
+    {
+      "heading": "Computed in the Browser",
+      "body": "Janam Kundali is computed client-side: the astrology engine runs in the browser; no request carries birth data.",
+      "altText": "Graphic slide with heading Computed in the Browser stating no request carries birth data."
+    },
+    {
+      "heading": "Local-First Biodata Maker",
+      "body": "When you create your biodata, every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional.",
+      "altText": "Card slide titled Local-First Biodata Maker explaining details and photos stay on device."
+    },
+    {
+      "heading": "Free on RishtaPatra",
+      "body": "Explore three products: biodata maker, Rishta Connect, and Janam Kundali (free) at rishtapatra.com.",
+      "altText": "Closing slide with heading Free on RishtaPatra naming products and site rishtapatra.com."
+    }
+  ],
+  "altTexts": [
+    "Title slide with heading Client-Side Janam Kundali and body stating birth details stay on device.",
+    "Graphic slide with heading Computed in the Browser stating no request carries birth data.",
+    "Card slide titled Local-First Biodata Maker explaining details and photos stay on device.",
+    "Closing slide with heading Free on RishtaPatra naming products and site rishtapatra.com."
+  ],
+  "writerNote": "Corrected slide 0 heading and alt text to avoid ungrounded broad privacy phrasing, and clearly qualified rp-f05 to the local biodata maker on slide 2.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-30-private-kundali-on-your-device/slide-1-17668b85.jpg",
+      "bytes": 87050,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "17668b8559b91cc9a1c85ae8b129ed4825b9d42aed1a166cdb4031b00062c59b",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-30-private-kundali-on-your-device/slide-1-17668b85.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-30-private-kundali-on-your-device/slide-1-17668b85.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-30-private-kundali-on-your-device/slide-2-1e7665bd.jpg",
+      "bytes": 89309,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "1e7665bdf165dad537d79d88d922527d86c7718198520aec464ceb77b961f752",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-30-private-kundali-on-your-device/slide-2-1e7665bd.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-30-private-kundali-on-your-device/slide-2-1e7665bd.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-30-private-kundali-on-your-device/slide-3-e4d11c7a.jpg",
+      "bytes": 106782,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "e4d11c7ad2a2a48b6ffee016f22e9aff015c88d1ae71305b01a3c81bea0621b1",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-30-private-kundali-on-your-device/slide-3-e4d11c7a.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-30-private-kundali-on-your-device/slide-3-e4d11c7a.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/rp-2026-12-30-private-kundali-on-your-device/slide-4-398a2dff.jpg",
+      "bytes": 89845,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "398a2dff2394851fa007806c391b88de3f37340ff0a3c8de54fd64354f01a4b4",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2026-12-30-private-kundali-on-your-device/slide-4-398a2dff.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2026-12-30-private-kundali-on-your-device/slide-4-398a2dff.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "4 slides · variant A · maroon and cream",
+  "qaRef": "drafts/rp-2026-12-30-private-kundali-on-your-device/qa.json"
+}

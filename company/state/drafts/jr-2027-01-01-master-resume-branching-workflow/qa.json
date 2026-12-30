@@ -1,0 +1,119 @@
+{
+  "draftId": "jr-2027-01-01-master-resume-branching-workflow",
+  "revision": 2,
+  "at": "2026-12-30T12:14:25+05:30",
+  "passed": true,
+  "deterministic": {
+    "passed": true,
+    "checks": [
+      {
+        "id": "caption_length",
+        "ok": true,
+        "detail": "640/2200"
+      },
+      {
+        "id": "hashtags",
+        "ok": true,
+        "detail": "4/8"
+      },
+      {
+        "id": "disclaimer",
+        "ok": true,
+        "detail": "none defined"
+      },
+      {
+        "id": "forbidden",
+        "ok": true,
+        "detail": "25 patterns, no match"
+      },
+      {
+        "id": "numbers_sourced",
+        "ok": true,
+        "detail": "no numbers"
+      },
+      {
+        "id": "alt_text",
+        "ok": true,
+        "detail": "79/100"
+      },
+      {
+        "id": "language",
+        "ok": true,
+        "detail": "ok (en; no Devanagari)"
+      },
+      {
+        "id": "media_spec",
+        "ok": true,
+        "detail": "h264 1080x1920 yuv420p 30/1 18 s 208 KB faststart; poster 1080x1920 jpeg 84 KB"
+      },
+      {
+        "id": "links",
+        "ok": true,
+        "detail": "1 link token, all on jobrez.com"
+      },
+      {
+        "id": "emoji",
+        "ok": true,
+        "detail": "0/0 (none)"
+      },
+      {
+        "id": "duplicate",
+        "ok": true,
+        "detail": "max jaccard 0.10 over 30 recent captions"
+      },
+      {
+        "id": "brand_lint",
+        "ok": true,
+        "detail": "no OF-2 tokens; no ₹ amounts"
+      }
+    ]
+  },
+  "model": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "verdict": "pass",
+    "toneScore": 5,
+    "claims": [
+      {
+        "claim": "Maintain one honest master resume and create separate branches tailored to individual roles",
+        "ok": true,
+        "factId": "jr-f04"
+      },
+      {
+        "claim": "JobRez stores your base master resume, allowing you to branch copies for specific positions",
+        "ok": true,
+        "factId": "jr-f04"
+      },
+      {
+        "claim": "Every branch is scored against the target posting using Job DNA",
+        "ok": true,
+        "factId": "jr-f04"
+      },
+      {
+        "claim": "Matching is entirely deterministic, relying on a curated technology taxonomy with whole-word matching and aliases",
+        "ok": true,
+        "factId": "jr-f05"
+      },
+      {
+        "claim": "Required terms carry double weight and preferred terms carry standard weight",
+        "ok": true,
+        "factId": "jr-f05"
+      },
+      {
+        "claim": "Ensuring transparent evaluation without cloud AI or external verification",
+        "ok": true,
+        "factId": "jr-f05"
+      },
+      {
+        "claim": "Visit jobrez.com to manage your master resume and branches",
+        "ok": true,
+        "factId": "jr-f01"
+      }
+    ],
+    "reasons": [],
+    "notes": "The draft uses concrete engineering terms precisely aligned with the facts and voice requirements."
+  },
+  "reasons": [],
+  "mock": false,
+  "runId": "engine-daily-20261230-1214-2ef38f"
+}

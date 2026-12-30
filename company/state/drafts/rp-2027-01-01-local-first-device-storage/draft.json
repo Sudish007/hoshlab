@@ -1,0 +1,55 @@
+{
+  "id": "rp-2027-01-01-local-first-device-storage",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0038",
+  "slotId": "rishtapatra-2027-01-01-1930",
+  "slotAt": "2027-01-01T19:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-30T12:14:25+05:30",
+  "updatedAt": "2026-12-30T12:14:25+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261230-1214-2ef38f",
+  "caption": "Your personal details and photos stay entirely on your device when you create your biodata. Every detail, photo and imported resume is processed in the browser and saved only on the device, and an account is optional. Build your biodata safely at rishtapatra.com. #RishtaPatra #Biodata",
+  "hashtags": [
+    "#RishtaPatra",
+    "#Biodata"
+  ],
+  "altText": "Branded text card reading Your personal details and photos stay entirely on your device",
+  "factsUsed": [
+    {
+      "factId": "rp-f05",
+      "quote": "Local-first: every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional"
+    }
+  ],
+  "artwork": {
+    "headline": "Your personal details and photos",
+    "subline": "Processed in your browser and saved only on your device",
+    "facts": [
+      "Every detail, photo and imported resume is saved locally",
+      "An account is optional",
+      "Create your biodata securely"
+    ],
+    "footer": "rishtapatra.com"
+  },
+  "writerNote": "Used fact rp-f05 to focus strictly on local-first biodata creation without account requirements.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/rp-2027-01-01-local-first-device-storage/image-1-967f6d10.jpg",
+      "bytes": 112778,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "967f6d1012d1fc6d83e3b25bed65cc77d2bfc8b90531ac4034c4e9804871668f",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2027-01-01-local-first-device-storage/image-1-967f6d10.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2027-01-01-local-first-device-storage/image-1-967f6d10.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · cream and maroon",
+  "qaRef": "drafts/rp-2027-01-01-local-first-device-storage/qa.json"
+}

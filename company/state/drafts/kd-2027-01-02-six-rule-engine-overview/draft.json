@@ -1,0 +1,105 @@
+{
+  "id": "kd-2027-01-02-six-rule-engine-overview",
+  "page": "kaatdo",
+  "ideaId": "kd-i0050",
+  "slotId": "kaatdo-2027-01-02-1100",
+  "slotAt": "2027-01-02T11:00:00+05:30",
+  "format": "carousel",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-30T12:14:25+05:30",
+  "updatedAt": "2026-12-30T12:14:25+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261230-1214-2ef38f",
+  "caption": "Six rules define your risk envelope before market open.\n\nConfigure max_daily_loss, profit_target, max_trades, kill_time, kill_days, and kill_dates. When any rule breaches, KaatDo cancels every pending order, squares off every position at market, and locks your account until close. If trading activity reappears, the system re-fires.\n\nYou also get an override PIN, rules locked during market hours, a full audit log of every evaluation and broker call, Telegram alerts, webhook and email notifications.\n\nhttps://kaatdo.com\n\nकाट दो.\n\nKaatDo is not investment advice and is not registered with SEBI. Broker API execution is never guaranteed.",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#TradingDiscipline",
+    "#RiskManagement",
+    "#FandO",
+    "#TradingRules",
+    "#ServerSide",
+    "#AuditLog"
+  ],
+  "altText": "Slide 1 of carousel text artwork: Six rules define your risk envelope.",
+  "factsUsed": [
+    {
+      "factId": "kd-f04",
+      "quote": "Six rules: max_daily_loss, profit_target, max_trades, kill_time, kill_days, kill_dates"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f06",
+      "quote": "Extras: override PIN, rules locked during market hours, full audit log of every evaluation and broker call, Telegram alerts, webhook and email notifications"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "slides": [
+    {
+      "heading": "Six Rules Defined",
+      "body": "Configure max_daily_loss, profit_target, max_trades, kill_time, kill_days, and kill_dates before market open.",
+      "altText": "Slide 1: Six Rules Defined"
+    },
+    {
+      "heading": "Breach Action",
+      "body": "When a rule breaches, KaatDo cancels pending orders, squares off positions at market, and locks your account until close.",
+      "altText": "Slide 2: Breach Action"
+    },
+    {
+      "heading": "Session Controls",
+      "body": "Rules stay locked during market hours. Maintain a full audit log of every evaluation, broker call, and alert dispatch.",
+      "altText": "Slide 3: Session Controls"
+    }
+  ],
+  "altTexts": [
+    "Slide 1: Six Rules Defined",
+    "Slide 2: Breach Action",
+    "Slide 3: Session Controls"
+  ],
+  "writerNote": "Corrected slide alt text lengths to stay strictly under the 100 character cap.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2027-01-02-six-rule-engine-overview/slide-1-6e4e4a1d.jpg",
+      "bytes": 73909,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "6e4e4a1dee35a93c0657cf727198862241f01d977a1e529120a552b8e42d4d6c",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2027-01-02-six-rule-engine-overview/slide-1-6e4e4a1d.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2027-01-02-six-rule-engine-overview/slide-1-6e4e4a1d.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2027-01-02-six-rule-engine-overview/slide-2-7fdc1cf0.jpg",
+      "bytes": 75960,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "7fdc1cf02246ad69ec5ae548a5e6d02d64bb781114c85ee34c1fc5a408fb870b",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2027-01-02-six-rule-engine-overview/slide-2-7fdc1cf0.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2027-01-02-six-rule-engine-overview/slide-2-7fdc1cf0.jpg"
+    },
+    {
+      "kind": "image",
+      "path": "media/kd-2027-01-02-six-rule-engine-overview/slide-3-16f3746b.jpg",
+      "bytes": 80302,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "16f3746b9e4ed1cb92589d6473bf2a7ccdb589842e0036e5765437da4052faf9",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2027-01-02-six-rule-engine-overview/slide-3-16f3746b.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2027-01-02-six-rule-engine-overview/slide-3-16f3746b.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "3 slides · variant A · dark console palette",
+  "qaRef": "drafts/kd-2027-01-02-six-rule-engine-overview/qa.json"
+}
