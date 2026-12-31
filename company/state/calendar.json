@@ -1,44 +1,30 @@
 {
-  "generatedAt": "2026-12-30T12:14:25+05:30",
+  "generatedAt": "2026-12-31T12:12:14+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "kaatdo-2026-12-27-1100",
-      "page": "kaatdo",
-      "at": "2026-12-27T11:00:00+05:30",
-      "format": "reel",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-27-server-side-execution-chain expired -3.1 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-28-1230",
       "page": "job_rez",
       "at": "2026-12-28T12:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "jr-i0043",
-      "reason": "Assigning an open idea about self-reported evidence tags to fulfill the CEO priority on honest evidence for the Monday image slot.",
-      "draftId": "jr-2026-12-28-self-reported-evidence-tags"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-28-self-reported-evidence-tags expired -3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "rishtapatra-2026-12-28-1930",
       "page": "rishtapatra",
       "at": "2026-12-28T19:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "rp-i0041",
-      "reason": "Assigned open idea emphasizing local-first device privacy matching the CEO priority for user trust.",
-      "draftId": "rp-2026-12-28-device-only-privacy-assurance"
+      "status": "dropped",
+      "reason": "dropped: draft rp-2026-12-28-device-only-privacy-assurance expired -2.7 days before the slot (lead 3 days)"
     },
     {
       "slotId": "kaatdo-2026-12-29-0815",
       "page": "kaatdo",
       "at": "2026-12-29T08:15:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "kd-i0034",
-      "reason": "Assigning an open idea on risk management rules matching priority 1.",
-      "draftId": "kd-2026-12-29-six-core-risk-rules"
+      "status": "dropped",
+      "reason": "dropped: draft kd-2026-12-29-six-core-risk-rules expired -2.2 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-29-1230",
@@ -125,18 +111,20 @@
       "page": "rishtapatra",
       "at": "2027-01-02T19:30:00+05:30",
       "format": "reel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "rp-i0034",
-      "reason": "Filling the open reel slot with an existing open idea focusing on local-first privacy and Janam Kundali calculation."
+      "reason": "Filling the open reel slot with an existing open idea focusing on local-first privacy and Janam Kundali calculation.",
+      "draftId": "rp-2027-01-02-browser-kundali-engine-reel"
     },
     {
       "slotId": "kaatdo-2027-01-03-1100",
       "page": "kaatdo",
       "at": "2027-01-03T11:00:00+05:30",
       "format": "reel",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0037",
-      "reason": "Assigning existing open reel idea covering server-side breach mechanics under priority 1."
+      "reason": "Assigning existing open reel idea covering server-side breach mechanics under priority 1.",
+      "draftId": "kd-2027-01-03-reel-breach-mechanics"
     },
     {
       "slotId": "job_rez-2027-01-04-1230",
@@ -290,6 +278,33 @@
       "status": "planned",
       "ideaId": "jr-i0060",
       "reason": "Addresses CEO priority 2 on ATS-safe structure and layout rules."
+    },
+    {
+      "slotId": "job_rez-2027-01-13-1230",
+      "page": "job_rez",
+      "at": "2027-01-13T12:30:00+05:30",
+      "format": "carousel",
+      "status": "planned",
+      "ideaId": "jr-i0042",
+      "reason": "Matches priority 2 focusing on ATS-safe structure and layout rules in the required carousel format."
+    },
+    {
+      "slotId": "rishtapatra-2027-01-13-1930",
+      "page": "rishtapatra",
+      "at": "2027-01-13T19:30:00+05:30",
+      "format": "carousel",
+      "status": "planned",
+      "ideaId": "rp-i0019",
+      "reason": "Aligns directly with CEO priority 2 by breaking down the guided 7-step editor for a carousel slot."
+    },
+    {
+      "slotId": "kaatdo-2027-01-14-0815",
+      "page": "kaatdo",
+      "at": "2027-01-14T08:15:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "kd-i0034",
+      "reason": "Directly addresses Priority 1 with an image format breaking down the core six kill switch rules."
     }
   ]
 }

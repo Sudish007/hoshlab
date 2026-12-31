@@ -1,0 +1,107 @@
+{
+  "id": "kd-2027-01-03-reel-breach-mechanics",
+  "page": "kaatdo",
+  "ideaId": "kd-i0037",
+  "slotId": "kaatdo-2027-01-03-1100",
+  "slotAt": "2027-01-03T11:00:00+05:30",
+  "format": "reel",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2026-12-31T12:12:14+05:30",
+  "updatedAt": "2026-12-31T12:12:14+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261231-1212-99246e",
+  "caption": "Your rule breaches. Every pending order cancels.\n\nWhen a limit fires, KaatDo executes across official broker trade APIs to cancel every pending order and square off every position at market. The account stays locked until close, and re-fires if trading activity reappears.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI. Broker API execution is never guaranteed.",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#TradingDiscipline",
+    "#RiskManagement",
+    "#FandO",
+    "#TradeExecution",
+    "#ServerSide",
+    "#TradingTools"
+  ],
+  "altText": "Reel artwork showing breach mechanics with headline Your rule breaches.",
+  "factsUsed": [
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "reel": {
+    "style": "kinetic",
+    "durationSec": 20,
+    "scenes": [
+      {
+        "text": "Your rule breaches.",
+        "seconds": 4
+      },
+      {
+        "text": "Every pending order cancels.",
+        "seconds": 4
+      },
+      {
+        "text": "Positions square off at market.",
+        "seconds": 4
+      },
+      {
+        "text": "Account stays locked until close.",
+        "seconds": 4
+      },
+      {
+        "text": "kaatdo.com काट दो.",
+        "seconds": 4
+      }
+    ]
+  },
+  "writerNote": "Used kinetic reel style within allowed 15-30s duration. All disclaimers included verbatim.",
+  "media": [
+    {
+      "kind": "video",
+      "path": "media/kd-2027-01-03-reel-breach-mechanics/reel-2b191707.mp4",
+      "bytes": 169497,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "2b19170783598b3be15372b4f071a1b3691f3b0617d8d8313f794556d38ad1eb",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2027-01-03-reel-breach-mechanics/reel-2b191707.mp4",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2027-01-03-reel-breach-mechanics/reel-2b191707.mp4",
+      "durationSec": 20,
+      "probe": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixFmt": "yuv420p",
+        "frameRate": "30/1",
+        "durationSec": 20,
+        "bytes": 169497,
+        "faststart": true
+      }
+    },
+    {
+      "kind": "poster",
+      "path": "media/kd-2027-01-03-reel-breach-mechanics/poster-8e5f1004.jpg",
+      "bytes": 51095,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "8e5f10040521d75ee6a92917eee4c57d52ef8f483c10860f0d164ef338240615",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2027-01-03-reel-breach-mechanics/poster-8e5f1004.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2027-01-03-reel-breach-mechanics/poster-8e5f1004.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "reel kinetic · 5 scenes · 20 s · 600 frames · dark console palette",
+  "qaRef": "drafts/kd-2027-01-03-reel-breach-mechanics/qa.json"
+}

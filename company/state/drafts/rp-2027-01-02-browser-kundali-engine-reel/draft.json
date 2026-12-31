@@ -1,0 +1,103 @@
+{
+  "id": "rp-2027-01-02-browser-kundali-engine-reel",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0034",
+  "slotId": "rishtapatra-2027-01-02-1930",
+  "slotAt": "2027-01-02T19:30:00+05:30",
+  "format": "reel",
+  "language": "hi",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2026-12-31T12:12:14+05:30",
+  "updatedAt": "2026-12-31T12:12:14+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20261231-1212-99246e",
+  "caption": "क्या आप जानते हैं कि आपकी जन्म कुंडली आपके फोन के ब्राउज़र में ही बनती है? RishtaPatra के तीन उत्पादों में से एक Janam Kundali (free) है, जो पूरी तरह आपके ब्राउज़र में काम करती है। Janam Kundali is computed client-side: the astrology engine runs in the browser, so no request carries birth data.\n\nध्यान दें: यह कुंडली गणना indicative है; अपने पंडित से सलाह लें.\n\nrishtapatra.com पर अपनी कुंडली देखें.\n\n#RishtaPatra #JanamKundali #Kundali #BiodataMaker #Rishta #Astrology #Browser #Family",
+  "hashtags": [
+    "#RishtaPatra",
+    "#JanamKundali",
+    "#Kundali",
+    "#BiodataMaker",
+    "#Rishta",
+    "#Astrology",
+    "#Browser",
+    "#Family"
+  ],
+  "altText": "Branded text card showing Janam Kundali computed in your browser with zero data sent",
+  "factsUsed": [
+    {
+      "factId": "rp-f04",
+      "quote": "Three products: biodata maker · Rishta Connect (matchmaking) · Janam Kundali (free)"
+    },
+    {
+      "factId": "rp-f07",
+      "quote": "Janam Kundali is computed client-side (the astrology engine runs in the browser); no request carries birth data"
+    },
+    {
+      "factId": "rp-f09",
+      "quote": "Kundali disclaimer: \"indicative, North Indian method; consult your pandit/astrologer\"; no health, money or legal advice"
+    }
+  ],
+  "reel": {
+    "style": "kinetic",
+    "durationSec": 16,
+    "scenes": [
+      {
+        "text": "क्या आप जानते हैं कि जन्म कुंडली ब्राउज़र में बनती है?",
+        "seconds": 4
+      },
+      {
+        "text": "Janam Kundali (free) engine runs client-side.",
+        "seconds": 4
+      },
+      {
+        "text": "No request carries your birth data anywhere.",
+        "seconds": 4
+      },
+      {
+        "text": "Indicative method; consult your pandit.",
+        "seconds": 4
+      }
+    ]
+  },
+  "writerNote": "Included the required reel object containing 4 kinetic scenes totaling 16 seconds, fixed all punctuation, and maintained all mandatory disclaimer fragments and fact quotes.",
+  "media": [
+    {
+      "kind": "video",
+      "path": "media/rp-2027-01-02-browser-kundali-engine-reel/reel-97b415a5.mp4",
+      "bytes": 158609,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "97b415a58a57b6a878939411e1c5f24d01747808f3e0e15270f7ad66286dad0d",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2027-01-02-browser-kundali-engine-reel/reel-97b415a5.mp4",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2027-01-02-browser-kundali-engine-reel/reel-97b415a5.mp4",
+      "durationSec": 16,
+      "probe": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixFmt": "yuv420p",
+        "frameRate": "30/1",
+        "durationSec": 16,
+        "bytes": 158609,
+        "faststart": true
+      }
+    },
+    {
+      "kind": "poster",
+      "path": "media/rp-2027-01-02-browser-kundali-engine-reel/poster-42bc3924.jpg",
+      "bytes": 80767,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "42bc39243b301602fc0f7b6993f6c30778fc591f7fcc7043d2417a05cfb376b2",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2027-01-02-browser-kundali-engine-reel/poster-42bc3924.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2027-01-02-browser-kundali-engine-reel/poster-42bc3924.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/rp-2027-01-02-browser-kundali-engine-reel/qa.json",
+  "designNote": "reel kinetic · 4 scenes · 16 s · 480 frames · cream and maroon"
+}
