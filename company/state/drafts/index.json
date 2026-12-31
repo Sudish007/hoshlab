@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:41:30+05:30",
+  "updatedAt": "2026-12-31T08:16:52+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -1060,12 +1060,12 @@
     {
       "id": "kd-2026-12-29-six-core-risk-rules",
       "page": "kaatdo",
-      "status": "queued",
+      "status": "expired",
       "format": "image",
       "slotId": "kaatdo-2026-12-29-0815",
       "slotAt": "2026-12-29T08:15:00+05:30",
       "revision": 1,
-      "updatedAt": "2026-12-26T11:38:12+05:30",
+      "updatedAt": "2026-12-31T08:16:52+05:30",
       "qa": true
     },
     {
