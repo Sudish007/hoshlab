@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:56:37+05:30",
+  "updatedAt": "2027-01-01T22:59:20+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -1533,12 +1533,12 @@
     {
       "id": "rp-2026-12-30-private-kundali-on-your-device",
       "page": "rishtapatra",
-      "status": "queued",
+      "status": "expired",
       "format": "carousel",
       "slotId": "rishtapatra-2026-12-30-1930",
       "slotAt": "2026-12-30T19:30:00+05:30",
       "revision": 1,
-      "updatedAt": "2026-12-30T12:14:25+05:30",
+      "updatedAt": "2027-01-01T22:59:20+05:30",
       "qa": true
     },
     {

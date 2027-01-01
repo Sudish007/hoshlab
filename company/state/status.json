@@ -1,12 +1,107 @@
 {
-  "updatedAt": "2027-01-01T13:56:37+05:30",
+  "updatedAt": "2027-01-01T22:59:20+05:30",
   "lastRun": {
-    "id": "publisher-hourly-20270101-1356-f0703e",
+    "id": "publisher-hourly-20270101-2259-52c4f0",
     "workflow": "publisher-hourly",
     "ok": true,
-    "at": "2027-01-01T13:56:37+05:30"
+    "at": "2027-01-01T22:59:20+05:30"
   },
   "lastRuns": [
+    {
+      "id": "publisher-hourly-20270101-2259-52c4f0",
+      "workflow": "publisher-hourly",
+      "trigger": "schedule",
+      "startedAt": "2027-01-01T22:59:20+05:30",
+      "endedAt": "2027-01-01T22:59:20+05:30",
+      "ok": true,
+      "agents": [
+        {
+          "name": "publisher",
+          "ok": true,
+          "ms": 29,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "0 published, 4 waiting, 0 failed, 1 expired"
+        }
+      ],
+      "changed": [
+        "company/state/drafts/rp-2026-12-30-private-kundali-on-your-device/draft.json",
+        "company/state/drafts/index.json",
+        "company/state/status.json",
+        "company/state/runs/2027-01.jsonl"
+      ],
+      "errors": [],
+      "budgetUsedUsd": 0,
+      "publisher": {
+        "decisions": [
+          {
+            "draftId": "rp-2027-01-01-local-first-device-storage",
+            "page": "rishtapatra",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "rp-2027-01-02-browser-kundali-engine-reel",
+            "page": "rishtapatra",
+            "publish": false,
+            "reason": "not_due"
+          },
+          {
+            "draftId": "kd-2026-12-31-breach-response-action",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "kd-2027-01-02-six-rule-engine-overview",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "not_due"
+          },
+          {
+            "draftId": "kd-2027-01-03-reel-breach-mechanics",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "not_due"
+          },
+          {
+            "draftId": "jr-2026-12-31-master-resume-branching-mechanics",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "jr-2027-01-01-master-resume-branching-workflow",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "jr-2027-01-04-branch-score-tracking",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "not_due"
+          }
+        ],
+        "staleEdits": [],
+        "expired": [
+          "rp-2026-12-30-private-kundali-on-your-device"
+        ],
+        "rejected": [],
+        "pages": {
+          "rishtapatra": {
+            "outcome": "page_not_configured"
+          },
+          "kaatdo": {
+            "outcome": "page_not_configured"
+          },
+          "job_rez": {
+            "outcome": "page_not_configured"
+          }
+        }
+      },
+      "budgetPaidEquivalentUsd": 0.018075
+    },
     {
       "id": "publisher-hourly-20270101-1356-f0703e",
       "workflow": "publisher-hourly",
@@ -1700,97 +1795,10 @@
         }
       },
       "budgetPaidEquivalentUsd": 0.814304
-    },
-    {
-      "id": "engine-daily-20261228-1222-92f9c2",
-      "workflow": "engine-daily",
-      "trigger": "schedule",
-      "startedAt": "2026-12-28T12:22:21+05:30",
-      "endedAt": "2026-12-28T12:25:12+05:30",
-      "ok": true,
-      "agents": [
-        {
-          "name": "ceo",
-          "ok": true,
-          "ms": 18499,
-          "calls": 3,
-          "costUsd": 0,
-          "paidEquivalentUsd": 0.002773,
-          "note": "6 priorities, 0 paused, no Analyst report to answer, 1 owner questions → memos/2026-W53.md | completed models: Google Gemini · gemini-3.1-flash-lite"
-        },
-        {
-          "name": "hr",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not_due — not the 1st of the month and hr/proposals/2026-11.json exists (the review runs on the 1st or with `node engine/index.js hr`)",
-          "skipped": "not_due"
-        },
-        {
-          "name": "strategist",
-          "ok": true,
-          "ms": 54,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "rishtapatra: 0 ideas, 10 slots, 1 dropped, model not called (backlog full) | kaatdo: 0 ideas, 10 slots, 1 dropped, model not called (backlog full) | job_rez: 0 ideas, 11 slots, 1 dropped, model not called (backlog full)"
-        },
-        {
-          "name": "writer",
-          "ok": false,
-          "ms": 103448,
-          "calls": 10,
-          "costUsd": 0,
-          "paidEquivalentUsd": 0.017864,
-          "note": "rishtapatra-2026-12-30-1930: invalid_output after one repair call (gemini/gemini-3.5-flash-lite) | 2 written, 0 reworked, 1 invalid_output | completed models: Google Gemini · gemini-3.1-flash-lite (@job_rez); Google Gemini · gemini-3.5-flash-lite (@kaatdo)"
-        },
-        {
-          "name": "designer",
-          "ok": true,
-          "ms": 1722,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "2 rendered, 0 refused"
-        },
-        {
-          "name": "qa",
-          "ok": true,
-          "ms": 47288,
-          "calls": 4,
-          "costUsd": 0,
-          "paidEquivalentUsd": 0.004578,
-          "note": "2 queued, 0 rework, 0 blocked | completed models: Google Gemini · gemini-3.5-flash-lite (@job_rez); Google Gemini · gemini-3.5-flash-lite (@kaatdo)"
-        },
-        {
-          "name": "analyst",
-          "ok": true,
-          "ms": 0,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "skipped: not Sunday (the Analyst runs on Sundays or with --agents analyst)",
-          "skipped": "not_due"
-        }
-      ],
-      "changed": [
-        "company/state/memos/2026-W53.md",
-        "company/state/calendar.json",
-        "company/state/ideas.jsonl",
-        "company/state/drafts/jr-2026-12-30-master-resume-and-branches/draft.json",
-        "company/state/drafts/kd-2026-12-31-breach-response-action/draft.json",
-        "company/state/drafts/jr-2026-12-30-master-resume-and-branches/qa.json",
-        "company/state/drafts/kd-2026-12-31-breach-response-action/qa.json",
-        "company/state/drafts/index.json",
-        "company/state/usage/2026-12.jsonl",
-        "company/state/status.json",
-        "company/state/runs/2026-12.jsonl"
-      ],
-      "errors": [],
-      "budgetUsedUsd": 0,
-      "budgetPaidEquivalentUsd": 0.814304
     }
   ],
   "queue": {
-    "rishtapatra": 3,
+    "rishtapatra": 2,
     "kaatdo": 3,
     "job_rez": 3
   },
