@@ -1,50 +1,24 @@
 {
-  "generatedAt": "2026-12-31T12:12:14+05:30",
+  "generatedAt": "2027-01-01T12:39:27+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "job_rez-2026-12-28-1230",
-      "page": "job_rez",
-      "at": "2026-12-28T12:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-28-self-reported-evidence-tags expired -3 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "rishtapatra-2026-12-28-1930",
-      "page": "rishtapatra",
-      "at": "2026-12-28T19:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft rp-2026-12-28-device-only-privacy-assurance expired -2.7 days before the slot (lead 3 days)"
-    },
-    {
-      "slotId": "kaatdo-2026-12-29-0815",
-      "page": "kaatdo",
-      "at": "2026-12-29T08:15:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft kd-2026-12-29-six-core-risk-rules expired -2.2 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-29-1230",
       "page": "job_rez",
       "at": "2026-12-29T12:30:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "jr-i0009",
-      "reason": "backlog idea jr-i0009 (Resume templates and typography)",
-      "draftId": "jr-2026-12-29-resume-templates-and-typography"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-29-resume-templates-and-typography expired -3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-30-1230",
       "page": "job_rez",
       "at": "2026-12-30T12:30:00+05:30",
       "format": "carousel",
-      "status": "queued",
-      "ideaId": "jr-i0045",
-      "reason": "Directly addresses priority 1 on master resume branching and Job DNA scoring using an existing open carousel idea.",
-      "draftId": "jr-2026-12-30-master-resume-and-branches"
+      "status": "dropped",
+      "reason": "dropped: draft jr-2026-12-30-master-resume-and-branches expired -2 days before the slot (lead 3 days)",
+      "draftId": "jr-2026-12-30-master-resume-and-branches",
+      "ideaId": "jr-i0045"
     },
     {
       "slotId": "rishtapatra-2026-12-30-1930",
@@ -131,9 +105,10 @@
       "page": "job_rez",
       "at": "2027-01-04T12:30:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "jr-i0020",
-      "reason": "Uses existing open idea focusing on master resume branching and deterministic scoring as requested in priority 1."
+      "reason": "Uses existing open idea focusing on master resume branching and deterministic scoring as requested in priority 1.",
+      "draftId": "jr-2027-01-04-branch-score-tracking"
     },
     {
       "slotId": "rishtapatra-2027-01-04-1930",
@@ -305,6 +280,24 @@
       "status": "planned",
       "ideaId": "kd-i0034",
       "reason": "Directly addresses Priority 1 with an image format breaking down the core six kill switch rules."
+    },
+    {
+      "slotId": "job_rez-2027-01-14-1230",
+      "page": "job_rez",
+      "at": "2027-01-14T12:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "jr-i0047",
+      "reason": "Addresses priority 1 focusing on the master resume and branch system using open ideas."
+    },
+    {
+      "slotId": "job_rez-2027-01-15-1230",
+      "page": "job_rez",
+      "at": "2027-01-15T12:30:00+05:30",
+      "format": "reel",
+      "status": "planned",
+      "ideaId": "jr-i0064",
+      "reason": "Addresses priority 1 for the required reel slot on master resume branching."
     }
   ]
 }

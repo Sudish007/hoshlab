@@ -1,0 +1,104 @@
+{
+  "month": "2026-12",
+  "at": "2027-01-01T12:39:27+05:30",
+  "runId": "engine-daily-20270101-1239-5798cf",
+  "status": "proposed",
+  "reviewPath": "hr/2026-12-review.md",
+  "review": [
+    {
+      "agent": "ceo",
+      "verdict": "keep",
+      "evidence": {
+        "calls": 10,
+        "failedCalls": 5,
+        "providerFailures": [
+          {
+            "provider": "gemini",
+            "failed": 5
+          }
+        ],
+        "runs": 4
+      },
+      "proposal": "Keep current configuration."
+    },
+    {
+      "agent": "hr",
+      "verdict": "keep",
+      "evidence": {
+        "calls": 2,
+        "failedCalls": 1,
+        "providerFailures": [
+          {
+            "provider": "gemini",
+            "failed": 1
+          }
+        ],
+        "runs": 1
+      },
+      "proposal": "Keep current configuration."
+    },
+    {
+      "agent": "strategist",
+      "verdict": "keep",
+      "evidence": {
+        "calls": 98,
+        "failedCalls": 41,
+        "providerFailures": [
+          {
+            "provider": "gemini",
+            "failed": 41
+          }
+        ],
+        "runs": 30
+      },
+      "proposal": "Keep current configuration."
+    },
+    {
+      "agent": "writer",
+      "verdict": "keep",
+      "evidence": {
+        "calls": 234,
+        "failedCalls": 93,
+        "qaRejectionRate": 0.32,
+        "reworkLoops": 17,
+        "runs": 30
+      },
+      "proposal": "Keep current configuration."
+    },
+    {
+      "agent": "designer",
+      "verdict": "keep",
+      "evidence": {},
+      "proposal": "Keep current configuration."
+    },
+    {
+      "agent": "qa",
+      "verdict": "keep",
+      "evidence": {
+        "calls": 87,
+        "failedCalls": 37,
+        "providerFailures": [
+          {
+            "provider": "gemini",
+            "failed": 37
+          }
+        ],
+        "runs": 30
+      },
+      "proposal": "Keep current configuration."
+    },
+    {
+      "agent": "publisher",
+      "verdict": "keep",
+      "evidence": {},
+      "proposal": "Keep current configuration."
+    },
+    {
+      "agent": "analyst",
+      "verdict": "keep",
+      "evidence": {},
+      "proposal": "no runs this month"
+    }
+  ],
+  "changes": []
+}

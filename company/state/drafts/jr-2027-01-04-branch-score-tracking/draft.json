@@ -1,0 +1,57 @@
+{
+  "id": "jr-2027-01-04-branch-score-tracking",
+  "page": "job_rez",
+  "ideaId": "jr-i0020",
+  "slotId": "job_rez-2027-01-04-1230",
+  "slotAt": "2027-01-04T12:30:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2027-01-01T12:39:27+05:30",
+  "updatedAt": "2027-01-01T12:39:27+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20270101-1239-5798cf",
+  "caption": "Score every branched resume copy against the posting in Job DNA.\n\nJobRez maintains one master resume where branches are copies tailored per role. Each branch is scored against the posting in Job DNA.\n\nBuild your master resume and manage your branches at jobrez.com.",
+  "hashtags": [
+    "#jobrez",
+    "#masterresume",
+    "#jobdna",
+    "#resumebranches"
+  ],
+  "altText": "Graphic titled Job DNA Score Tracking with headline and facts about master resume branches",
+  "factsUsed": [
+    {
+      "factId": "jr-f04",
+      "quote": "One master resume; branches are copies tailored per role; each branch is scored against the posting in Job DNA"
+    }
+  ],
+  "artwork": {
+    "headline": "Job DNA Score Tracking",
+    "subline": "Score every branched resume copy against the target posting.",
+    "facts": [
+      "One master resume maintained",
+      "Branches tailored per role",
+      "Scored directly in Job DNA"
+    ],
+    "footer": "jobrez.com"
+  },
+  "writerNote": "Corrected the altText to describe the rendered text artwork specifically.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/jr-2027-01-04-branch-score-tracking/image-1-c2ac1a30.jpg",
+      "bytes": 99033,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "c2ac1a30b5d312ccd4e3525aba89e36158bb67b09c976d9f63e68ae970a11f07",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/jr-2027-01-04-branch-score-tracking/image-1-c2ac1a30.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/jr-2027-01-04-branch-score-tracking/image-1-c2ac1a30.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · violet on cream",
+  "qaRef": "drafts/jr-2027-01-04-branch-score-tracking/qa.json"
+}

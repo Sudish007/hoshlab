@@ -1,0 +1,94 @@
+{
+  "draftId": "jr-2027-01-04-branch-score-tracking",
+  "revision": 1,
+  "at": "2027-01-01T12:39:27+05:30",
+  "passed": true,
+  "deterministic": {
+    "passed": true,
+    "checks": [
+      {
+        "id": "caption_length",
+        "ok": true,
+        "detail": "312/2200"
+      },
+      {
+        "id": "hashtags",
+        "ok": true,
+        "detail": "4/8"
+      },
+      {
+        "id": "disclaimer",
+        "ok": true,
+        "detail": "none defined"
+      },
+      {
+        "id": "forbidden",
+        "ok": true,
+        "detail": "25 patterns, no match"
+      },
+      {
+        "id": "numbers_sourced",
+        "ok": true,
+        "detail": "no numbers"
+      },
+      {
+        "id": "alt_text",
+        "ok": true,
+        "detail": "90/100"
+      },
+      {
+        "id": "language",
+        "ok": true,
+        "detail": "ok (en; no Devanagari)"
+      },
+      {
+        "id": "media_spec",
+        "ok": true,
+        "detail": "1080x1350 jpeg 99 KB"
+      },
+      {
+        "id": "links",
+        "ok": true,
+        "detail": "2 link tokens, all on jobrez.com"
+      },
+      {
+        "id": "emoji",
+        "ok": true,
+        "detail": "0/0 (none)"
+      },
+      {
+        "id": "duplicate",
+        "ok": true,
+        "detail": "max jaccard 0.29 over 30 recent captions"
+      },
+      {
+        "id": "brand_lint",
+        "ok": true,
+        "detail": "no OF-2 tokens; no ₹ amounts"
+      }
+    ]
+  },
+  "model": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "verdict": "pass",
+    "toneScore": 5,
+    "claims": [
+      {
+        "claim": "One master resume where branches are copies tailored per role",
+        "ok": true,
+        "factId": "jr-f04"
+      },
+      {
+        "claim": "Each branch is scored against the posting in Job DNA",
+        "ok": true,
+        "factId": "jr-f04"
+      }
+    ],
+    "reasons": [],
+    "notes": "Caption and artwork accurately reflect the fact without overstatement, adhering strictly to voice guidelines and containing no forbidden tokens or emoji."
+  },
+  "reasons": [],
+  "mock": false,
+  "runId": "engine-daily-20270101-1239-5798cf"
+}
