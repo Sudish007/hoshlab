@@ -1,0 +1,58 @@
+{
+  "id": "rp-2027-01-04-private-device-only-biodata",
+  "page": "rishtapatra",
+  "ideaId": "rp-i0022",
+  "slotId": "rishtapatra-2027-01-04-1930",
+  "slotAt": "2027-01-04T19:30:00+05:30",
+  "format": "image",
+  "language": "hi",
+  "status": "queued",
+  "revision": 2,
+  "reworkCount": 1,
+  "mock": false,
+  "createdAt": "2027-01-02T12:10:43+05:30",
+  "updatedAt": "2027-01-02T12:10:43+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20270102-1210-7de89e",
+  "caption": "बिना अकाउंट बनाए अपने डिवाइस पर सुरक्षित तरीके से बायोडाटा तैयार करें।\n\nविवाह के लिए बायोडाटा तैयार करते समय अपनी व्यक्तिगत और पारिवारिक जानकारियों की सुरक्षा बनाए रखना आसान होना चाहिए। RishtaPatra का लोकल-फर्स्ट अनुभव आपको यही सुविधा देता है: every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional.\n\nकोई बाहरी अपलोड नहीं, न ही जबरन साइन-अप की बाध्यता। सीधे अपने ब्राउज़र में विवरण जोड़ें और आत्मविश्वास के साथ फाइनल फाइल तैयार करें।\n\nआज ही शुरू करें: rishtapatra.com",
+  "hashtags": [
+    "#RishtaPatra",
+    "#बायोडाटा",
+    "#विवाहबायोडाटा",
+    "#biodata",
+    "#BiodataMaker"
+  ],
+  "altText": "Graphic card showing: आपका बायोडाटा, सिर्फ आपके डिवाइस पर, detailing local browser saving.",
+  "factsUsed": [
+    {
+      "factId": "rp-f05",
+      "quote": "every detail, photo and imported resume is processed in the browser and saved only on the device; an account is optional"
+    }
+  ],
+  "artwork": {
+    "headline": "आपका बायोडाटा, सिर्फ आपके डिवाइस पर",
+    "subline": "बिना किसी अनिवार्य अकाउंट या बाहरी सर्वर के सुरक्षित बायोडाटा बनाएं।",
+    "facts": [
+      "Processed in the browser",
+      "Saved only on the device",
+      "An account is optional"
+    ],
+    "footer": "rishtapatra.com"
+  },
+  "writerNote": "Replaced generic #privacy hashtag with #BiodataMaker to adhere strictly to qualifying privacy context within the local biodata editor flow.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/rp-2027-01-04-private-device-only-biodata/image-1-75576f04.jpg",
+      "bytes": 115611,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "75576f04fdec09442bdc02d139f4623ff360ca8ed8f68dee87690254505b8436",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/rp-2027-01-04-private-device-only-biodata/image-1-75576f04.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/rp-2027-01-04-private-device-only-biodata/image-1-75576f04.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "qaRef": "drafts/rp-2027-01-04-private-device-only-biodata/qa.json",
+  "designNote": "variant A · cream and maroon"
+}

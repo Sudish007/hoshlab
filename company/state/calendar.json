@@ -1,44 +1,30 @@
 {
-  "generatedAt": "2027-01-01T12:39:27+05:30",
+  "generatedAt": "2027-01-02T12:10:43+05:30",
   "horizonDays": 14,
   "slots": [
-    {
-      "slotId": "job_rez-2026-12-29-1230",
-      "page": "job_rez",
-      "at": "2026-12-29T12:30:00+05:30",
-      "format": "image",
-      "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-29-resume-templates-and-typography expired -3 days before the slot (lead 3 days)"
-    },
     {
       "slotId": "job_rez-2026-12-30-1230",
       "page": "job_rez",
       "at": "2026-12-30T12:30:00+05:30",
       "format": "carousel",
       "status": "dropped",
-      "reason": "dropped: draft jr-2026-12-30-master-resume-and-branches expired -2 days before the slot (lead 3 days)",
-      "draftId": "jr-2026-12-30-master-resume-and-branches",
-      "ideaId": "jr-i0045"
+      "reason": "dropped: draft jr-2026-12-30-master-resume-and-branches expired -3 days before the slot (lead 3 days)"
     },
     {
       "slotId": "rishtapatra-2026-12-30-1930",
       "page": "rishtapatra",
       "at": "2026-12-30T19:30:00+05:30",
       "format": "carousel",
-      "status": "queued",
-      "ideaId": "rp-i0017",
-      "reason": "Aligns with top priority 'local-first privacy' and perfectly satisfies the carousel slot requirement with a device-only Kundali theme.",
-      "draftId": "rp-2026-12-30-private-kundali-on-your-device"
+      "status": "dropped",
+      "reason": "dropped: draft rp-2026-12-30-private-kundali-on-your-device expired -2.7 days before the slot (lead 3 days)"
     },
     {
       "slotId": "kaatdo-2026-12-31-0815",
       "page": "kaatdo",
       "at": "2026-12-31T08:15:00+05:30",
       "format": "image",
-      "status": "queued",
-      "ideaId": "kd-i0012",
-      "reason": "Assigning open idea kd-i0012 matching priority 1 (risk management rules) for the image slot.",
-      "draftId": "kd-2026-12-31-breach-response-action"
+      "status": "dropped",
+      "reason": "dropped: draft kd-2026-12-31-breach-response-action expired -2.2 days before the slot (lead 3 days)"
     },
     {
       "slotId": "job_rez-2026-12-31-1230",
@@ -115,18 +101,20 @@
       "page": "rishtapatra",
       "at": "2027-01-04T19:30:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "rp-i0022",
-      "reason": "Filling the open slot with an existing high-quality open idea focusing on local-first browser privacy, aligning with priority 1."
+      "reason": "Filling the open slot with an existing high-quality open idea focusing on local-first browser privacy, aligning with priority 1.",
+      "draftId": "rp-2027-01-04-private-device-only-biodata"
     },
     {
       "slotId": "kaatdo-2027-01-05-0815",
       "page": "kaatdo",
       "at": "2027-01-05T08:15:00+05:30",
       "format": "image",
-      "status": "planned",
+      "status": "queued",
       "ideaId": "kd-i0035",
-      "reason": "Assigning existing idea covering server-side kill switch breach mechanics and order cancellation behavior."
+      "reason": "Assigning existing idea covering server-side kill switch breach mechanics and order cancellation behavior.",
+      "draftId": "kd-2027-01-05-server-side-breach-mechanics"
     },
     {
       "slotId": "job_rez-2027-01-05-1230",
@@ -298,6 +286,24 @@
       "status": "planned",
       "ideaId": "jr-i0064",
       "reason": "Addresses priority 1 for the required reel slot on master resume branching."
+    },
+    {
+      "slotId": "rishtapatra-2027-01-15-1930",
+      "page": "rishtapatra",
+      "at": "2027-01-15T19:30:00+05:30",
+      "format": "image",
+      "status": "planned",
+      "ideaId": "rp-i0035",
+      "reason": "Matches the image format requirement and prioritizes CEO theme 1 on local-first privacy."
+    },
+    {
+      "slotId": "kaatdo-2027-01-16-1100",
+      "page": "kaatdo",
+      "at": "2027-01-16T11:00:00+05:30",
+      "format": "carousel",
+      "status": "planned",
+      "ideaId": "kd-i0041",
+      "reason": "Directly matches CEO priority 2 on honest limitations and fills the carousel slot with a vetted open idea."
     }
   ]
 }

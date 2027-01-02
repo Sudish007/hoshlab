@@ -1,0 +1,68 @@
+{
+  "id": "kd-2027-01-05-server-side-breach-mechanics",
+  "page": "kaatdo",
+  "ideaId": "kd-i0035",
+  "slotId": "kaatdo-2027-01-05-0815",
+  "slotAt": "2027-01-05T08:15:00+05:30",
+  "format": "image",
+  "language": "en",
+  "status": "queued",
+  "revision": 1,
+  "reworkCount": 0,
+  "mock": false,
+  "createdAt": "2027-01-02T12:10:43+05:30",
+  "updatedAt": "2027-01-02T12:10:43+05:30",
+  "by": "writer",
+  "runId": "engine-daily-20270102-1210-7de89e",
+  "caption": "Server-side rules trigger immediate order cancellation and market square-off.\n\nWhen a breach occurs, KaatDo cancels every pending order, squares off every position at market, and keeps the account locked until close. If trading activity reappears, the system re-fires automatically.\n\nThe server-side kill switch integrates across six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, using their official trade APIs.\n\nkaatdo.com\n\nकाट दो.\n\nKaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI. Broker API execution is never guaranteed.",
+  "hashtags": [
+    "#KaatDo",
+    "#KillSwitch",
+    "#TradingDiscipline",
+    "#RiskManagement",
+    "#FandO",
+    "#BrokerAPI",
+    "#AlgorithmicTrading"
+  ],
+  "altText": "Graphic titled Breach Mechanics detailing server-side cancellation and square off across six brokers",
+  "factsUsed": [
+    {
+      "factId": "kd-f05",
+      "quote": "On breach: cancels every pending order, squares off every position at market, keeps the account locked until close, and re-fires if trading activity reappears"
+    },
+    {
+      "factId": "kd-f03",
+      "quote": "Server-side kill switch on six brokers: Fyers, Upstox, Zerodha, Angel One, Dhan and Groww, built on their official trade APIs"
+    },
+    {
+      "factId": "kd-f10",
+      "quote": "KaatDo is a risk-management technology tool, not investment advice, and is not registered with SEBI; broker API execution is never guaranteed"
+    }
+  ],
+  "artwork": {
+    "headline": "Breach Mechanics",
+    "subline": "Automatic server-side order cancellation and market square-off.",
+    "facts": [
+      "Cancels every pending order immediately on breach",
+      "Squares off open positions at market across six brokers",
+      "Account stays locked until close and re-fires if trades reopen"
+    ],
+    "footer": "kaatdo.com"
+  },
+  "writerNote": "Included all required disclaimers (not investment advice, not registered with SEBI, execution is never guaranteed). No emoji used. Followed brand tone and constraints.",
+  "media": [
+    {
+      "kind": "image",
+      "path": "media/kd-2027-01-05-server-side-breach-mechanics/image-1-c16ea2f4.jpg",
+      "bytes": 120131,
+      "width": 1080,
+      "height": 1350,
+      "sha256": "c16ea2f44fd05d46f6f4af10480672760e6edf24aa80e956d7b9df017e0de8ef",
+      "rawUrl": "https://raw.githubusercontent.com/Sudish007/hoshlab/media/media/kd-2027-01-05-server-side-breach-mechanics/image-1-c16ea2f4.jpg",
+      "pagesUrl": "https://sudish007.github.io/hoshlab/media/kd-2027-01-05-server-side-breach-mechanics/image-1-c16ea2f4.jpg"
+    }
+  ],
+  "publishAttempts": [],
+  "designNote": "variant A · dark console palette",
+  "qaRef": "drafts/kd-2027-01-05-server-side-breach-mechanics/qa.json"
+}
