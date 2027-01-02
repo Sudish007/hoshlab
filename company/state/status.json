@@ -1,12 +1,101 @@
 {
-  "updatedAt": "2027-01-02T05:14:36+05:30",
+  "updatedAt": "2027-01-02T12:00:21+05:30",
   "lastRun": {
-    "id": "publisher-hourly-20270102-0514-c8218f",
+    "id": "publisher-hourly-20270102-1200-d804ac",
     "workflow": "publisher-hourly",
     "ok": true,
-    "at": "2027-01-02T05:14:36+05:30"
+    "at": "2027-01-02T12:00:21+05:30"
   },
   "lastRuns": [
+    {
+      "id": "publisher-hourly-20270102-1200-d804ac",
+      "workflow": "publisher-hourly",
+      "trigger": "schedule",
+      "startedAt": "2027-01-02T12:00:21+05:30",
+      "endedAt": "2027-01-02T12:00:21+05:30",
+      "ok": true,
+      "agents": [
+        {
+          "name": "publisher",
+          "ok": true,
+          "ms": 40,
+          "calls": 0,
+          "costUsd": 0,
+          "note": "0 published, 3 waiting, 0 failed, 1 expired"
+        }
+      ],
+      "changed": [
+        "company/state/drafts/kd-2026-12-31-breach-response-action/draft.json",
+        "company/state/drafts/index.json",
+        "company/state/status.json",
+        "company/state/runs/2027-01.jsonl"
+      ],
+      "errors": [],
+      "budgetUsedUsd": 0,
+      "publisher": {
+        "decisions": [
+          {
+            "draftId": "rp-2027-01-01-local-first-device-storage",
+            "page": "rishtapatra",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "rp-2027-01-02-browser-kundali-engine-reel",
+            "page": "rishtapatra",
+            "publish": false,
+            "reason": "not_due"
+          },
+          {
+            "draftId": "kd-2027-01-02-six-rule-engine-overview",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "kd-2027-01-03-reel-breach-mechanics",
+            "page": "kaatdo",
+            "publish": false,
+            "reason": "not_due"
+          },
+          {
+            "draftId": "jr-2026-12-31-master-resume-branching-mechanics",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "jr-2027-01-01-master-resume-branching-workflow",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "page_not_configured"
+          },
+          {
+            "draftId": "jr-2027-01-04-branch-score-tracking",
+            "page": "job_rez",
+            "publish": false,
+            "reason": "not_due"
+          }
+        ],
+        "staleEdits": [],
+        "expired": [
+          "kd-2026-12-31-breach-response-action"
+        ],
+        "rejected": [],
+        "pages": {
+          "rishtapatra": {
+            "outcome": "page_not_configured"
+          },
+          "kaatdo": {
+            "outcome": "page_not_configured"
+          },
+          "job_rez": {
+            "outcome": "page_not_configured"
+          }
+        }
+      },
+      "budgetPaidEquivalentUsd": 0.018075
+    },
     {
       "id": "publisher-hourly-20270102-0514-c8218f",
       "workflow": "publisher-hourly",
@@ -1748,54 +1837,11 @@
         }
       },
       "budgetPaidEquivalentUsd": 0.814304
-    },
-    {
-      "id": "token-refresh-20261228-1516-2ff196",
-      "workflow": "token-refresh",
-      "trigger": "schedule",
-      "startedAt": "2026-12-28T15:16:33+05:30",
-      "endedAt": "2026-12-28T15:16:33+05:30",
-      "ok": true,
-      "agents": [
-        {
-          "name": "publisher",
-          "ok": true,
-          "ms": 17,
-          "calls": 0,
-          "costUsd": 0,
-          "note": "tokens: 0 refreshed, 0 expiring, 0 expiry not known yet, 3 not configured"
-        }
-      ],
-      "changed": [
-        "company/state/tokens.json",
-        "company/state/status.json",
-        "company/state/runs/2026-12.jsonl"
-      ],
-      "errors": [],
-      "budgetUsedUsd": 0,
-      "tokens": {
-        "rishtapatra": {
-          "outcome": "not_configured",
-          "daysLeft": null,
-          "expiresAt": null
-        },
-        "kaatdo": {
-          "outcome": "not_configured",
-          "daysLeft": null,
-          "expiresAt": null
-        },
-        "job_rez": {
-          "outcome": "not_configured",
-          "daysLeft": null,
-          "expiresAt": null
-        }
-      },
-      "budgetPaidEquivalentUsd": 0.814304
     }
   ],
   "queue": {
     "rishtapatra": 2,
-    "kaatdo": 3,
+    "kaatdo": 2,
     "job_rez": 3
   },
   "blocked": {

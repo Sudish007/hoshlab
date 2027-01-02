@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:59:20+05:30",
+  "updatedAt": "2027-01-02T12:00:21+05:30",
   "drafts": [
     {
       "id": "jr-2026-10-14-six-layout-rules-measured-live",
@@ -1082,12 +1082,12 @@
     {
       "id": "kd-2026-12-31-breach-response-action",
       "page": "kaatdo",
-      "status": "queued",
+      "status": "expired",
       "format": "image",
       "slotId": "kaatdo-2026-12-31-0815",
       "slotAt": "2026-12-31T08:15:00+05:30",
       "revision": 1,
-      "updatedAt": "2026-12-28T12:22:21+05:30",
+      "updatedAt": "2027-01-02T12:00:21+05:30",
       "qa": true
     },
     {
